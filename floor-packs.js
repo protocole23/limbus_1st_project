@@ -1,0 +1,3 @@
+const packs = document.getElementById('packs');
+async function load() { packs.innerHTML = '<p class="text-stone-400">불러오는 중…</p>'; try { const rows = await api('/floor-packs'); packs.innerHTML = rows.length ? rows.map((row) => `<article class="gothic-panel p-5"><p class="text-[#e6c37a] text-xs uppercase">Floor ${row.floor_number}</p><h2 class="font-serif text-xl mt-2">${text(row.pack_name)}</h2><p class="mt-3 text-sm text-stone-400">${text(row.description)}</p>${row.wiki_url ? `<a class="text-xs underline mt-3 inline-block" target="_blank" href="${text(row.wiki_url)}">출처 보기</a>` : ''}</article>`).join('') : '<p class="text-stone-400">등록된 팩 데이터가 없습니다.</p>'; } catch (error) { packs.textContent = error.message; } }
+load();

@@ -1,0 +1,24 @@
+{
+  "name": "limbus-mirror-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Limbus Company Mirror Dungeon deck-building and build-sharing fan site",
+  "main": "server/app.js",
+  "scripts": {
+    "dev": "node --watch server/app.js",
+    "start": "node server/app.js",
+    "migrate": "node scripts/migrate.js",
+    "seed": "node scripts/seed-sample.js",
+    "ingest:sinners": "node scripts/ingest-sinners.js",
+    "ingest:catalog": "node scripts/ingest-catalog.js",
+    "ingest:identities": "node scripts/ingest-identities.js",
+    "ingest:egos": "node scripts/ingest-egos.js",
+    "ingest:gifts": "node scripts/ingest-gifts.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "nanoid": "^3.3.8",
+    "pg": "^8.13.1"
+  }
+}

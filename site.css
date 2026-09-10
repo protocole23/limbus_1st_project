@@ -1,0 +1,8 @@
+:root { color-scheme: dark; }
+body { background: #111114; color: #e7e2dc; }
+.gothic-panel { background: linear-gradient(145deg, rgba(39,31,32,.96), rgba(18,18,22,.96)); border: 1px solid rgba(185, 147, 102, .32); box-shadow: 0 12px 34px rgba(0,0,0,.3); }
+.gold-rule { border-color: rgba(202, 161, 99, .45); }
+.nav-link { color: #bdb5ab; transition: color .15s ease; }
+.nav-link:hover, .nav-link.active { color: #e6c37a; }
+.tab-button.active { background: #a65b3b; color: #fff5e4; border-color: #e2a063; }
+select, input, textarea { background: #211d20 !important; border-color: #5a4a46 !important; color: #f3ece2 !important; }
