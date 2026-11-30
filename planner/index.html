@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23c8323a'/%3E%3C/svg%3E">
+<script src="vendor/supabase.js"></script>
+<script src="config.js"></script>
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+</head><body>
+<title>거울던전 런 플래너</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@700;900&family=Oswald:wght@500;600&display=swap">
+<style>
+/* Layout: 상단 단계 탭(실제 런 진행 순서) + 본문 + 오른쪽 '이번 런' 요약. 게임 편성 화면처럼 어두운 단일 테마로 고정 */
+:root{
+  --bg:#121114; --panel:#1b191d; --panel2:#242126; --line:#3a3439; --ink:#ece6dc; --muted:#a39a90;
+  --red:#c8323a; --red-dim:#5a1d22; --gold:#d9a842; --gold-dim:#4a3a17;
+  --serif:"Noto Serif KR",Georgia,serif; --body:"Noto Sans KR",system-ui,sans-serif; --num:"Oswald","Noto Sans KR",sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:14px;line-height:1.55;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1280px;margin:0 auto;padding-block:20px 60px}
+header.top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px}
+.brand small{display:block;font-family:var(--num);letter-spacing:.14em;color:var(--red);font-size:12px;text-transform:uppercase}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(24px,4vw,34px);margin:0;line-height:1.15}
+.src{font-size:12px;color:var(--muted)}
+.src a{color:var(--muted)}
+nav.steps{position:sticky;top:env(safe-area-inset-top,0px);z-index:6;background:var(--bg);display:flex;gap:0;overflow-x:auto;border-bottom:1px solid var(--line);margin-bottom:18px}
+nav.steps a{flex:0 0 auto;display:flex;align-items:center;gap:8px;padding:12px 14px;color:var(--muted);text-decoration:none;border-bottom:3px solid transparent;white-space:nowrap}
+nav.steps a .n{font-family:var(--num);font-size:18px;color:var(--muted)}
+nav.steps a.on{color:var(--ink);border-bottom-color:var(--red)}
+nav.steps a.on .n{color:var(--red)}
+nav.steps .gap{flex:0 0 1px;background:var(--line);margin:10px 6px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:24px;align-items:start}
+main{min-width:0}
+aside.run{position:sticky;top:calc(env(safe-area-inset-top,0px) + 64px);background:var(--panel);border:1px solid var(--line);padding:14px;display:flex;flex-direction:column;gap:12px;max-height:calc(100vh - 90px);overflow:auto}
+aside h2{font-family:var(--serif);font-size:16px;margin:0}
+.rs{display:flex;flex-direction:column;gap:4px;border-top:1px solid var(--line);padding-top:10px}
+.rs .lab{font-size:11px;color:var(--muted);letter-spacing:.06em}
+.rs .val{font-size:13px}
+.big{font-family:var(--num);font-size:22px;color:var(--gold)}
+.vh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.vh h2{font-family:var(--serif);font-size:22px;margin:0}
+.vh h2 .n{font-family:var(--num);color:var(--red);margin-right:8px}
+.lead{color:var(--muted);margin:0 0 14px;max-width:72ch}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chip{font-size:12px;padding:4px 10px;border:1px solid var(--line);background:var(--panel);border-radius:2px}
+.chip[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.btn{padding:7px 14px;border:1px solid var(--gold);background:var(--gold-dim);color:var(--ink);border-radius:2px;font-size:13px}
+.btn.ghost{border-color:var(--line);background:transparent}
+.btn:disabled{opacity:.4;cursor:default}
+input[type=search]{font:inherit;padding:7px 10px;background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:2px;min-width:0;flex:1 1 180px}
+.kwt{display:inline-block;font-size:11px;padding:0 6px;border-radius:2px;background:var(--panel2);color:var(--ink);border-left:3px solid var(--c,#888)}
+.muted{color:var(--muted)}
+.note{font-size:12px;color:var(--muted);border-left:2px solid var(--gold);padding:4px 10px;margin:12px 0;max-width:80ch}
+img.ph{background:var(--panel2)}
+
+/* 편성: 수감자 12칸 */
+.deck{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.slot{position:relative;background:var(--panel);border:1px solid var(--line);padding:0;text-align:left;display:flex;flex-direction:column;overflow:hidden}
+.slot.sel{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+.slot .pic{aspect-ratio:537/827;width:100%;object-fit:cover;display:block;background:var(--panel2)}
+.slot .ord{position:absolute;top:0;left:0;min-width:28px;height:28px;display:grid;place-items:center;font-family:var(--num);font-size:16px;background:var(--red);color:#fff}
+.slot .ord.off{background:rgba(0,0,0,.6);color:var(--muted);font-size:11px;padding:0 6px}
+.slot .cap{padding:6px 7px 8px;display:flex;flex-direction:column;gap:3px;background:linear-gradient(transparent,rgba(0,0,0,.85) 30%);margin-top:-46px;position:relative}
+.slot .sn{font-weight:700;font-size:13px}
+.slot .pf{font-size:10.5px;color:var(--muted);line-height:1.25;min-height:2.5em;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.rar{font-family:var(--num);color:var(--gold);font-size:12px;letter-spacing:.05em}
+.picker{margin-top:14px;background:var(--panel);border:1px solid var(--line);padding:12px}
+.picker h3{margin:0 0 8px;font-size:15px}
+.idgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+.idc{background:var(--panel2);border:1px solid var(--line);padding:0;text-align:left;display:flex;flex-direction:column}
+.idc.on{border-color:var(--gold)}
+.idc.dim{opacity:.38}
+.idc img{width:100%;aspect-ratio:537/827;object-fit:cover;display:block}
+.idc .t{padding:5px 6px 7px;font-size:11px;line-height:1.3;display:flex;flex-direction:column;gap:3px}
+.kwsum{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+
+/* 가호 */
+.buffs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.buff{background:var(--panel);border:1px solid var(--line);padding:12px;display:grid;grid-template-columns:48px 1fr;gap:10px}
+.buff.on{border-color:var(--gold)}
+.buff img{width:48px;height:48px}
+.buff h3{margin:0;font-size:14px}
+.buff ul{margin:6px 0 0;padding-left:16px;font-size:12.5px}
+.lv{display:flex;gap:4px;margin-top:8px;grid-column:1/-1}
+.lv button{flex:1;padding:4px 0;border:1px solid var(--line);background:transparent;font-size:12px}
+.lv button[aria-pressed="true"]{background:var(--gold-dim);border-color:var(--gold)}
+
+/* 키워드 & 기프트 */
+.kws{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.kw{padding:14px 8px;background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--c);font-weight:700;font-size:15px}
+.kw[aria-pressed="true"]{background:var(--panel2);border-color:var(--c);box-shadow:inset 0 0 0 1px var(--c)}
+.gifts{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
+.gc{background:var(--panel);border:1px solid var(--line);padding:8px 4px 6px;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;position:relative}
+.gc img{width:56px;height:56px;object-fit:contain}
+.gc .gn{font-size:11px;line-height:1.25}
+.gc .tier{position:absolute;top:3px;right:4px;font-family:var(--num);font-size:11px;color:var(--gold)}
+.gc.on{border-color:var(--gold);background:var(--gold-dim)}
+.gc.dis{opacity:.35}
+.pr{position:absolute;top:3px;left:4px;min-width:18px;height:18px;padding:0 4px;display:grid;place-items:center;font-family:var(--num);font-size:11px;background:var(--red);color:#fff;border-radius:2px}
+.pr.static{position:static;display:inline-block;height:auto;padding:1px 6px;font-size:11px}
+.pr{font-family:var(--body);font-weight:700;max-width:calc(100% - 26px);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.t0{--tc:#c8323a}.t1{--tc:#d9a842}.t2{--tc:#2fa58f}.t3{--tc:#6b6570}
+.pr{background:var(--tc)!important;color:#111}
+.pr.t0,.pr.t3{color:#fff}
+.chip.tb[aria-pressed="true"]{background:var(--tc);border-color:var(--tc);color:#111}
+.tiers{display:flex;flex-direction:column;gap:4px}
+.tierrow{display:grid;grid-template-columns:120px minmax(0,1fr);background:var(--panel);border:1px solid var(--line);min-height:84px}
+.tlab{background:var(--tc);display:flex;flex-direction:column;justify-content:center;gap:4px;padding:8px;color:#111}
+.tlab.t0,.tlab.t3{color:#fff}
+.tlab input{font:inherit;font-weight:900;font-size:15px;background:transparent;border:0;border-bottom:1px dashed currentColor;color:inherit;width:100%;padding:2px 0}
+.tlab span{font-family:var(--num);font-size:12px;opacity:.8}
+.tcells{display:flex;flex-wrap:wrap;gap:6px;padding:8px;align-content:flex-start}
+.tg{width:78px;background:var(--panel2);border:1px solid var(--line);padding:4px 2px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:10.5px;line-height:1.2;text-align:center}
+.tg.on{border-color:var(--gold);background:var(--gold-dim)}
+.tg img{width:48px;height:48px;object-fit:contain}
+.tempty{align-self:center;font-size:12px}
+@media (max-width:640px){.tierrow{grid-template-columns:84px minmax(0,1fr)}.tg{width:66px}}
+.packsel{background:var(--panel);border:1px solid var(--gold);padding:14px;margin:6px 0 18px;scroll-margin-top:calc(env(safe-area-inset-top,0px) + 70px)}
+.trials{background:var(--panel);border:1px solid var(--line);padding:12px 14px;margin:6px 0 18px}
+.trials h4{font-size:13px;margin:4px 0 10px;color:var(--gold)}
+.trials h4+.trgrid{margin-bottom:12px}
+.trgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.tr{display:grid;grid-template-columns:40px minmax(0,1fr);gap:10px;align-items:start;background:var(--panel2);border:1px solid var(--line);padding:8px}
+.tr img,.tri{width:40px;height:40px;object-fit:contain}
+.tr b{font-size:13px}
+.tr p{margin:2px 0 0;font-size:12px;color:var(--muted);white-space:pre-line}
+.tr .sc{width:40px;height:40px;display:grid;place-items:center;font-family:var(--num);font-size:18px;background:var(--red-dim);color:var(--ink)}
+.savebox{background:var(--panel);border:1px solid var(--gold);padding:14px;display:flex;flex-direction:column;gap:8px}
+.savebox h3{margin:0;font-size:15px}
+.savebox input[type=text]{font:inherit;flex:1 1 240px;padding:8px 10px;background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:2px}
+.savebox textarea{min-height:60px}
+.builds{display:flex;flex-direction:column;gap:10px}
+.bc{background:var(--panel);border:1px solid var(--line);padding:12px 14px;display:flex;flex-direction:column;gap:10px}
+.bc.open{border-color:var(--gold)}
+.bch{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:flex-start}
+.bch h3{margin:0;font-size:16px;font-family:var(--serif)}
+.bcdeck{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;max-width:520px}
+.mini{position:relative;display:block}
+.mini img{width:100%;aspect-ratio:537/827;object-fit:cover;display:block}
+.mini b{position:absolute;left:0;right:0;bottom:0;font-size:10px;padding:2px 3px;background:rgba(0,0,0,.7);text-align:center;font-weight:500}
+.bnote{margin:0;font-size:13px;color:var(--muted);white-space:pre-line}
+.bcd{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;font-size:13px;border-top:1px solid var(--line);padding-top:10px}
+.bcd .lab{font-size:11px;color:var(--muted);letter-spacing:.06em}
+.bcd p{margin:2px 0 8px}
+.blist{margin:2px 0 0;padding-left:20px}
+.packsel h4{font-size:13px;margin:16px 0 8px;color:var(--gold)}
+.pshead{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;align-items:start}
+.pshead img{width:76px;aspect-ratio:380/700;object-fit:cover}
+.pshead h3{margin:2px 0 4px;font-size:18px;font-family:var(--serif)}
+ol.plist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;counter-reset:p}
+ol.plist li{counter-increment:p;display:grid;grid-template-columns:28px 44px minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);padding:6px 10px}
+ol.plist li::before{content:counter(p);font-family:var(--num);font-size:18px;color:var(--red);text-align:center}
+ol.plist img{width:44px;height:44px}
+.pn{min-width:0;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
+.pd{flex-basis:100%;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pbtn{display:flex;gap:4px}
+.pbtn button{width:30px;height:30px;border:1px solid var(--line);background:var(--panel2)}
+.pbtn button:disabled{opacity:.3;cursor:default}
+.gdetail{margin-top:12px;background:var(--panel);border:1px solid var(--line);padding:14px;display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px}
+.gdetail img{width:72px;height:72px}
+.gdetail h3{margin:0 0 4px;font-size:16px}
+.gdetail p{white-space:pre-line;margin:6px 0 0;font-size:13px}
+.startg{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin-top:14px}
+.sg{background:var(--panel);border:1px solid var(--line);padding:12px;display:grid;grid-template-columns:56px minmax(0,1fr);gap:10px;text-align:left}
+.sg.on{border-color:var(--gold);background:var(--gold-dim)}
+.sg img{width:56px;height:56px}
+.sg h3{margin:0;font-size:14px}
+.sg p{margin:4px 0 0;font-size:12px;color:var(--muted);white-space:pre-line;max-height:9.5em;overflow:auto}
+
+/* 팩 */
+.floors{display:flex;gap:4px;flex-wrap:wrap;margin:10px 0}
+.floors button{min-width:44px;padding:6px 8px;border:1px solid var(--line);background:var(--panel);font-family:var(--num);font-size:15px}
+.floors button[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.floors button.done{border-color:var(--gold)}
+.floors .sep{width:100%;font-size:11px;color:var(--muted);margin-top:4px}
+.packs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.pk{background:var(--panel);border:1px solid var(--line);padding:0;text-align:left;display:flex;flex-direction:column}
+.pk.on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+.pk img{width:100%;aspect-ratio:380/700;object-fit:cover;display:block}
+.pk .t{padding:8px;display:flex;flex-direction:column;gap:4px;font-size:12px}
+.pk .t b{font-size:13px}
+.seg{display:inline-flex;border:1px solid var(--line)}
+.seg button{padding:6px 14px;border:0;background:var(--panel);font-size:13px}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+textarea{width:100%;font:inherit;min-height:90px;background:var(--panel);border:1px solid var(--line);color:var(--ink);padding:10px;border-radius:2px}
+.notes{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.notes label{display:block;font-size:12px;color:var(--muted);margin-bottom:4px}
+.tips{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin-bottom:16px}
+.tip{background:var(--panel);border:1px solid var(--line);padding:12px}
+.tip h3{margin:0 0 4px;font-size:14px}
+.tip p{margin:0;font-size:13px;color:var(--muted)}
+.empty{color:var(--muted);padding:12px 0}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)} aside.run{position:static;max-height:none}}
+@media (max-width:640px){.deck{grid-template-columns:repeat(4,minmax(0,1fr))}.kws{grid-template-columns:repeat(2,minmax(0,1fr))}.slot .pf{display:none}.slot .cap{margin-top:-34px}}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><small>Season 8 · Mirror of Sisyphe</small><h1>거울던전 런 플래너</h1></div>
+    <div class="src">데이터·이미지: <a href="https://limbuscompany.wiki.gg/wiki/Mirror_of_Sisyphe" target="_blank" rel="noopener">Limbus Company Wiki</a> (2026-11-30 수집) · 한국어 이름·효과: 게임 텍스트 데이터 (최신 일부는 영문)</div>
+  </header>
+
+  <nav class="steps" id="steps">
+    <a href="#deck" data-v="deck"><span class="n">1</span>인격 편성</a>
+    <a href="#grace" data-v="grace"><span class="n">2</span>별의 가호</a>
+    <a href="#keyword" data-v="keyword"><span class="n">3</span>시작 키워드</a>
+    <a href="#observe" data-v="observe"><span class="n">4</span>기프트 관측</a>
+    <a href="#packs" data-v="packs"><span class="n">5</span>팩 선택</a>
+    <span class="gap"></span>
+    <a href="#prio" data-v="prio">기프트 우선순위</a>
+    <a href="#gifts" data-v="gifts">기프트 도감</a>
+    <a href="#notes" data-v="notes">메모</a>
+    <span class="gap"></span>
+    <a href="#share" data-v="share">공유 빌드</a>
+  </nav>
+
+  <div class="layout">
+    <main id="view"><p class="empty">데이터를 불러오는 중…</p></main>
+    <aside class="run" id="run" aria-label="이번 런 요약"></aside>
+  </div>
+</div>
+
+<script>
+const SIN_KR={"Yi Sang":"이상","Faust":"파우스트","Don Quixote":"돈키호테","Ryōshū":"료슈","Meursault":"뫼르소","Hong Lu":"홍루","Heathcliff":"히스클리프","Ishmael":"이스마엘","Rodion":"로쟈","Sinclair":"싱클레어","Outis":"오티스","Gregor":"그레고르"};
+const SINNERS=Object.keys(SIN_KR);
+const KW={Burn:["화상","#e0612b"],Bleed:["출혈","#c8323a"],Tremor:["진동","#c9a227"],Rupture:["파열","#2fb5a5"],Sinking:["침잠","#4a6fd1"],Poise:["호흡","#7fb3e0"],Charge:["충전","#e0c23a"],Slash:["참격","#bfbfbf"],Pierce:["관통","#bfbfbf"],Blunt:["타격","#bfbfbf"]};
+const STATUS=["Burn","Bleed","Tremor","Rupture","Sinking","Poise","Charge"];
+const SIN={wrath:"분노",lust:"색욕",sloth:"나태",gluttony:"탐식",gloom:"우울",pride:"오만",envy:"질투"};
+const OBS_COST=[0,70,160,270];
+const LV=["미구매","기본","+","++"];
+let D=null, IMG={id:{},gift:{},pack:{},buff:{},trial:{}};
+const ui={sinner:"Yi Sang",deckKw:"",gq:"",gkw:"",gtier:"",gsel:null,oq:"",okw:null,otier:"",osel:null,floor:1,psel:null,pkKw:false,rq:"",rkw:"",rtier:"",rsel:null};
+const KEY="md8-plan-v2";
+let S={deck:{},order:[],buffs:{},startKw:"",startGifts:[],observe:[],mode:"hard",route:{},memo:{},prio:[],tier:{},tierNames:["필수","우선","있으면 좋음","안 먹음"]};
+try{const s=JSON.parse(localStorage.getItem(KEY)||"null"); if(s) S=Object.assign(S,s);}catch(e){}
+if(!Array.isArray(S.prio)) S.prio=[];
+if(!S.tier||typeof S.tier!=="object") S.tier={};
+if(!Array.isArray(S.tierNames)||S.tierNames.length!==4) S.tierNames=["필수","우선","있으면 좋음","안 먹음"];
+S.prio.forEach(id=>{if(S.tier[id]===undefined) S.tier[id]=0;});
+const tierOf=id=>S.tier[id]===undefined?-1:S.tier[id];
+const rank=id=>tierOf(id)>=0;
+const tierBadge=(id,cls="")=>{const t=tierOf(id);return t<0?"":`<span class="pr t${t} ${cls}">${esc(S.tierNames[t])}</span>`;};
+function setTier(id,t){ if(t<0){delete S.tier[id];S.prio=S.prio.filter(x=>x!==id);} else {S.tier[id]=t; if(!S.prio.includes(id)) S.prio.push(id);} }
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const kwTag=k=>KW[k]?`<span class="kwt" style="--c:${KW[k][1]}">${KW[k][0]}</span>`:"";
+const rar=r=>"0".repeat(r||0);
+const img=(cat,key,cls="",alt="")=>{const s=IMG[cat][key];return `<img class="ph ${cls}" ${s?`src="${s}"`:""} data-img="${cat}" data-key="${esc(key)}" alt="${esc(alt)}" loading="lazy">`;};
+const giftBy=id=>D.gifts.find(g=>g.id===id);
+const gN=g=>g?(g.kn||g.n):"", gD=g=>g?(g.kd||g.d):"", pN=p=>p.kn||p.n, iP=i=>i?(i.kp||i.p):"";
+const CAT_KR={"Canto Themes":"칸토 테마","Intervallo Themes":"인터발로 테마","Walpurgis Night Themes":"발푸르기스의 밤 테마","Refraction Railway Themes":"굴절 철도 테마","Sin Affinity Themes":"죄악 속성 테마","Attack Type Themes":"공격 유형 테마","Status Keyword Themes":"상태이상 키워드 테마","EXTREME Exclusive Themes":"익스트림 전용 테마","Special Themes":"특수 테마"};
+const lenKr=s=>s.replace(/(\d+) nodes?/,"$1칸").replace("(fixed layout)","· 고정 배치");
+const idBy=n=>D.ids.find(i=>i.n===n);
+
+function defaultDeck(){ SINNERS.forEach(s=>{ if(!S.deck[s]){ const lcb=D.ids.find(i=>i.s===s&&i.r===1)||D.ids.find(i=>i.s===s); if(lcb) S.deck[s]=lcb.n; } }); if(!S.order.length) S.order=SINNERS.slice(0,7); }
+
+/* ---------- 1. 인격 편성 ---------- */
+function vDeck(){
+  const list=D.ids.filter(i=>i.s===ui.sinner).sort((a,b)=>b.d.localeCompare(a.d));
+  const counts={}; S.order.forEach(s=>{const i=idBy(S.deck[s]); i&&i.k.forEach(k=>counts[k]=(counts[k]||0)+1);});
+  return `<div class="vh"><h2><span class="n">1</span>인격 편성</h2>
+</div>
+  <p class="lead">카드를 누르면 아래에서 그 수감자의 인격을 고를 수 있어요. 왼쪽 위 숫자가 출전 순서이고, 최대 7명까지 출전합니다. 나머지 5명은 교체 인원입니다.</p>
+  <div class="deck">${SINNERS.map(s=>{const i=idBy(S.deck[s]);const o=S.order.indexOf(s);
+    return `<button class="slot${ui.sinner===s?" sel":""}" data-sinner="${s}">
+      ${img("id",i?.n,"pic",i?.n)}
+      <span class="ord${o<0?" off":""}" data-ord="${s}" title="출전 순서 바꾸기">${o<0?"교체":o+1}</span>
+      <span class="cap"><span class="rar">${rar(i?.r)}</span><span class="sn">${SIN_KR[s]}</span><span class="pf">${esc(iP(i))}</span><span class="row">${(i?.k||[]).map(kwTag).join("")}</span></span>
+    </button>`;}).join("")}</div>
+  <div class="kwsum"><span class="muted">출전 7명 키워드:</span>${Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([k,c])=>`${kwTag(k)}<b>${c}</b>`).join(" ")||'<span class="muted">없음</span>'}</div>
+  <div class="picker"><div class="vh"><h3>${SIN_KR[ui.sinner]} 인격 ${list.length}종</h3>
+    <div class="row"><span class="muted">강조</span>${STATUS.map(k=>`<button class="chip" data-dkw="${k}" aria-pressed="${ui.deckKw===k}">${KW[k][0]}</button>`).join("")}</div></div>
+    <div class="idgrid">${list.map(i=>`<button class="idc${S.deck[ui.sinner]===i.n?" on":""}${ui.deckKw&&!i.k.includes(ui.deckKw)?" dim":""}" data-equip="${esc(i.n)}">
+      ${img("id",i.n,"",i.n)}<span class="t"><span class="rar">${rar(i.r)}</span><span>${esc(iP(i))}</span><span class="row">${i.k.map(kwTag).join("")}</span><span class="muted">${i.t.map(t=>KW[t]?.[0]||t).join("·")}</span></span></button>`).join("")}</div>
+  </div>
+  <p class="note">인격의 키워드 표시는 위키 스킬 설명에 나오는 상태이상 횟수로 자동 분류한 값이라 실제 운용과 다를 수 있어요.</p>`;
+}
+
+/* ---------- 2. 가호 ---------- */
+const buffCost=()=>D.buffs.reduce((a,b)=>a+(S.buffs[b.name]||0)*b.cost,0);
+function vGrace(){
+  return `<div class="vh"><h2><span class="n">2</span>별의 가호</h2><span>사용 별빛 <span class="big">${buffCost()}</span></span></div>
+  <p class="lead">시작 전에 별빛으로 사는 버프입니다. 사지 않아도 됩니다. 강화 단계마다 기본 비용이 한 번 더 들고, 10종을 모두 ++로 사면 930입니다. 별빛은 런마다 고정 60에 편성 휴식 보너스가 더해지고, 남은 별빛은 코스트로 바꾸거나 남겨 둘 수 있어요.</p>
+  <div class="buffs">${D.buffs.map(b=>{const l=S.buffs[b.name]||0;const eff=(b.klv||b.lv)[Math.max(0,l-1)];
+   return `<div class="buff${l?" on":""}">${img("buff",b.name,"",b.name)}<div><h3>${esc(b.kn||b.name)}</h3><span class="muted">별빛 ${b.cost} / 단계</span>
+   <ul>${eff.map(e=>`<li>${esc(e)}</li>`).join("")}</ul></div>
+   <div class="lv">${LV.map((t,i)=>`<button data-buff="${esc(b.name)}" data-lv="${i}" aria-pressed="${l===i}">${t}${i?` · ${b.cost*i}`:""}</button>`).join("")}</div></div>`;}).join("")}</div>
+  <p class="note">미구매일 때는 기본 단계 효과를 보여 줍니다.</p>`;
+}
+
+/* ---------- 3. 시작 키워드 ---------- */
+const startSlots=()=>1+(S.buffs["Star-shower"]?1:0)+(S.buffs["Perfected Possibility"]?1:0);
+function vKeyword(){
+  const k=S.startKw, gs=k?D.start[k]||[]:[];
+  return `<div class="vh"><h2><span class="n">3</span>시작 키워드</h2><span class="muted">시작 기프트 선택 ${S.startGifts.length} / ${startSlots()}</span></div>
+  <p class="lead">메인 키워드를 정하면 그 키워드의 시작 E.G.O 기프트 3개 중에서 고릅니다. 고를 수 있는 개수는 기본 1개이고, 가호 '쏟아지는 유성우'와 '완전한 가능성'이 각각 1개씩 늘려 줍니다. 여기서 정한 키워드가 다음 단계 관측 목록의 기본 필터가 됩니다.</p>
+  <div class="kws">${Object.keys(KW).map(x=>`<button class="kw" style="--c:${KW[x][1]}" data-skw="${x}" aria-pressed="${k===x}">${KW[x][0]}</button>`).join("")}</div>
+  ${k?`<div class="startg">${gs.map(id=>{const g=giftBy(id);const on=S.startGifts.includes(id);
+   return `<button class="sg${on?" on":""}" data-sg="${esc(id)}">${img("gift",id,"",gN(g))}<span><h3>${esc(gN(g)||id)} <span class="rar">${g?.t||""}</span></h3><span class="muted">${SIN[g?.sin]||""}</span><p>${esc(gD(g))}</p></span></button>`;}).join("")}</div>`
+   :`<p class="empty">키워드를 하나 고르세요.</p>`}
+  <p class="note">시작 기프트 표는 위키 거울던전 공통 문서 기준입니다. 이번 시즌에 바뀐 게 보이면 알려주세요.</p>`;
+}
+
+/* ---------- 4. 관측 ---------- */
+function giftGrid(list,selFn,attr,disFn){
+  return list.length?`<div class="gifts">${list.map(g=>`<button class="gc${selFn(g)?" on":""}${disFn&&disFn(g)?" dis":""}" data-${attr}="${esc(g.id)}" title="${esc(gN(g))}">${img("gift",g.id,"",gN(g))}<span class="tier">${g.t}</span>${tierBadge(g.id)}<span class="gn">${esc(gN(g))}</span></button>`).join("")}</div>`:`<p class="empty">조건에 맞는 기프트가 없어요.</p>`;
+}
+function filters(prefix,q,kw,tier,tiers){
+  return `<div class="row" style="margin-bottom:10px"><input type="search" id="${prefix}q" placeholder="기프트 이름·효과 검색" value="${esc(q)}">
+   <button class="chip" data-${prefix}kw="" aria-pressed="${!kw}">전체</button>${Object.keys(KW).map(x=>`<button class="chip" data-${prefix}kw="${x}" aria-pressed="${kw===x}">${KW[x][0]}</button>`).join("")}<button class="chip" data-${prefix}kw="-" aria-pressed="${kw==="-"}">키워드 없음</button></div>
+   <div class="row" style="margin-bottom:12px"><span class="muted">등급</span><button class="chip" data-${prefix}tier="" aria-pressed="${!tier}">전체</button>${tiers.map(t=>`<button class="chip" data-${prefix}tier="${t}" aria-pressed="${tier===t}">${t}</button>`).join("")}</div>`;
+}
+function filterGifts(q,kw,tier,pool){
+  q=q.toLowerCase();
+  return pool.filter(g=>(!kw||(kw==="-"?!g.k:g.k===kw))&&(!tier||g.t===tier)&&(!q||[g.n,g.d,g.kn,g.kd].join(" ").toLowerCase().includes(q)));
+}
+function detail(id){const g=giftBy(id); if(!g) return "";
+  return `<div class="gdetail">${img("gift",g.id,"",gN(g))}<div><h3>${esc(gN(g))} <span class="rar">${g.t}</span></h3><div class="row">${kwTag(g.k)}<span class="muted">${SIN[g.sin]||""}${g.cost?` · 판매가 ${g.cost}`:""}${g.kn?"":" · 한국어 자료 없음"}</span></div><p>${esc(gD(g))}</p>
+  <div class="row" style="margin-top:10px"><span class="muted">우선순위</span>${S.tierNames.map((n,t)=>`<button class="chip tb t${t}" data-settier="${t}" data-gid="${esc(g.id)}" aria-pressed="${tierOf(g.id)===t}">${esc(n)}</button>`).join("")}${tierOf(g.id)>=0?`<button class="chip" data-settier="-1" data-gid="${esc(g.id)}">빼기</button>`:""}</div></div></div>`;}
+function vObserve(){
+  if(ui.okw===null) ui.okw=S.startKw||"";
+  const pool=D.gifts.filter(g=>["I","II","III"].includes(g.t));
+  const list=filterGifts(ui.oq,ui.okw,ui.otier,pool);
+  const full=S.observe.length>=3;
+  return `<div class="vh"><h2><span class="n">4</span>기프트 관측</h2><span>${S.observe.length} / 3 · 별빛 <span class="big">${OBS_COST[S.observe.length]}</span></span></div>
+  <p class="lead">시작 기프트를 받은 뒤 별빛을 써서 3등급 이하 기프트를 최대 3개까지 골라 들고 갈 수 있어요(1개 70, 2개 160, 3개 270). 고르지 않아도 됩니다. 복제나 고정 합성으로만 얻는 기프트는 관측할 수 없어요.</p>
+  ${S.observe.length?`<div class="row" style="margin-bottom:12px"><span class="muted">관측할 기프트</span>${S.observe.map(id=>`<button class="chip" data-unobs="${esc(id)}" title="빼기">${esc(gN(giftBy(id))||id)} ✕</button>`).join("")}</div>`:""}
+  ${filters("o",ui.oq,ui.okw,ui.otier,["I","II","III"])}
+  ${giftGrid(list,g=>S.observe.includes(g.id),"obs",g=>full&&!S.observe.includes(g.id))}
+  ${ui.osel?detail(ui.osel):""}
+  <p class="note">기프트를 누르면 관측 목록에 넣고 빼며, 효과는 아래에 표시돼요. 관측 비용표는 위키 거울던전 공통 문서 기준입니다.</p>`;
+}
+
+/* ---------- 5. 팩 선택 ---------- */
+function vPacks(){
+  const max=S.mode==="hard"?15:5; if(ui.floor>max) ui.floor=1;
+  const f=ui.floor;
+  const list=D.packs.filter(p=>(S.mode==="hard"?p.hf:p.nf).includes(f));
+  const cats=[...new Set(list.map(p=>p.c))];
+  const route=S.route[S.mode]||{};
+  const chosen=D.packs.find(p=>p.n===route[f]);
+  const fb=n=>`<button data-floor="${n}" aria-pressed="${f===n}" class="${route[n]?"done":""}">${n}F</button>`;
+  return `<div class="vh"><h2><span class="n">5</span>팩 선택</h2>
+   <div class="seg" role="group" aria-label="난이도"><button data-mode="normal" aria-pressed="${S.mode==="normal"}">노말 1~5층</button><button data-mode="hard" aria-pressed="${S.mode==="hard"}">하드 1~15층</button></div></div>
+  <p class="lead">층마다 테마팩 3개가 나오고(가호로 최대 5개) 1번 새로고침할 수 있어요. 별빛으로 같은 층의 다른 팩을 불러올 수도 있습니다(20부터 시작, 쓸 때마다 +10). 팩을 고르면 아래에 그 팩에서 나오는 E.G.O 기프트가 우선순위 순으로 나와요.</p>
+  <div class="floors">${S.mode==="hard"
+    ?[1,2,3,4,5].map(fb).join("")+`<span class="sep">6~10층: 평행 중첩(하드로 5층까지 전부 깬 경우)</span>`+[6,7,8,9,10].map(fb).join("")+`<span class="sep">11~15층: 익스트림 (팩 불러오기 불가, 역경 적용)</span>`+[11,12,13,14,15].map(fb).join("")
+    :[1,2,3,4,5].map(fb).join("")}</div>
+  ${chosen?packGifts(chosen,f,max):""}
+  ${trialsBlock(f)}
+  ${cats.map(c=>`<h3 style="font-size:14px;margin:16px 0 8px" class="muted">${esc(CAT_KR[c]||c)} · ${list.filter(p=>p.c===c).length}</h3>
+   <div class="packs">${list.filter(p=>p.c===c).map(p=>`<button class="pk${route[f]===p.n?" on":""}" data-pack="${esc(p.n)}">${img("pack",p.n,"",pN(p))}
+    <span class="t"><b>${esc(pN(p))}</b><span class="muted">${esc(lenKr(p.len))}</span><span>보스: ${(p.kb||p.b).map(esc).join(", ")||"-"}</span>${p.u&&p.u.length?`<span class="muted">전용 기프트 ${p.u.length}개</span>`:""}</span></button>`).join("")}</div>`).join("")||`<p class="empty">이 층에 나오는 팩 자료가 없어요.</p>`}
+  <p class="note">층별 등장 범위, 보스, 팩 기프트는 위키 테마팩 문서 기준입니다. 스토리 진행도에 따라 아직 안 열린 팩도 함께 보여요.</p>`;
+}
+function trialsBlock(f){
+  const tr=(D.trials||[]).filter(x=>x.f===f), ad=(D.adv||[]).filter(x=>x.f===f);
+  if(!tr.length&&!ad.length) return "";
+  return `<div class="trials">
+   ${tr.length?`<h4>${f}층 보스 보상 고난 <span class="muted">· 기프트와 함께 붙어 나와요. ${S.mode==="hard"?"하드는 2개 선택":"노말은 1개 선택"}, 기프트를 거절하면 고난은 무작위로 정해져요</span></h4>
+   <div class="trgrid">${tr.map(x=>`<div class="tr">${x.icon?img("trial",x.icon,"",x.kn||x.n):'<span class="tri"></span>'}<div><b>${esc(x.kn||x.n)}</b><p>${esc(x.ke||x.e)}</p></div></div>`).join("")}</div>`:""}
+   ${ad.length?`<h4>${f}층 클리어 후 역경 <span class="muted">· 선택 사항, 역경 점수 1점당 별빛 15</span></h4>
+   <div class="trgrid">${ad.map(x=>`<div class="tr adv"><span class="sc">${x.sc}</span><div><b>${esc(x.kn||x.n)}</b><p>${esc(x.ke||x.e)}</p></div></div>`).join("")}</div>`:""}
+  </div>`;
+}
+function packPool(p){const ids=[];(p.fc||[]).forEach(c=>(D.cats[c]||[]).forEach(id=>ids.push(id)));return [...new Set(ids)].filter(id=>!p.u.includes(id)&&!p.fu.includes(id));}
+function sortByPrio(ids,kw){return ids.map(giftBy).filter(Boolean).sort((a,b)=>{const ta=tierOf(a.id),tb=tierOf(b.id),ra=ta<0?2.5:ta,rb=tb<0?2.5:tb;if(ra!==rb)return ra-rb;if(ta>=0&&ta===tb)return S.prio.indexOf(a.id)-S.prio.indexOf(b.id);const ka=kw&&a.k===kw?0:1,kb=kw&&b.k===kw?0:1;if(ka!==kb)return ka-kb;return "I II III IV V EX".split(" ").indexOf(b.t)-"I II III IV V EX".split(" ").indexOf(a.t);});}
+function packGifts(p,f,max){
+  const pool=sortByPrio(packPool(p),S.startKw);
+  const kwOnly=ui.pkKw && S.startKw;
+  const shown=kwOnly?pool.filter(g=>g.k===S.startKw||rank(g.id)):pool;
+  const mine=pool.filter(g=>tierOf(g.id)===0||tierOf(g.id)===1);
+  return `<div class="packsel">
+   <div class="pshead">${img("pack",p.n,"pthumb",pN(p))}<div><span class="muted">${f}F 선택</span><h3>${esc(pN(p))}</h3><span class="muted">보스: ${(p.kb||p.b).map(esc).join(", ")||"-"}</span>
+    <div class="row" style="margin-top:8px">${f<max?`<button class="btn" data-floor="${f+1}">다음 층으로</button>`:""}<button class="btn ghost" data-pack="${esc(p.n)}">선택 취소</button></div></div></div>
+   ${p.u.length?`<h4>팩 전용 기프트</h4>${giftGrid(sortByPrio(p.u),g=>g.id===ui.psel,"psel")}`:""}
+   ${p.fu.length?`<h4>이 팩의 합성 기프트</h4>${giftGrid(sortByPrio(p.fu),g=>g.id===ui.psel,"psel")}`:""}
+   <h4>등장 기프트 ${pool.length}개 <span class="muted">· ${esc(S.tierNames[0])}·${esc(S.tierNames[1])} ${mine.length}개가 맨 앞, ${esc(S.tierNames[3])}는 맨 뒤</span></h4>
+   ${S.startKw?`<div class="row" style="margin-bottom:8px"><button class="chip" data-pkkw="1" aria-pressed="${!!ui.pkKw}">${KW[S.startKw][0]} 키워드만 보기</button></div>`:""}
+   ${ui.psel?detail(ui.psel):""}
+   ${giftGrid(shown,g=>g.id===ui.psel,"psel")}
+  </div>`;
+}
+
+/* ---------- 기프트 우선순위 ---------- */
+function vPrio(){
+  const cand=filterGifts(ui.rq,ui.rkw,ui.rtier,D.gifts);
+  const sel=ui.rsel&&tierOf(ui.rsel)>=0?ui.rsel:null;
+  return `<div class="vh"><h2>기프트 우선순위</h2><span class="muted">${S.prio.length}개 분류</span></div>
+  <p class="lead">티어표처럼 기프트를 칸에 나눠 두세요. 팩 선택 화면에서 팩마다 나오는 기프트가 이 순서로 정렬되고, 마지막 칸은 맨 뒤로 밀려요. 칸 이름은 눌러서 바꿀 수 있어요.</p>
+  <div class="tiers">${S.tierNames.map((n,t)=>{const ids=S.prio.filter(id=>tierOf(id)===t);
+    return `<div class="tierrow"><div class="tlab t${t}"><input id="tname${t}" data-tname="${t}" value="${esc(n)}" aria-label="칸 이름"><span>${ids.length}</span></div>
+    <div class="tcells">${ids.map(id=>{const g=giftBy(id);return g?`<button class="tg${ui.rsel===id?" on":""}" data-rsel="${esc(id)}" title="${esc(gN(g))}">${img("gift",id,"",gN(g))}<span>${esc(gN(g))}</span></button>`:"";}).join("")||'<span class="muted tempty">비어 있음</span>'}</div></div>`;}).join("")}</div>
+  ${sel?`<div class="row" style="margin:10px 0"><span class="muted">${esc(gN(giftBy(sel)))}</span><button class="chip" data-pmove="-1">◀ 앞으로</button><button class="chip" data-pmove="1">뒤로 ▶</button></div>`:""}
+  ${ui.rsel?detail(ui.rsel):""}
+  <h3 style="margin:22px 0 10px;font-size:15px">기프트 분류하기</h3>
+  <p class="muted" style="margin:0 0 10px">기프트를 누르고 위 설명 칸에서 칸을 고르세요.</p>
+  ${filters("r",ui.rq,ui.rkw,ui.rtier,["I","II","III","IV","V","EX"])}
+  ${giftGrid(cand,g=>g.id===ui.rsel,"rsel")}`;
+}
+
+/* ---------- 기프트 도감 ---------- */
+function vGifts(){
+  const list=filterGifts(ui.gq,ui.gkw,ui.gtier,D.gifts);
+  return `<div class="vh"><h2>기프트 도감</h2><span class="muted">${list.length} / ${D.gifts.length}종</span></div>
+  ${filters("g",ui.gq,ui.gkw,ui.gtier,["I","II","III","IV","V","EX"])}
+  ${ui.gsel?detail(ui.gsel):""}
+  ${giftGrid(list,g=>g.id===ui.gsel,"gsel")}`;
+}
+
+/* ---------- 메모 ---------- */
+function vNotes(){
+  const box=(k,l,ph)=>`<div><label for="memo-${k}">${l}</label><textarea id="memo-${k}" data-memo="${k}" placeholder="${ph}">${esc(S.memo[k]||"")}</textarea></div>`;
+  return `<div class="vh"><h2>메모</h2></div>
+  <div class="tips">
+   <div class="tip"><h3>슈퍼상점 (하드)</h3><p>이전 층 상점에서 쓴 코스트가 많을수록 잘 나옵니다. 기프트 선택지 +3, 스킬 교체 2명, 인격 스킬 탐색 1회(90/150/240 코스트), 최대 5개 합성과 전용 레시피.</p></div>
+   <div class="tip"><h3>보스 보상 (하드)</h3><p>팩마다 보스 뒤 기프트 4개 중 2개를 고르고, 같이 붙은 시련도 함께 받습니다.</p></div>
+   <div class="tip"><h3>투영률</h3><p>노말 5층, 하드 10층 누적 150, 15층 누적 645. 역경 점수 1점당 +15, 주간 상한 1,000.</p></div>
+  </div>
+  <div class="notes">${box("deck","덱 운용","교체 순서, 스킬 운용")}${box("event","이벤트 선택지","이벤트 → 고른 선택지 → 결과")}${box("boss","보스·층 메모","보스 패턴, 쉬웠던 팩")}${box("fusion","합성 메모","노리는 합성 경로")}</div>
+  <p class="note">계획과 메모는 이 브라우저에만 저장됩니다.</p>`;
+}
+
+/* ---------- 런 요약 ---------- */
+function vRun(){
+  const counts={}; S.order.forEach(s=>{const i=idBy(S.deck[s]); i&&i.k.forEach(k=>counts[k]=(counts[k]||0)+1);});
+  const route=S.route[S.mode]||{}; const rf=Object.keys(route).map(Number).sort((a,b)=>a-b);
+  const star=buffCost()+OBS_COST[S.observe.length];
+  return `<h2>이번 런</h2>
+  <div class="rs"><span class="lab">출전 키워드</span><span class="val row">${Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([k,c])=>`${kwTag(k)}${c}`).join(" ")||"-"}</span></div>
+  <div class="rs"><span class="lab">별빛 사용 (가호 + 관측)</span><span class="big">${star}</span></div>
+  <div class="rs"><span class="lab">가호</span><span class="val">${D.buffs.filter(b=>S.buffs[b.name]).map(b=>`${esc(b.kn||b.name)} ${LV[S.buffs[b.name]]}`).join("<br>")||"없음"}</span></div>
+  <div class="rs"><span class="lab">시작 키워드 · 기프트</span><span class="val">${S.startKw?kwTag(S.startKw):"-"} ${S.startGifts.map(id=>esc(gN(giftBy(id))||id)).join(", ")}</span></div>
+  <div class="rs"><span class="lab">관측</span><span class="val">${S.observe.map(id=>esc(gN(giftBy(id))||id)).join("<br>")||"없음"}</span></div>
+  <div class="rs"><span class="lab">기프트 우선순위</span><span class="val">${S.tierNames.map((n,t)=>{const c=S.prio.filter(x=>tierOf(x)===t).length;return c?`<span class="pr t${t} static">${esc(n)}</span> ${c}개`:"";}).filter(Boolean).join("<br>")||"없음"}${S.prio.filter(x=>tierOf(x)===0).length?`<br><span class="muted">${S.prio.filter(x=>tierOf(x)===0).slice(0,6).map(id=>esc(gN(giftBy(id)))).join(", ")}</span>`:""}</span></div>
+  <div class="rs"><span class="lab">경로 (${S.mode==="hard"?"하드":"노말"})</span><span class="val">${rf.map(f=>{const p=D.packs.find(x=>x.n===route[f]);return `<b>${f}F</b> ${esc(p?pN(p):route[f])}`;}).join("<br>")||"아직 없음"}</span></div>
+  <button class="btn ghost" id="reset">계획 초기화</button>`;
+}
+
+/* ---------- 라우팅·이벤트 ---------- */
+/* ---------- 공유 빌드 (db) ---------- */
+const SH={sb:null,me:null,state:"loading",rows:[],err:"",busy:false,msg:"",title:"",note:"",nick:"",open:null,loadArm:null,delArm:null};
+try{SH.nick=localStorage.getItem("md8-nick")||"";}catch(e){}
+const PLAN_KEYS=["deck","order","buffs","startKw","startGifts","observe","mode","route","prio","tier","tierNames"];
+function planOf(){const o={};PLAN_KEYS.forEach(k=>o[k]=JSON.parse(JSON.stringify(S[k]??null)));return o;}
+/* 공유 빌드: Supabase (config.js 의 SUPABASE_URL / SUPABASE_KEY). 방문자는 로그인 없이 익명 계정을 자동으로 받아요. */
+async function initShare(){
+  const C=window.PLANNER_CONFIG||{};
+  if(!C.SUPABASE_URL||!C.SUPABASE_KEY||!window.supabase){SH.state="off";return rerenderShare();}
+  try{
+    SH.sb=window.supabase.createClient(C.SUPABASE_URL,C.SUPABASE_KEY,{auth:{persistSession:true,autoRefreshToken:true}});
+    let {data:{session}}=await SH.sb.auth.getSession();
+    if(!session){const r=await SH.sb.auth.signInAnonymously(); if(r.error) throw r.error; session=r.data.session;}
+    SH.me=session.user.id;
+    await loadBuilds();
+  }catch(e){SH.state="error";SH.err=e&&e.message||"";rerenderShare();}
+}
+async function loadBuilds(){
+  const {data,error}=await SH.sb.from("builds").select("id,user_id,nick,title,note,plan,created_at").order("created_at",{ascending:false}).limit(500);
+  if(error){SH.state="error";SH.err=error.message;return rerenderShare();}
+  SH.rows=data||[];SH.state="ready";rerenderShare();
+}
+function rerenderShare(){ if(cur()==="share") render(true); }
+function allBuilds(){return SH.rows.filter(r=>r&&r.plan).map(r=>({id:r.id,uid:r.user_id,nick:r.nick,title:r.title,note:r.note,plan:r.plan,savedAt:Date.parse(r.created_at)||0}));}
+function myItems(){return SH.rows.filter(r=>r.user_id===SH.me);}
+async function shareOp(fn,ok){
+  SH.busy=true;rerenderShare();
+  try{const {error}=await fn(); if(error) throw error; SH.msg=ok; await loadBuilds();}
+  catch(e){const m=(e&&e.message)||""; SH.msg=m.includes("limit")?"빌드는 10개까지 올릴 수 있어요. 하나를 지우고 다시 눌러 주세요.":"저장하지 못했어요. 잠시 뒤 다시 눌러 주세요.";}
+  SH.busy=false;rerenderShare();
+}
+function buildCard(b){
+  const P=b.plan||{}, mine=b.uid===SH.me, key=b.uid+"/"+b.id, open=SH.open===key;
+  const who=mine?"나":(b.nick||"익명");
+  const order=Array.isArray(P.order)?P.order:[]; const deck=P.deck||{};
+  const kwc={}; order.forEach(s=>{const i=idBy(deck[s]);i&&i.k.forEach(k=>kwc[k]=(kwc[k]||0)+1);});
+  const buffs=D.buffs.filter(x=>P.buffs&&P.buffs[x.name]);
+  const route=(P.route&&P.route[P.mode||"hard"])||{}; const rf=Object.keys(route).map(Number).sort((a,b)=>a-b);
+  const tierNames=Array.isArray(P.tierNames)?P.tierNames:S.tierNames; const tier=P.tier||{}; const prio=Array.isArray(P.prio)?P.prio:[];
+  const d=b.savedAt?new Date(b.savedAt):null;
+  return `<article class="bc${open?" open":""}">
+   <div class="bch"><div><h3>${esc(b.title||"이름 없는 빌드")}</h3><span class="muted">${esc(who)}${d?` · ${d.getMonth()+1}/${d.getDate()} ${String(d.getHours()).padStart(2,"0")}:${String(d.getMinutes()).padStart(2,"0")}`:""}</span></div>
+    <div class="row">${P.startKw?kwTag(P.startKw):""}${Object.entries(kwc).sort((a,c)=>c[1]-a[1]).slice(0,3).map(([k,c])=>`${kwTag(k)}${c}`).join(" ")}</div></div>
+   <div class="bcdeck">${order.slice(0,7).map(s=>{const i=idBy(deck[s]);return `<span class="mini" title="${esc(SIN_KR[s]||s)} · ${esc(iP(i))}">${img("id",i?.n,"",i?.n)}<b>${esc(SIN_KR[s]||"")}</b></span>`;}).join("")}</div>
+   ${b.note?`<p class="bnote">${esc(b.note)}</p>`:""}
+   ${open?`<div class="bcd">
+     <div><span class="lab">출전 순서</span><ol class="blist">${order.map(s=>`<li>${esc(SIN_KR[s]||s)} · ${esc(iP(idBy(deck[s])))}</li>`).join("")}</ol></div>
+     <div><span class="lab">가호</span><p>${buffs.map(x=>`${esc(x.kn||x.name)} ${LV[P.buffs[x.name]]||""}`).join("<br>")||"없음"}</p>
+      <span class="lab">시작 기프트</span><p>${(P.startGifts||[]).map(id=>esc(gN(giftBy(id))||id)).join(", ")||"없음"}</p>
+      <span class="lab">관측</span><p>${(P.observe||[]).map(id=>esc(gN(giftBy(id))||id)).join(", ")||"없음"}</p></div>
+     <div><span class="lab">경로 (${P.mode==="normal"?"노말":"하드"})</span><p>${rf.map(f=>{const p=D.packs.find(x=>x.n===route[f]);return `${f}F ${esc(p?pN(p):route[f])}`;}).join("<br>")||"없음"}</p></div>
+     <div><span class="lab">기프트 우선순위</span>${tierNames.map((n,t)=>{const ids=prio.filter(id=>tier[id]===t);return ids.length?`<p><span class="pr t${t} static">${esc(n)}</span> ${ids.map(id=>esc(gN(giftBy(id))||id)).join(", ")}</p>`:"";}).join("")||"<p>없음</p>"}</div>
+   </div>`:""}
+   <div class="row bca"><button class="btn ghost" data-bopen="${esc(key)}">${open?"접기":"자세히"}</button>
+    <button class="btn" data-bload="${esc(key)}">${SH.loadArm===key?"한 번 더 누르면 내 계획을 이걸로 바꿔요":"내 계획으로 불러오기"}</button>
+    ${mine?`<button class="btn ghost" data-bdel="${esc(b.id)}">${SH.delArm===b.id?"한 번 더 누르면 삭제":"삭제"}</button>`:""}</div>
+  </article>`;
+}
+function vShare(){
+  const head=`<div class="vh"><h2>공유 빌드</h2></div>
+  <p class="lead">지금 짜 둔 편성, 가호, 시작 키워드·기프트, 관측, 팩 경로, 기프트 우선순위를 한 번에 올려서 이 사이트를 여는 사람들과 같이 봐요. 로그인은 필요 없고, 내 빌드는 이 브라우저에서만 지울 수 있어요. 다른 사람 빌드는 "내 계획으로 불러오기"를 누르면 각 탭에서 그대로 볼 수 있어요.</p>`;
+  if(SH.state==="off") return head+`<p class="empty">공유 기능이 아직 설정되지 않았어요. (config.js 에 Supabase 주소와 키를 넣으면 켜져요)</p>`;
+  if(SH.state==="loading") return head+`<p class="empty">공유 빌드를 불러오는 중…</p>`;
+  if(SH.state==="error") return head+`<p class="empty">공유 빌드를 불러오지 못했어요. 페이지를 다시 열어 주세요.</p><p class="note">${esc(SH.err)}</p>`;
+  const builds=allBuilds(), mine=myItems();
+  return head+`${SH.state==="slow"?'<p class="note">서버 응답이 늦어요. 보이는 목록이 최신이 아닐 수 있어요.</p>':""}
+  <div class="savebox">
+   <h3>지금 계획 공유하기</h3>
+   <div class="row"><input id="bnick" type="text" maxlength="20" placeholder="닉네임 (선택)" value="${esc(SH.nick)}" style="flex:0 1 160px"><input id="btitle" type="text" maxlength="40" placeholder="빌드 이름 (예: 호흡 참격 하드 15층)" value="${esc(SH.title)}"></div>
+   <textarea id="bnote" maxlength="400" placeholder="한 줄 설명 (선택)">${esc(SH.note)}</textarea>
+   <div class="row"><button class="btn" data-bsave="1" ${SH.busy?"disabled":""}>공유하기</button><span class="muted">${esc(SH.msg)}</span><span class="muted">내 빌드 ${mine.length} / 10</span></div>
+  </div>
+  <h3 style="font-size:15px;margin:20px 0 10px">공유된 빌드 ${builds.length}개</h3>
+  ${builds.length?`<div class="builds">${builds.map(buildCard).join("")}</div>`:'<p class="empty">아직 공유된 빌드가 없어요. 위에서 첫 빌드를 올려 보세요.</p>'}`;
+}
+const VIEWS={deck:vDeck,grace:vGrace,keyword:vKeyword,observe:vObserve,packs:vPacks,prio:vPrio,gifts:vGifts,notes:vNotes,share:vShare};
+const cur=()=>VIEWS[location.hash.slice(1)]?location.hash.slice(1):"deck";
+function render(keepFocus){
+  if(!D) return;
+  const v=cur(); const ae=document.activeElement, aid=ae&&ae.id, pos=ae&&ae.selectionStart;
+  document.getElementById("view").innerHTML=VIEWS[v]();
+  document.getElementById("run").innerHTML=vRun();
+  document.querySelectorAll("#steps a").forEach(a=>a.classList.toggle("on",a.dataset.v===v));
+  if(keepFocus&&aid){const el=document.getElementById(aid); if(el){el.focus(); try{el.setSelectionRange(pos,pos);}catch(e){}}}
+}
+function upd(){save();render();}
+document.addEventListener("click",e=>{
+  const t=e.target.closest("button,[data-ord]"); if(!t) return; const d=t.dataset;
+  if(d.ord){e.stopPropagation(); const s=d.ord,i=S.order.indexOf(s); if(i>=0) S.order.splice(i,1); else if(S.order.length<7) S.order.push(s); else {S.order.pop(); S.order.push(s);} return upd();}
+  if(d.sinner){ui.sinner=d.sinner; return render();}
+  if(d.equip){S.deck[ui.sinner]=d.equip; return upd();}
+  if(d.dkw!==undefined){ui.deckKw=ui.deckKw===d.dkw?"":d.dkw; return render();}
+  if(d.buff){S.buffs[d.buff]=+d.lv; if(!+d.lv) delete S.buffs[d.buff]; S.startGifts=S.startGifts.slice(0,startSlots()); return upd();}
+  if(d.skw){if(S.startKw!==d.skw){S.startKw=d.skw;S.startGifts=[];ui.okw=d.skw;} return upd();}
+  if(d.sg){const i=S.startGifts.indexOf(d.sg); if(i>=0) S.startGifts.splice(i,1); else {if(S.startGifts.length>=startSlots()) S.startGifts.shift(); S.startGifts.push(d.sg);} return upd();}
+  if(d.obs){ui.osel=d.obs; const i=S.observe.indexOf(d.obs); if(i>=0) S.observe.splice(i,1); else if(S.observe.length<3) S.observe.push(d.obs); return upd();}
+  if(d.unobs){S.observe=S.observe.filter(x=>x!==d.unobs); return upd();}
+  if(d.okw!==undefined){ui.okw=d.okw; return render();}
+  if(d.otier!==undefined){ui.otier=d.otier; return render();}
+  if(d.gkw!==undefined){ui.gkw=d.gkw; return render();}
+  if(d.gtier!==undefined){ui.gtier=d.gtier; return render();}
+  if(d.gsel){ui.gsel=ui.gsel===d.gsel?null:d.gsel; return render();}
+  if(d.mode){S.mode=d.mode; return upd();}
+  if(d.floor){ui.floor=+d.floor; ui.psel=null; return render();}
+  if(d.pack){const r=S.route[S.mode]=S.route[S.mode]||{}; if(r[ui.floor]===d.pack) delete r[ui.floor]; else r[ui.floor]=d.pack; ui.psel=null; upd(); const ps=document.querySelector(".packsel"); if(ps) ps.scrollIntoView({block:"start"}); return;}
+  if(d.psel){ui.psel=ui.psel===d.psel?null:d.psel; return render();}
+  if(d.pkkw){ui.pkKw=!ui.pkKw; return render();}
+  if(d.settier!==undefined){setTier(d.gid,+d.settier); return upd();}
+  if(d.pmove){const id=ui.rsel,t=tierOf(id); const same=S.prio.filter(x=>tierOf(x)===t); const i=same.indexOf(id),j=i+(+d.pmove); if(j<0||j>=same.length) return; const a=S.prio.indexOf(same[i]),b=S.prio.indexOf(same[j]); [S.prio[a],S.prio[b]]=[S.prio[b],S.prio[a]]; return upd();}
+  if(d.rkw!==undefined){ui.rkw=d.rkw; return render();}
+  if(d.rtier!==undefined){ui.rtier=d.rtier; return render();}
+  if(d.rsel){ui.rsel=ui.rsel===d.rsel?null:d.rsel; return render();}
+  if(d.bsave){ if(!SH.sb||!SH.me||SH.busy) return; if(myItems().length>=10){SH.msg="빌드는 10개까지 올릴 수 있어요. 하나를 지우고 다시 눌러 주세요.";return render();}
+    const row={nick:(SH.nick||"").trim().slice(0,20),title:(SH.title||"").trim().slice(0,40)||"이름 없는 빌드",note:(SH.note||"").trim().slice(0,400),plan:planOf()}; SH.title="";SH.note=""; shareOp(()=>SH.sb.from("builds").insert(row),"공유했어요."); return; }
+  if(d.bdel){ if(SH.delArm!==d.bdel){SH.delArm=d.bdel;return render();} SH.delArm=null; shareOp(()=>SH.sb.from("builds").delete().eq("id",d.bdel),"삭제했어요."); return; }
+  if(d.bopen){SH.open=SH.open===d.bopen?null:d.bopen; return render();}
+  if(d.bload){ if(SH.loadArm!==d.bload){SH.loadArm=d.bload;return render();} SH.loadArm=null; const b=allBuilds().find(x=>x.uid+"/"+x.id===d.bload); if(b&&b.plan){PLAN_KEYS.forEach(k=>{if(b.plan[k]!==undefined&&b.plan[k]!==null) S[k]=JSON.parse(JSON.stringify(b.plan[k]));}); SH.msg=`"${b.title}"을(를) 불러왔어요.`; upd();} return; }
+  if(t.id==="reset"){ if(t.dataset.armed){S={deck:{},order:[],buffs:{},startKw:"",startGifts:[],observe:[],mode:S.mode,route:{},memo:S.memo,prio:S.prio,tier:S.tier,tierNames:S.tierNames};defaultDeck();upd();} else {t.dataset.armed="1";t.textContent="한 번 더 누르면 초기화";} }
+});
+document.addEventListener("input",e=>{
+  const t=e.target;
+  if(t.id==="oq"){ui.oq=t.value;render(true);}
+  else if(t.id==="gq"){ui.gq=t.value;render(true);}
+  else if(t.id==="rq"){ui.rq=t.value;render(true);}
+  else if(t.dataset.tname!==undefined){S.tierNames[+t.dataset.tname]=t.value||"칸";save();}
+  else if(t.dataset.memo){S.memo[t.dataset.memo]=t.value;save();}
+  else if(t.id==="btitle"){SH.title=t.value;}
+  else if(t.id==="bnote"){SH.note=t.value;}
+  else if(t.id==="bnick"){SH.nick=t.value;try{localStorage.setItem("md8-nick",t.value);}catch(e){}}
+});
+addEventListener("hashchange",()=>{render();scrollTo({top:0});});
+
+function fillImgs(cat){document.querySelectorAll(`img[data-img="${cat}"]:not([src])`).forEach(el=>{const s=IMG[cat][el.dataset.key]; if(s) el.src=s;});}
+fetch("data.json").then(r=>r.json()).then(d=>{
+  D=d; defaultDeck(); render(); initShare();
+  ["id","pack","gift","buff","trial"].forEach(c=>fetch(`img-${c}.json`).then(r=>r.json()).then(m=>{IMG[c]=m;fillImgs(c);}).catch(()=>{}));
+}).catch(()=>{document.getElementById("view").innerHTML='<p class="empty">데이터 파일을 불러오지 못했어요. 페이지를 새로고침해 주세요.</p>';});
+new MutationObserver(()=>Object.keys(IMG).forEach(fillImgs)).observe(document.getElementById("wrap")||document.body,{childList:true,subtree:true});
+</script>
+</body></html>
