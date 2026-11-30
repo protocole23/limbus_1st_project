@@ -276,6 +276,7 @@ body.nomd nav.main{border-bottom:1px solid var(--line);margin-bottom:18px}
 .hc:hover{border-color:var(--gold)}
 .hc .bg{position:absolute;inset:0;display:flex;gap:0;opacity:.55}
 .hc .bg img{flex:1;min-width:0;height:100%;object-fit:cover}
+.hc .bg.ct{align-items:flex-start;padding:18px 10px 0;gap:6px}.hc .bg.ct img{height:auto;aspect-ratio:1;object-fit:contain}
 .hc::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 20%,rgba(18,17,20,.96) 75%)}
 .hc>*:not(.bg){position:relative;z-index:1}
 .hc h3{margin:0;font-family:var(--serif);font-size:22px}
@@ -325,9 +326,10 @@ body.nomd nav.main{border-bottom:1px solid var(--line);margin-bottom:18px}
   <nav class="main" id="mainnav">
     <a href="#home" data-m="home">홈</a>
     <a href="#deck" data-m="md">거울던전</a>
-    <a href="#allpacks" data-m="allpacks">모든 팩</a>
+    <a href="#allpacks" data-m="allpacks">팩</a>
     <a href="#ids" data-m="ids">인격</a>
     <a href="#egos" data-m="egos">E.G.O</a>
+    <a href="#events" data-m="events">이벤트 선택지</a>
   </nav>
   <nav class="steps" id="steps">
     <a href="#deck" data-v="deck"><span class="n">1</span>인격 편성</a>
@@ -337,7 +339,6 @@ body.nomd nav.main{border-bottom:1px solid var(--line);margin-bottom:18px}
     <a href="#packs" data-v="packs"><span class="n">5</span>팩 선택</a>
     <span class="gap"></span>
     <a href="#prio" data-v="prio">기프트 우선순위</a>
-    <a href="#events" data-v="events">이벤트 선택지</a>
     <a href="#gifts" data-v="gifts">기프트 도감</a>
     <a href="#notes" data-v="notes">메모</a>
     <span class="gap"></span>
@@ -711,7 +712,7 @@ function vEvents(){
 }
 
 /* ---------- 섹션 구조 ---------- */
-const MD_VIEWS=["deck","grace","keyword","observe","packs","prio","events","gifts","notes","sheet","share"];
+const MD_VIEWS=["deck","grace","keyword","observe","packs","prio","gifts","notes","sheet","share"];
 const SINC={wrath:"#c8323a",lust:"#e07b2b",sloth:"#d9c23a",gluttony:"#7cbf3a",gloom:"#3aa7c8",pride:"#3a5fc8",envy:"#8a4ac8"};
 const sinTag=k=>k?`<span class="sinc" style="--sc:${SINC[k]}">${SIN[k]}</span>`:"";
 const TYPE_KR={Slash:"참격",Pierce:"관통",Blunt:"타격",Guard:"방어",Evade:"회피",Counter:"반격"};
@@ -731,10 +732,11 @@ function vHome(){
   return `<section class="hero"><h2 style="font-family:var(--serif);font-size:28px;margin:0">어서 와요, 관리자님.</h2>
    <p>거울던전 계획을 짜고, 팩·인격·E.G.O를 찾아보는 개인 공략 노트예요.</p></section>
   <div class="homeg">
-   <a class="hc" href="#deck"><span class="bg">${sel||pk}</span><span class="cnt">MIRROR DUNGEON</span><h3>거울던전</h3><p>편성 → 가호 → 시작 키워드 → 관측 → 층별 팩, 이벤트 선택지와 한눈에 보기</p></a>
-   <a class="hc" href="#allpacks"><span class="bg">${pk}</span><span class="cnt">${D.packs.length} PACKS</span><h3>모든 팩</h3><p>테마팩 전체와 팩별로 나오는 E.G.O 기프트, 팩 이벤트</p></a>
+   <a class="hc" href="#deck"><span class="bg">${sel||pk}</span><span class="cnt">MIRROR DUNGEON</span><h3>거울던전</h3><p>편성 → 가호 → 시작 키워드 → 관측 → 층별 팩, 우선순위표와 한눈에 보기</p></a>
+   <a class="hc" href="#allpacks"><span class="bg">${pk}</span><span class="cnt">${D.packs.length} PACKS</span><h3>팩</h3><p>테마팩 전체와 팩별로 나오는 E.G.O 기프트, 팩 이벤트</p></a>
    <a class="hc" href="#ids"><span class="bg">${ids}</span><span class="cnt">${D.ids.length} IDENTITIES</span><h3>인격</h3><p>지금까지 나온 인격과 동기화 단계별 스킬·패시브</p></a>
    <a class="hc" href="#egos"><span class="bg">${eg}</span><span class="cnt">${DATA.ego?DATA.ego.length:""} E.G.O</span><h3>E.G.O</h3><p>수감자별 E.G.O 이미지와 동기화 단계별 각성·침식 스킬</p></a>
+   <a class="hc" href="#events"><span class="bg ct">${D.gifts.slice(0,4).map(g=>img("gift",g.id,"",gN(g))).join("")}</span><span class="cnt">${EV?EV.length:""} EVENTS</span><h3>이벤트 선택지</h3><p>환상체·테마팩 이벤트의 선택지, 판정, 결과</p></a>
   </div>`;
 }
 
@@ -744,7 +746,7 @@ function vAllPacks(){
   const list=D.packs.filter(p=>(!PU.cat||p.c===PU.cat)&&(!PU.floor||(PU.mode==="hard"?p.hf:p.nf).includes(PU.floor))&&(!q||[p.n,p.kn,(p.kb||p.b).join(" ")].join(" ").toLowerCase().includes(q)));
   const cats=[...new Set(D.packs.map(p=>p.c))];
   const p=PU.sel&&D.packs.find(x=>x.n===PU.sel);
-  return `<div class="vh"><h2>모든 팩</h2><span class="muted">${list.length} / ${D.packs.length}개</span></div>
+  return `<div class="vh"><h2>팩</h2><span class="muted">${list.length} / ${D.packs.length}개</span></div>
   ${p?packDetail(p):""}
   <div class="row" style="margin-bottom:8px"><input type="search" id="pkq" placeholder="팩·보스 이름 검색" value="${esc(PU.q)}">
    <div class="seg"><button data-pumode="normal" aria-pressed="${PU.mode==="normal"}">노말</button><button data-pumode="hard" aria-pressed="${PU.mode==="hard"}">하드</button></div></div>
