@@ -5,7 +5,7 @@
 <script src="config.js"></script>
 <style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 </head><body>
-<title>별빛 사무소 · 거울던전 런 플래너</title>
+<title>별빛 사무소</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@700;900&family=Oswald:wght@500;600&display=swap">
 <style>
@@ -196,13 +196,50 @@ textarea{width:100%;font:inherit;min-height:90px;background:var(--panel);border:
 .tip p{margin:0;font-size:13px;color:var(--muted)}
 .empty{color:var(--muted);padding:12px 0}
 
+/* 한눈에 보기 */
+.sheet{background:var(--panel);border:1px solid var(--gold);padding:16px;display:flex;flex-direction:column;gap:16px}
+.shh{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px}
+.shh h3{margin:0;font-family:var(--serif);font-size:22px}
+.shs h4{margin:0 0 8px;font-size:13px;color:var(--gold);letter-spacing:.04em;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.shs h4 .muted{font-weight:400}
+.shdeck{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.shid{position:relative;background:var(--panel2);border:1px solid var(--line);display:flex;flex-direction:column;min-width:0}
+.shid img{width:100%;aspect-ratio:537/827;object-fit:cover;display:block}
+.shid .o{position:absolute;top:0;left:0;min-width:22px;height:22px;display:grid;place-items:center;font-family:var(--num);font-size:13px;background:var(--red);color:#fff}
+.shid .c{padding:4px 5px 6px;font-size:11px;line-height:1.25;display:flex;flex-direction:column;gap:2px}
+.shid .c b{font-size:12px}
+.shid .c .muted{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.shsub{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;align-items:center;font-size:12px}
+.shsub .mini{width:44px}
+.shgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.shicons{display:flex;flex-wrap:wrap;gap:6px}
+.shi{width:84px;background:var(--panel2);border:1px solid var(--line);padding:5px 3px;display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;font-size:10.5px;line-height:1.2}
+.shi img{width:44px;height:44px;object-fit:contain}
+.shi .lvl{font-family:var(--num);color:var(--gold);font-size:11px}
+.shtier{display:grid;grid-template-columns:96px minmax(0,1fr);border:1px solid var(--line);margin-bottom:4px}
+.shtier .tlab{font-weight:900;font-size:13px}
+.shtier .tcells{padding:6px;gap:4px}
+.shtier .tg{width:64px}.shtier .tg img{width:40px;height:40px}
+.shroute{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:6px}
+.shp{display:grid;grid-template-columns:34px minmax(0,1fr);gap:6px;align-items:center;background:var(--panel2);border:1px solid var(--line);padding:4px 6px 4px 4px;font-size:11.5px;line-height:1.25;min-width:0}
+.shp img{width:34px;aspect-ratio:380/700;object-fit:cover}
+.shp .f{font-family:var(--num);color:var(--red);font-size:14px;display:block}
+.shp.none{opacity:.45}
+.savedl{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
+.sv{background:var(--panel);border:1px solid var(--line);padding:10px;text-align:left;display:flex;flex-direction:column;gap:6px}
+.sv.on{border-color:var(--gold);background:var(--gold-dim)}
+.sv b{font-size:14px}
+.sv .bcdeck{grid-template-columns:repeat(7,minmax(0,1fr))}
+@media (max-width:640px){.shdeck{grid-template-columns:repeat(4,minmax(0,1fr))}.shtier{grid-template-columns:70px minmax(0,1fr)}}
+@media print{nav.steps,aside.run,header.top,.noprint{display:none!important}.layout{display:block}body{background:#121114}}
+
 @media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)} aside.run{position:static;max-height:none}}
 @media (max-width:640px){.deck{grid-template-columns:repeat(4,minmax(0,1fr))}.kws{grid-template-columns:repeat(2,minmax(0,1fr))}.slot .pf{display:none}.slot .cap{margin-top:-34px}}
 </style>
 
 <div class="wrap">
   <header class="top">
-    <div class="brand"><small>Season 8 · Mirror of Sisyphe · 거울던전 런 플래너</small><h1>별빛 사무소</h1></div>
+    <div class="brand"><small>Season 8 · Mirror of Sisyphe</small><h1>별빛 사무소</h1></div>
     <div class="src">데이터·이미지: <a href="https://limbuscompany.wiki.gg/wiki/Mirror_of_Sisyphe" target="_blank" rel="noopener">Limbus Company Wiki</a> (2026-11-30 수집) · 한국어 이름·효과: 게임 텍스트 데이터 (최신 일부는 영문)</div>
   </header>
 
@@ -217,6 +254,7 @@ textarea{width:100%;font:inherit;min-height:90px;background:var(--panel);border:
     <a href="#gifts" data-v="gifts">기프트 도감</a>
     <a href="#notes" data-v="notes">메모</a>
     <span class="gap"></span>
+    <a href="#sheet" data-v="sheet">한눈에 보기 · 저장</a>
     <a href="#share" data-v="share">공유 빌드</a>
   </nav>
 
@@ -440,6 +478,7 @@ function vRun(){
   <div class="rs"><span class="lab">관측</span><span class="val">${S.observe.map(id=>esc(gN(giftBy(id))||id)).join("<br>")||"없음"}</span></div>
   <div class="rs"><span class="lab">기프트 우선순위</span><span class="val">${S.tierNames.map((n,t)=>{const c=S.prio.filter(x=>tierOf(x)===t).length;return c?`<span class="pr t${t} static">${esc(n)}</span> ${c}개`:"";}).filter(Boolean).join("<br>")||"없음"}${S.prio.filter(x=>tierOf(x)===0).length?`<br><span class="muted">${S.prio.filter(x=>tierOf(x)===0).slice(0,6).map(id=>esc(gN(giftBy(id)))).join(", ")}</span>`:""}</span></div>
   <div class="rs"><span class="lab">경로 (${S.mode==="hard"?"하드":"노말"})</span><span class="val">${rf.map(f=>{const p=D.packs.find(x=>x.n===route[f]);return `<b>${f}F</b> ${esc(p?pN(p):route[f])}`;}).join("<br>")||"아직 없음"}</span></div>
+  <a class="btn" href="#sheet" style="text-align:center;text-decoration:none">한눈에 보기 · 저장</a>
   <button class="btn ghost" id="reset">계획 초기화</button>`;
 }
 
@@ -489,14 +528,7 @@ function buildCard(b){
     <div class="row">${P.startKw?kwTag(P.startKw):""}${Object.entries(kwc).sort((a,c)=>c[1]-a[1]).slice(0,3).map(([k,c])=>`${kwTag(k)}${c}`).join(" ")}</div></div>
    <div class="bcdeck">${order.slice(0,7).map(s=>{const i=idBy(deck[s]);return `<span class="mini" title="${esc(SIN_KR[s]||s)} · ${esc(iP(i))}">${img("id",i?.n,"",i?.n)}<b>${esc(SIN_KR[s]||"")}</b></span>`;}).join("")}</div>
    ${b.note?`<p class="bnote">${esc(b.note)}</p>`:""}
-   ${open?`<div class="bcd">
-     <div><span class="lab">출전 순서</span><ol class="blist">${order.map(s=>`<li>${esc(SIN_KR[s]||s)} · ${esc(iP(idBy(deck[s])))}</li>`).join("")}</ol></div>
-     <div><span class="lab">가호</span><p>${buffs.map(x=>`${esc(x.kn||x.name)} ${LV[P.buffs[x.name]]||""}`).join("<br>")||"없음"}</p>
-      <span class="lab">시작 기프트</span><p>${(P.startGifts||[]).map(id=>esc(gN(giftBy(id))||id)).join(", ")||"없음"}</p>
-      <span class="lab">관측</span><p>${(P.observe||[]).map(id=>esc(gN(giftBy(id))||id)).join(", ")||"없음"}</p></div>
-     <div><span class="lab">경로 (${P.mode==="normal"?"노말":"하드"})</span><p>${rf.map(f=>{const p=D.packs.find(x=>x.n===route[f]);return `${f}F ${esc(p?pN(p):route[f])}`;}).join("<br>")||"없음"}</p></div>
-     <div><span class="lab">기프트 우선순위</span>${tierNames.map((n,t)=>{const ids=prio.filter(id=>tier[id]===t);return ids.length?`<p><span class="pr t${t} static">${esc(n)}</span> ${ids.map(id=>esc(gN(giftBy(id))||id)).join(", ")}</p>`:"";}).join("")||"<p>없음</p>"}</div>
-   </div>`:""}
+   ${open?sheet(P,b.title,who):""}
    <div class="row bca"><button class="btn ghost" data-bopen="${esc(key)}">${open?"접기":"자세히"}</button>
     <button class="btn" data-bload="${esc(key)}">${SH.loadArm===key?"한 번 더 누르면 내 계획을 이걸로 바꿔요":"내 계획으로 불러오기"}</button>
     ${mine?`<button class="btn ghost" data-bdel="${esc(b.id)}">${SH.delArm===b.id?"한 번 더 누르면 삭제":"삭제"}</button>`:""}</div>
@@ -519,13 +551,61 @@ function vShare(){
   <h3 style="font-size:15px;margin:20px 0 10px">공유된 빌드 ${builds.length}개</h3>
   ${builds.length?`<div class="builds">${builds.map(buildCard).join("")}</div>`:'<p class="empty">아직 공유된 빌드가 없어요. 위에서 첫 빌드를 올려 보세요.</p>'}`;
 }
-const VIEWS={deck:vDeck,grace:vGrace,keyword:vKeyword,observe:vObserve,packs:vPacks,prio:vPrio,gifts:vGifts,notes:vNotes,share:vShare};
+
+
+/* ---------- 한눈에 보기 ---------- */
+const SAVEKEY="md8-saved";
+let SAVED=[]; try{SAVED=JSON.parse(localStorage.getItem(SAVEKEY)||"[]");if(!Array.isArray(SAVED))SAVED=[];}catch(e){}
+const saveSaved=()=>{try{localStorage.setItem(SAVEKEY,JSON.stringify(SAVED));}catch(e){}};
+const SV={sel:null,title:"",msg:"",delArm:null,loadArm:null};
+function sheet(P,title,sub){
+  P=P||{}; const order=Array.isArray(P.order)?P.order:[], deck=P.deck||{};
+  const bench=SINNERS.filter(s=>!order.includes(s));
+  const kwc={}; order.forEach(s=>{const i=idBy(deck[s]);i&&i.k.forEach(k=>kwc[k]=(kwc[k]||0)+1);});
+  const pb=P.buffs||{}, buffs=D.buffs.filter(b=>pb[b.name]);
+  const bcost=buffs.reduce((a,b)=>a+pb[b.name]*b.cost,0), obs=Array.isArray(P.observe)?P.observe:[], sg=Array.isArray(P.startGifts)?P.startGifts:[];
+  const tn=Array.isArray(P.tierNames)?P.tierNames:S.tierNames, tier=P.tier||{}, prio=Array.isArray(P.prio)?P.prio:[];
+  const mode=P.mode==="normal"?"normal":"hard", max=mode==="hard"?15:5, route=(P.route&&P.route[mode])||{};
+  const gi=(id,extra="")=>{const g=giftBy(id);return `<span class="shi" title="${esc(gN(g))}">${img("gift",id,"",gN(g))}<span>${esc(gN(g)||id)}</span>${extra}</span>`;};
+  return `<section class="sheet">
+   <div class="shh"><div><span class="muted">${esc(sub||"")}</span><h3>${esc(title||"이번 런")}</h3></div>
+    <div class="row">${P.startKw?`<span class="muted">메인</span>${kwTag(P.startKw)}`:""}<span class="muted" style="margin-left:6px">출전 키워드</span>${Object.entries(kwc).sort((a,b)=>b[1]-a[1]).map(([k,c])=>`${kwTag(k)}${c}`).join(" ")||"-"}</div></div>
+   <div class="shs"><h4>인격 편성 <span class="muted">출전 ${order.length}명</span></h4>
+    <div class="shdeck">${order.map((s,n)=>{const i=idBy(deck[s]);return `<div class="shid">${img("id",i?.n,"",i?.n)}<span class="o">${n+1}</span><span class="c"><b>${esc(SIN_KR[s]||s)}</b><span class="muted">${esc(iP(i))}</span><span class="row">${(i?.k||[]).map(kwTag).join("")}</span></span></div>`;}).join("")||'<p class="empty">출전 인원이 없어요.</p>'}</div>
+    ${bench.length?`<div class="shsub"><span class="muted">교체</span>${bench.map(s=>{const i=idBy(deck[s]);return `<span class="mini" title="${esc(SIN_KR[s])} · ${esc(iP(i))}">${img("id",i?.n,"",i?.n)}<b>${esc(SIN_KR[s])}</b></span>`;}).join("")}</div>`:""}
+   </div>
+   <div class="shgrid">
+    <div class="shs"><h4>별의 가호 <span class="muted">별빛 ${bcost}</span></h4><div class="shicons">${buffs.map(b=>`<span class="shi">${img("buff",b.name,"",b.name)}<span>${esc(b.kn||b.name)}</span><span class="lvl">${LV[pb[b.name]]}</span></span>`).join("")||'<span class="muted">구매 안 함</span>'}</div></div>
+    <div class="shs"><h4>시작 기프트 ${P.startKw?kwTag(P.startKw):""}</h4><div class="shicons">${sg.map(id=>gi(id)).join("")||'<span class="muted">없음</span>'}</div></div>
+    <div class="shs"><h4>관측 기프트 <span class="muted">${obs.length}/3 · 별빛 ${OBS_COST[obs.length]||0}</span></h4><div class="shicons">${obs.map(id=>gi(id)).join("")||'<span class="muted">관측 안 함</span>'}</div></div>
+   </div>
+   <div class="shs"><h4>기프트 우선순위표</h4>${tn.map((n,t)=>{const ids=prio.filter(id=>tier[id]===t);return `<div class="shtier"><div class="tlab t${t}">${esc(n)}<span>${ids.length}</span></div><div class="tcells">${ids.map(id=>{const g=giftBy(id);return g?`<span class="tg" title="${esc(gN(g))}">${img("gift",id,"",gN(g))}<span>${esc(gN(g))}</span></span>`:"";}).join("")||'<span class="muted tempty">비어 있음</span>'}</div></div>`;}).join("")}</div>
+   <div class="shs"><h4>층별 팩 <span class="muted">${mode==="hard"?"하드":"노말"} · ${Object.keys(route).length}/${max}층</span></h4>
+    <div class="shroute">${Array.from({length:max},(_,k)=>k+1).map(f=>{const p=D.packs.find(x=>x.n===route[f]);return p?`<div class="shp">${img("pack",p.n,"",pN(p))}<span><span class="f">${f}F</span>${esc(pN(p))}</span></div>`:`<div class="shp none"><span></span><span><span class="f">${f}F</span>미정</span></div>`;}).join("")}</div></div>
+  </section>`;
+}
+function vSheet(){
+  const sel=SAVED.find(x=>x.id===SV.sel);
+  const shown=sel?sheet(sel.plan,sel.title,"저장한 계획 · "+new Date(sel.savedAt).toLocaleString("ko-KR",{month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit"})):sheet(planOf(),"지금 계획","편집 중");
+  return `<div class="vh"><h2>한눈에 보기</h2><button class="btn ghost noprint" onclick="print()">인쇄 / PDF</button></div>
+  <p class="lead noprint">편성, 가호, 시작·관측 기프트, 기프트 우선순위표, 층별 팩을 한 화면에 모았어요. 다 짰으면 이름을 붙여 저장해 두고, 아래 목록에서 눌러 언제든 다시 볼 수 있어요.</p>
+  <div class="savebox noprint" style="margin-bottom:14px"><h3>지금 계획 저장</h3>
+   <div class="row"><input id="svtitle" type="text" maxlength="40" placeholder="이름 (예: 화상 하드 15층)" value="${esc(SV.title)}"><button class="btn" data-svsave="1">저장</button><span class="muted">${esc(SV.msg)}</span></div></div>
+  ${sel?`<div class="row noprint" style="margin-bottom:10px"><button class="btn ghost" data-svsel="">← 지금 계획 보기</button><button class="btn" data-svload="${esc(sel.id)}">${SV.loadArm===sel.id?"한 번 더 누르면 지금 계획을 이걸로 바꿔요":"이 계획 불러와서 고치기"}</button><button class="btn ghost" data-svdel="${esc(sel.id)}">${SV.delArm===sel.id?"한 번 더 누르면 삭제":"삭제"}</button></div>`:""}
+  ${shown}
+  <h3 class="noprint" style="font-size:15px;margin:22px 0 10px">저장한 계획 ${SAVED.length}개</h3>
+  ${SAVED.length?`<div class="savedl noprint">${SAVED.map(x=>{const o=(x.plan.order||[]).slice(0,7);return `<button class="sv${SV.sel===x.id?" on":""}" data-svsel="${esc(x.id)}"><b>${esc(x.title)}</b><span class="muted">${new Date(x.savedAt).toLocaleDateString("ko-KR")} ${x.plan.startKw?kwTag(x.plan.startKw):""}</span><span class="bcdeck">${o.map(s=>{const i=idBy((x.plan.deck||{})[s]);return `<span class="mini">${img("id",i?.n,"",i?.n)}</span>`;}).join("")}</span></button>`;}).join("")}</div>`:'<p class="empty noprint">아직 저장한 계획이 없어요.</p>'}
+  <p class="note noprint">저장한 계획은 이 브라우저에만 남아요. 다른 사람과 보려면 공유 빌드 탭에서 올리세요.</p>`;
+}
+
+const VIEWS={sheet:vSheet,deck:vDeck,grace:vGrace,keyword:vKeyword,observe:vObserve,packs:vPacks,prio:vPrio,gifts:vGifts,notes:vNotes,share:vShare};
 const cur=()=>VIEWS[location.hash.slice(1)]?location.hash.slice(1):"deck";
 function render(keepFocus){
   if(!D) return;
   const v=cur(); const ae=document.activeElement, aid=ae&&ae.id, pos=ae&&ae.selectionStart;
   document.getElementById("view").innerHTML=VIEWS[v]();
   document.getElementById("run").innerHTML=vRun();
+  document.getElementById("run").hidden=v==="sheet"; document.querySelector(".layout").style.gridTemplateColumns=v==="sheet"?"minmax(0,1fr)":"";
   document.querySelectorAll("#steps a").forEach(a=>a.classList.toggle("on",a.dataset.v===v));
   if(keepFocus&&aid){const el=document.getElementById(aid); if(el){el.focus(); try{el.setSelectionRange(pos,pos);}catch(e){}}}
 }
@@ -559,6 +639,10 @@ document.addEventListener("click",e=>{
   if(d.bsave){ if(!SH.sb||!SH.me||SH.busy) return; if(myItems().length>=10){SH.msg="빌드는 10개까지 올릴 수 있어요. 하나를 지우고 다시 눌러 주세요.";return render();}
     const row={nick:(SH.nick||"").trim().slice(0,20),title:(SH.title||"").trim().slice(0,40)||"이름 없는 빌드",note:(SH.note||"").trim().slice(0,400),plan:planOf()}; SH.title="";SH.note=""; shareOp(()=>SH.sb.from("builds").insert(row),"공유했어요."); return; }
   if(d.bdel){ if(SH.delArm!==d.bdel){SH.delArm=d.bdel;return render();} SH.delArm=null; shareOp(()=>SH.sb.from("builds").delete().eq("id",d.bdel),"삭제했어요."); return; }
+  if(d.svsave){ const t=(SV.title||"").trim().slice(0,40)||("계획 "+(SAVED.length+1)); SAVED.unshift({id:"s"+Date.now().toString(36),title:t,savedAt:Date.now(),plan:planOf()}); SAVED=SAVED.slice(0,50); saveSaved(); SV.title=""; SV.sel=SAVED[0].id; SV.msg=`"${t}" 저장했어요.`; return render(); }
+  if(d.svsel!==undefined){SV.sel=d.svsel||null;SV.delArm=SV.loadArm=null;SV.msg="";render();scrollTo({top:0});return;}
+  if(d.svdel){ if(SV.delArm!==d.svdel){SV.delArm=d.svdel;return render();} SAVED=SAVED.filter(x=>x.id!==d.svdel); saveSaved(); SV.sel=null; SV.delArm=null; SV.msg="삭제했어요."; return render(); }
+  if(d.svload){ if(SV.loadArm!==d.svload){SV.loadArm=d.svload;return render();} const x=SAVED.find(y=>y.id===d.svload); if(x){PLAN_KEYS.forEach(k=>{if(x.plan[k]!==undefined&&x.plan[k]!==null) S[k]=JSON.parse(JSON.stringify(x.plan[k]));});} SV.loadArm=null; SV.sel=null; SV.msg=x?`"${x.title}"을(를) 불러왔어요. 각 탭에서 고칠 수 있어요.`:""; return upd(); }
   if(d.bopen){SH.open=SH.open===d.bopen?null:d.bopen; return render();}
   if(d.bload){ if(SH.loadArm!==d.bload){SH.loadArm=d.bload;return render();} SH.loadArm=null; const b=allBuilds().find(x=>x.uid+"/"+x.id===d.bload); if(b&&b.plan){PLAN_KEYS.forEach(k=>{if(b.plan[k]!==undefined&&b.plan[k]!==null) S[k]=JSON.parse(JSON.stringify(b.plan[k]));}); SH.msg=`"${b.title}"을(를) 불러왔어요.`; upd();} return; }
   if(t.id==="reset"){ if(t.dataset.armed){S={deck:{},order:[],buffs:{},startKw:"",startGifts:[],observe:[],mode:S.mode,route:{},memo:S.memo,prio:S.prio,tier:S.tier,tierNames:S.tierNames};defaultDeck();upd();} else {t.dataset.armed="1";t.textContent="한 번 더 누르면 초기화";} }
@@ -571,6 +655,7 @@ document.addEventListener("input",e=>{
   else if(t.dataset.tname!==undefined){S.tierNames[+t.dataset.tname]=t.value||"칸";save();}
   else if(t.dataset.memo){S.memo[t.dataset.memo]=t.value;save();}
   else if(t.id==="btitle"){SH.title=t.value;}
+  else if(t.id==="svtitle"){SV.title=t.value;}
   else if(t.id==="bnote"){SH.note=t.value;}
   else if(t.id==="bnick"){SH.nick=t.value;try{localStorage.setItem("md8-nick",t.value);}catch(e){}}
 });
