@@ -1,4 +1,4 @@
--- 거울던전 런 플래너: 공유 빌드 테이블
+-- 별빛 사무소(거울던전 런 플래너): 공유 빌드 테이블
 -- Supabase 대시보드 > SQL Editor 에 통째로 붙여넣고 Run 을 누르세요.
 create table if not exists public.builds (
   id uuid primary key default gen_random_uuid(),
