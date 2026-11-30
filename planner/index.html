@@ -313,6 +313,22 @@ body.nomd nav.main{border-bottom:1px solid var(--line);margin-bottom:18px}
 .risk{font-family:var(--num);font-size:11px;letter-spacing:.05em}
 @media (max-width:640px){.det{grid-template-columns:1fr}.det .art{max-width:200px}}
 
+.evlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px;margin-top:10px}
+.evb{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;text-align:left;background:var(--panel);border:1px solid var(--line);padding:9px 10px;font-size:13px}
+.evb.on{border-color:var(--gold);background:var(--gold-dim)}
+.evb .eg{margin-left:auto;display:flex;gap:2px}.evb .eg img{width:24px;height:24px;object-fit:contain}
+.evb .muted{font-size:11.5px;flex-basis:100%}
+.evwrap{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start}
+.evwrap .evart{position:sticky;top:70px}
+.pk.abno .abimg{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:14px;aspect-ratio:380/700;align-content:center;background:var(--panel2)}
+.pk.abno .abimg img{width:100%;aspect-ratio:1;object-fit:contain}
+@media (max-width:640px){.evwrap{grid-template-columns:1fr}.evwrap .evart{display:none}}
+
+.rkrow{display:grid;grid-template-columns:62px minmax(0,1fr);gap:8px;margin-bottom:8px;align-items:start}
+.rklab{font-family:var(--num);font-size:13px;letter-spacing:.06em;padding:6px 0;text-align:center;border:1px solid var(--line);background:var(--panel)}
+.rk-ZAYIN{color:#7fd07a}.rk-TETH{color:#7fb3e0}.rk-HE{color:#e0c23a}.rk-WAW{color:#b07ae0}.rk-ALEPH{color:#e0514a}
+@media (max-width:640px){.rkrow{grid-template-columns:1fr}.rklab{text-align:left;padding:2px 8px;width:max-content}}
+
 @media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)} aside.run{position:static;max-height:none}}
 @media (max-width:640px){.deck{grid-template-columns:repeat(4,minmax(0,1fr))}.kws{grid-template-columns:repeat(2,minmax(0,1fr))}.slot .pf{display:none}.slot .cap{margin-top:-34px}}
 </style>
@@ -383,13 +399,14 @@ const gN=g=>g?(g.kn||g.n):"", gD=g=>g?(g.kd||g.d):"", pN=p=>p.kn||p.n, iP=i=>i?(
 const CAT_KR={"Canto Themes":"칸토 테마","Intervallo Themes":"인터발로 테마","Walpurgis Night Themes":"발푸르기스의 밤 테마","Refraction Railway Themes":"굴절 철도 테마","Sin Affinity Themes":"죄악 속성 테마","Attack Type Themes":"공격 유형 테마","Status Keyword Themes":"상태이상 키워드 테마","EXTREME Exclusive Themes":"익스트림 전용 테마","Special Themes":"특수 테마"};
 const lenKr=s=>s.replace(/(\d+) nodes?/,"$1칸").replace("(fixed layout)","· 고정 배치");
 const idBy=n=>D.ids.find(i=>i.n===n);
+const idSort=(a,b)=>(b.r-a.r)||b.d.localeCompare(a.d);
 const pImg=(p,cls="")=>p.kn?`<span class="pimg ${cls}">${img("pack",p.n,"",p.kn)}<span class="pkr">${esc(p.kn)}</span></span>`:img("pack",p.n,cls,pN(p));
 
 function defaultDeck(){ SINNERS.forEach(s=>{ if(!S.deck[s]){ const lcb=D.ids.find(i=>i.s===s&&i.r===1)||D.ids.find(i=>i.s===s); if(lcb) S.deck[s]=lcb.n; } }); if(!S.order.length) S.order=SINNERS.slice(0,7); }
 
 /* ---------- 1. 인격 편성 ---------- */
 function vDeck(){
-  const list=D.ids.filter(i=>i.s===ui.sinner).sort((a,b)=>b.d.localeCompare(a.d));
+  const list=D.ids.filter(i=>i.s===ui.sinner).sort(idSort);
   const counts={}; S.order.forEach(s=>{const i=idBy(S.deck[s]); i&&i.k.forEach(k=>counts[k]=(counts[k]||0)+1);});
   return `<div class="vh"><h2><span class="n">1</span>인격 편성</h2>
 </div>
@@ -689,7 +706,7 @@ function vSheet(){
 }
 
 /* ---------- 이벤트 선택지 ---------- */
-let EV=null; const evui={q:"",kind:""};
+let EV=null; const evui={q:"",kind:"",pack:null,ev:null};
 const gfx=s=>esc(s).replace(/«([^»]+)»/g,'<b class="gq">$1</b>').replace(/ \/ /g,"\n");
 function evCard(e,open){
   const line=(cls,lab,v)=>v?`<div class="cr"><b class="${cls}">${lab}</b>${gfx(v)}</div>`:"";
@@ -702,13 +719,30 @@ function evCard(e,open){
 function vEvents(){
   if(!EV) return `<div class="vh"><h2>이벤트 선택지</h2></div><p class="empty">이벤트 자료를 불러오는 중…</p>`;
   const q=evui.q.trim().toLowerCase();
-  const list=EV.filter(e=>(!evui.kind||(evui.kind==="pack"?e.pk:!e.pk))&&(!q||JSON.stringify([e.t,e.sub,e.en,e.pkn,e.ch]).toLowerCase().includes(q)||e.g.some(id=>(gN(giftBy(id))||id).toLowerCase().includes(q))));
-  return `<div class="vh"><h2>이벤트 선택지</h2><span class="muted">${list.length} / ${EV.length}개</span></div>
-  <p class="lead">거울던전에서 만나는 환상체 이벤트와 테마팩 이벤트의 선택지, 판정 조건, 결과예요. 이벤트 이름이나 기프트 이름으로 찾을 수 있어요. 팩 선택 화면에서도 그 팩 이벤트가 같이 보여요.</p>
-  <div class="row" style="margin-bottom:12px"><input type="search" id="evq" placeholder="이벤트·선택지·기프트 검색" value="${esc(evui.q)}">
-   ${[["","전체"],["abno","환상체"],["pack","테마팩"]].map(([k,l])=>`<button class="chip" data-evk="${k}" aria-pressed="${evui.kind===k}">${l}</button>`).join("")}</div>
-  <div class="evs">${list.map(e=>evCard(e,!!q&&list.length<=5)).join("")||'<p class="empty">찾는 이벤트가 없어요.</p>'}</div>
-  <p class="note">출처: Limbus Company Wiki 각 환상체·테마팩 문서의 거울던전 이벤트 (CC BY-SA). 선택지·결과 문장은 위키 영문을 한국어로 옮긴 것이라 게임 문구와 다를 수 있고, 일부 기프트 이름은 영문 그대로예요.</p>`;
+  const match=e=>!q||JSON.stringify([e.t,e.sub,e.en,e.pkn,e.ch]).toLowerCase().includes(q)||e.g.some(id=>(gN(giftBy(id))||id).toLowerCase().includes(q));
+  const ABNO="__abno";
+  const groups=[]; const seen={};
+  EV.forEach(e=>{const k=e.pk||ABNO; if(!seen[k]){seen[k]={k,list:[]};groups.push(seen[k]);} seen[k].list.push(e);});
+  groups.sort((a,b)=>(a.k===ABNO)-(b.k===ABNO));
+  const head=`<div class="vh"><h2>이벤트 선택지</h2></div>
+  <div class="row" style="margin-bottom:12px"><input type="search" id="evq" placeholder="이벤트·선택지·기프트 검색" value="${esc(evui.q)}"></div>`;
+  const note=`<p class="note">출처: Limbus Company Wiki 각 환상체·테마팩 문서의 거울던전 이벤트 (CC BY-SA). 선택지·결과 문장은 위키 영문을 한국어로 옮긴 것이라 게임 문구와 다를 수 있어요.</p>`;
+  const evBtn=e=>`<button class="evb${evui.ev===e?" on":""}" data-evi="${EV.indexOf(e)}"><b>${esc(e.t)}</b>${e.sub?`<span class="muted">${esc(e.sub)}</span>`:""}<span class="eg">${e.g.slice(0,3).map(id=>img("gift",id,"",gN(giftBy(id))||id)).join("")}</span></button>`;
+  if(q){
+    const hits=EV.filter(match);
+    return head+`<p class="muted">검색 결과 ${hits.length}개</p>${evui.ev&&hits.includes(evui.ev)?evCard(evui.ev,true):""}<div class="evlist">${hits.map(evBtn).join("")||'<p class="empty">찾는 이벤트가 없어요.</p>'}</div>`+note;
+  }
+  const g=evui.pack&&groups.find(x=>x.k===evui.pack);
+  if(!g){
+    return head+`<p class="lead">팩을 누르면 그 팩에서 나오는 이벤트 목록이 나오고, 이벤트를 누르면 선택지와 결과가 나와요. 환상체 이벤트는 여러 팩에서 공통으로 나와요.</p>
+    <div class="packs">${groups.map(x=>{if(x.k===ABNO) return `<button class="pk abno" data-evp="${ABNO}"><span class="abimg">${x.list.slice(0,4).flatMap(e=>e.g.slice(0,1)).map(id=>img("gift",id,"",gN(giftBy(id))||id)).join("")}</span><span class="t"><b>환상체 이벤트</b><span class="muted">공통 · 이벤트 ${x.list.length}개</span></span></button>`;
+      const p=D.packs.find(y=>y.n===x.k); return `<button class="pk" data-evp="${esc(x.k)}">${p?pImg(p):""}<span class="t"><b>${esc(p?pN(p):x.list[0].pkn||x.k)}</b><span class="muted">이벤트 ${x.list.length}개</span></span></button>`;}).join("")}</div>`+note;
+  }
+  const p=D.packs.find(y=>y.n===g.k);
+  return head+`<div class="row" style="margin-bottom:12px"><button class="btn ghost" data-evp="">← 팩 목록</button><b style="font-size:16px">${g.k===ABNO?"환상체 이벤트":esc(p?pN(p):g.list[0].pkn||g.k)}</b><span class="muted">이벤트 ${g.list.length}개</span></div>
+   <div class="evwrap">${p?`<div class="evart">${pImg(p)}</div>`:""}<div style="min-width:0">
+   ${evui.ev&&g.list.includes(evui.ev)?evCard(evui.ev,true):`<p class="muted">이벤트를 누르면 선택지와 결과가 여기에 나와요.</p>`}
+   <div class="evlist">${g.list.map(evBtn).join("")}</div></div></div>`+note;
 }
 
 /* ---------- 섹션 구조 ---------- */
@@ -780,7 +814,7 @@ function skillCard(s,u){
 function vIds(){
   need("det","ids-detail.json",d=>{DATA.det={};d.forEach(x=>DATA.det[x.n]=x);});
   const q=IU.q.trim().toLowerCase();
-  const list=D.ids.filter(i=>(!IU.sinner||i.s===IU.sinner)&&(!IU.rar||i.r===+IU.rar)&&(!IU.kw||i.k.includes(IU.kw))&&(!q||[i.n,i.kp,SIN_KR[i.s]].join(" ").toLowerCase().includes(q))).sort((a,b)=>b.d.localeCompare(a.d));
+  const list=D.ids.filter(i=>(!IU.sinner||i.s===IU.sinner)&&(!IU.rar||i.r===+IU.rar)&&(!IU.kw||i.k.includes(IU.kw))&&(!q||[i.n,i.kp,SIN_KR[i.s]].join(" ").toLowerCase().includes(q))).sort(idSort);
   const sel=IU.sel&&idBy(IU.sel);
   return `<div class="vh"><h2>인격</h2><span class="muted">${list.length} / ${D.ids.length}개</span></div>
   ${sel?idDetail(sel):""}
@@ -806,6 +840,7 @@ function idDetail(i){
 }
 
 /* ---------- E.G.O ---------- */
+const RISKS=["ZAYIN","TETH","HE","WAW","ALEPH"];
 function vEgos(){
   need("ego","egos.json",d=>{DATA.ego=d;});
   need("egoimg","img-ego.json",m=>{IMG.ego=m;});
@@ -819,7 +854,7 @@ function vEgos(){
   ${sel?egoDetail(sel):""}
   <div class="sins"><button class="chip" data-esin="" aria-pressed="${!EU.sinner}">전체</button>${SINNERS.map(s=>`<button class="chip" data-esin="${s}" aria-pressed="${EU.sinner===s}">${SIN_KR[s]}</button>`).join("")}</div>
   <div class="row" style="margin-bottom:12px"><input type="search" id="egq" placeholder="E.G.O 이름 검색" value="${esc(EU.q)}"></div>
-  ${by.map(([s,l])=>`<h3 style="font-size:15px;margin:16px 0 8px">${SIN_KR[s]} <span class="muted">${l.length}</span></h3><div class="egogrid">${l.map(card).join("")}</div>`).join("")||'<p class="empty">조건에 맞는 E.G.O가 없어요.</p>'}`;
+  ${by.map(([s,l])=>`<h3 style="font-size:15px;margin:18px 0 8px">${SIN_KR[s]} <span class="muted">${l.length}</span></h3>${RISKS.map(rk=>{const g=l.filter(e=>e.risk===rk).sort((a,b)=>a.date.localeCompare(b.date));return g.length?`<div class="rkrow"><span class="rklab rk-${rk}">${rk}</span><div class="egogrid">${g.map(card).join("")}</div></div>`:"";}).join("")}`).join("")||'<p class="empty">조건에 맞는 E.G.O가 없어요.</p>'}`;
 }
 function egoDetail(e){
   const ups=Object.keys((e.skill.a||{})).map(Number); const u=ups.includes(EU.up)?EU.up:Math.max(...ups,1);
@@ -898,6 +933,8 @@ document.addEventListener("click",e=>{
   if(d.esel!==undefined){EU.sel=d.esel||null;render();if(EU.sel){const el=document.getElementById("egdet");el&&el.scrollIntoView({block:"start"});}return;}
   if(d.eup){EU.up=+d.eup;return render();}
   if(d.evk!==undefined){evui.kind=d.evk; return render();}
+  if(d.evp!==undefined){evui.pack=d.evp||null;evui.ev=null;render();scrollTo({top:0});return;}
+  if(d.evi!==undefined){const e=EV[+d.evi];evui.ev=evui.ev===e?null:e;render();const c=document.querySelector("main .ev[open]");c&&c.scrollIntoView({block:"nearest"});return;}
   if(d.bopen){SH.open=SH.open===d.bopen?null:d.bopen; return render();}
   if(d.bload){ if(SH.loadArm!==d.bload){SH.loadArm=d.bload;return render();} SH.loadArm=null; const b=allBuilds().find(x=>x.uid+"/"+x.id===d.bload); if(b&&b.plan){PLAN_KEYS.forEach(k=>{if(b.plan[k]!==undefined&&b.plan[k]!==null) S[k]=JSON.parse(JSON.stringify(b.plan[k]));}); SH.msg=`"${b.title}"을(를) 불러왔어요.`; upd();} return; }
   if(t.id==="reset"){ if(t.dataset.armed){S={deck:{},order:[],buffs:{},startKw:"",startGifts:[],observe:[],mode:S.mode,route:{},memo:S.memo,prio:S.prio,tier:S.tier,tierNames:S.tierNames};defaultDeck();upd();} else {t.dataset.armed="1";t.textContent="한 번 더 누르면 초기화";} }
