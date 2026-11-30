@@ -260,6 +260,58 @@ textarea{width:100%;font:inherit;min-height:90px;background:var(--panel);border:
 .gq{color:var(--gold);font-weight:700}
 .chs .sub{margin:6px 0 0;padding-left:14px;border-left:2px solid var(--line);font-size:12.5px}
 
+/* 상단 메인 탭 */
+nav.main{display:flex;gap:4px;overflow-x:auto;padding:10px 0 0}
+nav.main a{flex:0 0 auto;padding:9px 16px;color:var(--muted);text-decoration:none;font-weight:700;font-size:15px;border:1px solid transparent;border-bottom:0;border-radius:3px 3px 0 0}
+nav.main a.on{color:var(--ink);background:var(--panel);border-color:var(--line)}
+body.nomd nav.steps{display:none}
+body.nomd .layout{grid-template-columns:minmax(0,1fr)}
+body.nomd aside.run{display:none}
+body.nomd nav.main{border-bottom:1px solid var(--line);margin-bottom:18px}
+/* 홈 */
+.hero{padding:22px 0 8px}
+.hero p{color:var(--muted);max-width:60ch;margin:6px 0 0}
+.homeg{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:18px}
+.hc{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:230px;padding:16px;border:1px solid var(--line);background:var(--panel);color:var(--ink);text-decoration:none;overflow:hidden}
+.hc:hover{border-color:var(--gold)}
+.hc .bg{position:absolute;inset:0;display:flex;gap:0;opacity:.55}
+.hc .bg img{flex:1;min-width:0;height:100%;object-fit:cover}
+.hc::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 20%,rgba(18,17,20,.96) 75%)}
+.hc>*:not(.bg){position:relative;z-index:1}
+.hc h3{margin:0;font-family:var(--serif);font-size:22px}
+.hc p{margin:4px 0 0;font-size:13px;color:var(--muted)}
+.hc .cnt{font-family:var(--num);color:var(--gold);font-size:13px;letter-spacing:.05em}
+/* 도감 공통 */
+.sins{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px}
+.det{background:var(--panel);border:1px solid var(--gold);padding:14px;margin-bottom:16px;display:grid;grid-template-columns:180px minmax(0,1fr);gap:16px;scroll-margin-top:80px}
+.det .art img{width:100%;display:block;background:var(--panel2)}
+.det h3{margin:0;font-family:var(--serif);font-size:22px}
+.stats{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;margin:8px 0}
+.stats b{font-family:var(--num);font-weight:500;color:var(--gold);margin-left:4px}
+.upt{display:inline-flex;border:1px solid var(--line);margin:6px 0 10px}
+.upt button{padding:5px 12px;border:0;background:var(--panel);font-family:var(--num);font-size:14px}
+.upt button[aria-pressed="true"]{background:var(--gold);color:#111}
+.sks{display:flex;flex-direction:column;gap:8px}
+.sk{background:var(--panel2);border:1px solid var(--line);border-left:4px solid var(--sc,#888);padding:10px 12px}
+.sk .h{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.sk .h b{font-size:14.5px}
+.sk .lab{font-size:11px;color:var(--muted)}
+.sk .pw{font-family:var(--num);font-size:14px;color:var(--gold)}
+.sk .ds{font-size:12.5px;white-space:pre-line;margin:6px 0 0}
+.sk ol{margin:6px 0 0;padding-left:20px;font-size:12.5px}
+.sk ol li{white-space:pre-line}
+.sk ol li::marker{color:var(--red);font-family:var(--num)}
+.sk .ennote{font-size:11px;color:var(--muted)}
+.sinc{display:inline-block;font-size:11px;padding:0 6px;border-radius:2px;background:var(--sc);color:#111;font-weight:700}
+.egogrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
+.egc{background:var(--panel);border:1px solid var(--line);padding:0;text-align:left;display:flex;flex-direction:column}
+.egc.on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+.egc img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:top;display:block;background:var(--panel2)}
+.egc .t{padding:6px 7px 8px;font-size:11.5px;display:flex;flex-direction:column;gap:3px}
+.egc .t b{font-size:12.5px}
+.risk{font-family:var(--num);font-size:11px;letter-spacing:.05em}
+@media (max-width:640px){.det{grid-template-columns:1fr}.det .art{max-width:200px}}
+
 @media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)} aside.run{position:static;max-height:none}}
 @media (max-width:640px){.deck{grid-template-columns:repeat(4,minmax(0,1fr))}.kws{grid-template-columns:repeat(2,minmax(0,1fr))}.slot .pf{display:none}.slot .cap{margin-top:-34px}}
 </style>
@@ -270,6 +322,13 @@ textarea{width:100%;font:inherit;min-height:90px;background:var(--panel);border:
     <div class="src">데이터·이미지: <a href="https://limbuscompany.wiki.gg/wiki/Mirror_of_Sisyphe" target="_blank" rel="noopener">Limbus Company Wiki</a> (2026-11-30 수집) · 한국어 이름·효과: 게임 텍스트 데이터 (최신 일부는 영문)</div>
   </header>
 
+  <nav class="main" id="mainnav">
+    <a href="#home" data-m="home">홈</a>
+    <a href="#deck" data-m="md">거울던전</a>
+    <a href="#allpacks" data-m="allpacks">모든 팩</a>
+    <a href="#ids" data-m="ids">인격</a>
+    <a href="#egos" data-m="egos">E.G.O</a>
+  </nav>
   <nav class="steps" id="steps">
     <a href="#deck" data-v="deck"><span class="n">1</span>인격 편성</a>
     <a href="#grace" data-v="grace"><span class="n">2</span>별의 가호</a>
@@ -300,7 +359,7 @@ const STATUS=["Burn","Bleed","Tremor","Rupture","Sinking","Poise","Charge"];
 const SIN={wrath:"분노",lust:"색욕",sloth:"나태",gluttony:"탐식",gloom:"우울",pride:"오만",envy:"질투"};
 const OBS_COST=[0,70,160,270];
 const LV=["미구매","기본","+","++"];
-let D=null, IMG={id:{},gift:{},pack:{},buff:{},trial:{}};
+let D=null, IMG={id:{},gift:{},pack:{},buff:{},trial:{},ego:{}};
 const ui={sinner:"Yi Sang",deckKw:"",gq:"",gkw:"",gtier:"",gsel:null,oq:"",okw:null,otier:"",osel:null,floor:1,psel:null,pkKw:false,rq:"",rkw:"",rtier:"",rsel:null};
 const KEY="md8-plan-v2";
 let S={deck:{},order:[],buffs:{},startKw:"",startGifts:[],observe:[],mode:"hard",route:{},memo:{},prio:[],tier:{},tierNames:["필수","우선","있으면 좋음","안 먹음"]};
@@ -651,8 +710,132 @@ function vEvents(){
   <p class="note">출처: Limbus Company Wiki 각 환상체·테마팩 문서의 거울던전 이벤트 (CC BY-SA). 선택지·결과 문장은 위키 영문을 한국어로 옮긴 것이라 게임 문구와 다를 수 있고, 일부 기프트 이름은 영문 그대로예요.</p>`;
 }
 
-const VIEWS={events:vEvents,sheet:vSheet,deck:vDeck,grace:vGrace,keyword:vKeyword,observe:vObserve,packs:vPacks,prio:vPrio,gifts:vGifts,notes:vNotes,share:vShare};
-const cur=()=>VIEWS[location.hash.slice(1)]?location.hash.slice(1):"deck";
+/* ---------- 섹션 구조 ---------- */
+const MD_VIEWS=["deck","grace","keyword","observe","packs","prio","events","gifts","notes","sheet","share"];
+const SINC={wrath:"#c8323a",lust:"#e07b2b",sloth:"#d9c23a",gluttony:"#7cbf3a",gloom:"#3aa7c8",pride:"#3a5fc8",envy:"#8a4ac8"};
+const sinTag=k=>k?`<span class="sinc" style="--sc:${SINC[k]}">${SIN[k]}</span>`:"";
+const TYPE_KR={Slash:"참격",Pierce:"관통",Blunt:"타격",Guard:"방어",Evade:"회피",Counter:"반격"};
+const RES_KR={Fatal:"취약 ×2.0",Weak:"약점 ×1.5",Normal:"보통 ×1.0",Endure:"견딤 ×0.75",Ineff:"내성 ×0.5",Ineffective:"내성 ×0.5",Immune:"면역 ×0"};
+const DATA={det:null,ego:null}; const lazy={};
+function need(k,url,cb){ if(lazy[k]) return; lazy[k]=1; fetch(url).then(r=>r.json()).then(cb).then(()=>render(true)).catch(()=>{lazy[k]=0;}); }
+const IU={sinner:"",rar:"",kw:"",q:"",sel:null,up:4};
+const EU={sinner:"",q:"",sel:null,up:4};
+const PU={cat:"",mode:"hard",floor:0,q:"",sel:null,gsel:null};
+
+function vHome(){
+  need("ego","egos.json",d=>{DATA.ego=d;}); need("egoimg","img-ego.json",m=>{IMG.ego=m;});
+  const pk=D.packs.slice(0,4).map(p=>img("pack",p.n,"",pN(p))).join("");
+  const ids=D.ids.slice().sort((a,b)=>b.d.localeCompare(a.d)).slice(0,4).map(i=>img("id",i.n,"",i.n)).join("");
+  const eg=Object.keys(IMG.ego||{}).slice(0,4).map(k=>`<img src="${IMG.ego[k]}" alt="">`).join("");
+  const sel=S.order.slice(0,4).map(s=>img("id",S.deck[s],"",S.deck[s])).join("");
+  return `<section class="hero"><h2 style="font-family:var(--serif);font-size:28px;margin:0">어서 와요, 관리자님.</h2>
+   <p>거울던전 계획을 짜고, 팩·인격·E.G.O를 찾아보는 개인 공략 노트예요.</p></section>
+  <div class="homeg">
+   <a class="hc" href="#deck"><span class="bg">${sel||pk}</span><span class="cnt">MIRROR DUNGEON</span><h3>거울던전</h3><p>편성 → 가호 → 시작 키워드 → 관측 → 층별 팩, 이벤트 선택지와 한눈에 보기</p></a>
+   <a class="hc" href="#allpacks"><span class="bg">${pk}</span><span class="cnt">${D.packs.length} PACKS</span><h3>모든 팩</h3><p>테마팩 전체와 팩별로 나오는 E.G.O 기프트, 팩 이벤트</p></a>
+   <a class="hc" href="#ids"><span class="bg">${ids}</span><span class="cnt">${D.ids.length} IDENTITIES</span><h3>인격</h3><p>지금까지 나온 인격과 동기화 단계별 스킬·패시브</p></a>
+   <a class="hc" href="#egos"><span class="bg">${eg}</span><span class="cnt">${DATA.ego?DATA.ego.length:""} E.G.O</span><h3>E.G.O</h3><p>수감자별 E.G.O 이미지와 동기화 단계별 각성·침식 스킬</p></a>
+  </div>`;
+}
+
+/* ---------- 모든 팩 ---------- */
+function vAllPacks(){
+  const q=PU.q.trim().toLowerCase();
+  const list=D.packs.filter(p=>(!PU.cat||p.c===PU.cat)&&(!PU.floor||(PU.mode==="hard"?p.hf:p.nf).includes(PU.floor))&&(!q||[p.n,p.kn,(p.kb||p.b).join(" ")].join(" ").toLowerCase().includes(q)));
+  const cats=[...new Set(D.packs.map(p=>p.c))];
+  const p=PU.sel&&D.packs.find(x=>x.n===PU.sel);
+  return `<div class="vh"><h2>모든 팩</h2><span class="muted">${list.length} / ${D.packs.length}개</span></div>
+  ${p?packDetail(p):""}
+  <div class="row" style="margin-bottom:8px"><input type="search" id="pkq" placeholder="팩·보스 이름 검색" value="${esc(PU.q)}">
+   <div class="seg"><button data-pumode="normal" aria-pressed="${PU.mode==="normal"}">노말</button><button data-pumode="hard" aria-pressed="${PU.mode==="hard"}">하드</button></div></div>
+  <div class="row" style="margin-bottom:8px"><span class="muted">층</span><button class="chip" data-pufloor="0" aria-pressed="${!PU.floor}">전체</button>${Array.from({length:PU.mode==="hard"?15:5},(_,i)=>`<button class="chip" data-pufloor="${i+1}" aria-pressed="${PU.floor===i+1}">${i+1}F</button>`).join("")}</div>
+  <div class="row" style="margin-bottom:14px"><button class="chip" data-pucat="" aria-pressed="${!PU.cat}">전체</button>${cats.map(c=>`<button class="chip" data-pucat="${esc(c)}" aria-pressed="${PU.cat===c}">${esc(CAT_KR[c]||c)}</button>`).join("")}</div>
+  <div class="packs">${list.map(p=>`<button class="pk${PU.sel===p.n?" on":""}" data-pusel="${esc(p.n)}">${pImg(p)}<span class="t"><b>${esc(pN(p))}</b><span class="muted">${esc(CAT_KR[p.c]||p.c)} · ${esc(lenKr(p.len))}</span><span class="muted">하드 ${p.hf.length?p.hf[0]+"~"+p.hf[p.hf.length-1]+"층":"-"} · 노말 ${p.nf.length?p.nf[0]+"~"+p.nf[p.nf.length-1]+"층":"-"}</span></span></button>`).join("")||'<p class="empty">조건에 맞는 팩이 없어요.</p>'}</div>`;
+}
+function packDetail(p){
+  const pool=sortByPrio(packPool(p),S.startKw); const es=(EV||[]).filter(e=>e.pk===p.n);
+  return `<section class="det" id="pkdet"><div class="art">${pImg(p)}</div><div>
+   <span class="muted">${esc(CAT_KR[p.c]||p.c)} · ${esc(lenKr(p.len))}</span><h3>${esc(pN(p))}</h3>${p.kn?`<span class="muted">${esc(p.n)}</span>`:""}
+   <div class="stats"><span>보스 <b style="font-family:var(--body);color:var(--ink)">${(p.kb||p.b).map(esc).join(", ")||"-"}</b></span><span>하드<b>${p.hf.join(", ")||"-"}</b></span><span>노말<b>${p.nf.join(", ")||"-"}</b></span></div>
+   <div class="row"><button class="btn ghost" data-pusel="">닫기</button></div>
+   ${p.u.length?`<h4 style="color:var(--gold);font-size:13px">팩 전용 기프트</h4>${giftGrid(sortByPrio(p.u),g=>g.id===PU.gsel,"pugs")}`:""}
+   ${p.fu.length?`<h4 style="color:var(--gold);font-size:13px">이 팩의 합성 기프트</h4>${giftGrid(sortByPrio(p.fu),g=>g.id===PU.gsel,"pugs")}`:""}
+   ${PU.gsel?detail(PU.gsel):""}
+   <h4 style="color:var(--gold);font-size:13px">등장 기프트 ${pool.length}개</h4>${giftGrid(pool,g=>g.id===PU.gsel,"pugs")}
+   ${es.length?`<h4 style="color:var(--gold);font-size:13px">이 팩 이벤트 ${es.length}개</h4><div class="evs">${es.map(e=>evCard(e,false)).join("")}</div>`:""}
+  </div></section>`;
+}
+
+/* ---------- 인격 ---------- */
+function skillCard(s,u){
+  const x=s.u[u]||s.u[4]; const coins=+(s.coin||x.coin||0);
+  return `<div class="sk" style="--sc:${SINC[s.sin]||"#777"}"><div class="h"><span class="lab">${esc(s.slot)}</span><b>${esc(x.nm)}</b>${sinTag(s.sin)}<span class="muted">${esc(TYPE_KR[s.type]||s.type)}</span>
+   <span class="pw">${esc(x.bp)} ${esc(x.cp)}${coins?` × 코인 ${coins}`:""}</span>${s.atk&&s.atk!=="1"?`<span class="muted">공격 가중치 ${esc(s.atk)}</span>`:""}${s.amt?`<span class="muted">보유 ${esc(s.amt)}</span>`:""}</div>
+   ${x.d?`<p class="ds">${esc(x.d)}</p>`:""}
+   ${(x.c||[]).some(Boolean)?`<ol>${x.c.map(c=>`<li>${esc(c)||'<span class="muted">-</span>'}</li>`).join("")}</ol>`:""}
+   ${x.en?'<span class="ennote">한국어 자료가 아직 없어 영문으로 표시</span>':""}</div>`;
+}
+function vIds(){
+  need("det","ids-detail.json",d=>{DATA.det={};d.forEach(x=>DATA.det[x.n]=x);});
+  const q=IU.q.trim().toLowerCase();
+  const list=D.ids.filter(i=>(!IU.sinner||i.s===IU.sinner)&&(!IU.rar||i.r===+IU.rar)&&(!IU.kw||i.k.includes(IU.kw))&&(!q||[i.n,i.kp,SIN_KR[i.s]].join(" ").toLowerCase().includes(q))).sort((a,b)=>b.d.localeCompare(a.d));
+  const sel=IU.sel&&idBy(IU.sel);
+  return `<div class="vh"><h2>인격</h2><span class="muted">${list.length} / ${D.ids.length}개</span></div>
+  ${sel?idDetail(sel):""}
+  <div class="sins"><button class="chip" data-isin="" aria-pressed="${!IU.sinner}">전체</button>${SINNERS.map(s=>`<button class="chip" data-isin="${s}" aria-pressed="${IU.sinner===s}">${SIN_KR[s]}</button>`).join("")}</div>
+  <div class="row" style="margin-bottom:12px"><input type="search" id="idq" placeholder="인격 이름 검색" value="${esc(IU.q)}">
+   ${["","1","2","3"].map(r=>`<button class="chip" data-irar="${r}" aria-pressed="${IU.rar===r}">${r?"0".repeat(+r):"등급 전체"}</button>`).join("")}
+   <span class="muted" style="margin-left:6px">키워드</span>${STATUS.map(k=>`<button class="chip" data-ikw="${k}" aria-pressed="${IU.kw===k}">${KW[k][0]}</button>`).join("")}</div>
+  <div class="idgrid">${list.map(i=>`<button class="idc${IU.sel===i.n?" on":""}" data-isel="${esc(i.n)}">${img("id",i.n,"",i.n)}<span class="t"><span class="rar">${rar(i.r)}</span><b>${esc(SIN_KR[i.s])}</b><span>${esc(iP(i))}</span><span class="row">${i.k.map(kwTag).join("")}</span><span class="muted">${esc(i.d)}</span></span></button>`).join("")||'<p class="empty">조건에 맞는 인격이 없어요.</p>'}</div>`;
+}
+function idDetail(i){
+  const x=DATA.det&&DATA.det[i.n]; const u=IU.up;
+  return `<section class="det" id="iddet"><div class="art">${img("id",i.n,"",i.n)}</div><div>
+   <span class="rar">${rar(i.r)}</span> <span class="muted">${esc(i.d)} 출시</span><h3>${esc(iP(i))} ${esc(SIN_KR[i.s])}</h3>${i.kp?`<span class="muted">${esc(i.n)}</span>`:""}
+   <div class="row" style="margin-top:6px">${i.k.map(kwTag).join("")}${(i.sin||[]).map(sinTag).join("")}</div>
+   ${x?`<div class="stats">${x.hp?`<span>HP<b>${esc(x.hp)}</b></span>`:""}${x.spd?`<span>속도<b>${esc(x.spd)}</b></span>`:""}${x.def?`<span>방어 레벨<b>${esc(x.def)}</b></span>`:""}${["참격","관통","타격"].map((n,k)=>`<span>${n}<b>${esc(RES_KR[x.res[k]]||x.res[k])}</b></span>`).join("")}</div>`:""}
+   <div class="row"><span class="muted">동기화</span><div class="upt">${[1,2,3,4].map(n=>`<button data-iup="${n}" aria-pressed="${u===n}">${n}</button>`).join("")}</div>
+    <button class="btn" data-iequip="${esc(i.n)}">${S.deck[i.s]===i.n?"편성에 들어가 있음":"거울던전 편성에 넣기"}</button><button class="btn ghost" data-isel="">닫기</button></div>
+   ${x?`<div class="sks">${x.sk.map(s=>skillCard(s,u)).join("")}</div>
+   ${x.ps.length?`<h4 style="color:var(--gold);font-size:13px;margin:14px 0 6px">패시브</h4><div class="sks">${x.ps.map(p=>`<div class="sk" style="--sc:${SINC[p.sin]||"#777"}"><div class="h"><span class="lab">${esc(p.k)}</span><b>${esc(p.nm||p.en)}</b>${sinTag(p.sin)}<span class="muted">${esc(p.req)}</span></div><p class="ds">${esc(p.d||p.den)}</p>${p.d?"":'<span class="ennote">한국어 자료가 아직 없어 영문으로 표시</span>'}</div>`).join("")}</div>`:""}`
+   :'<p class="empty">스킬 자료를 불러오는 중…</p>'}
+   <p class="note">스킬 위력·코인 수는 위키, 스킬 이름·효과는 게임 한국어 텍스트 기준이에요. 동기화 단계에서 안 바뀐 값은 앞 단계와 같아요.</p>
+  </div></section>`;
+}
+
+/* ---------- E.G.O ---------- */
+function vEgos(){
+  need("ego","egos.json",d=>{DATA.ego=d;});
+  need("egoimg","img-ego.json",m=>{IMG.ego=m;});
+  if(!DATA.ego) return `<div class="vh"><h2>E.G.O</h2></div><p class="empty">E.G.O 자료를 불러오는 중…</p>`;
+  const q=EU.q.trim().toLowerCase();
+  const list=DATA.ego.filter(e=>(!EU.sinner||e.s===EU.sinner)&&(!q||[e.n,e.kn,e.sk].join(" ").toLowerCase().includes(q)));
+  const by=SINNERS.map(s=>[s,list.filter(e=>e.s===s)]).filter(x=>x[1].length);
+  const sel=EU.sel&&DATA.ego.find(e=>e.n===EU.sel);
+  const card=e=>`<button class="egc${EU.sel===e.n?" on":""}" data-esel="${esc(e.n)}">${img("ego",e.n,"",e.kn)}<span class="t"><b>${esc(e.kn)}</b><span class="row"><span class="risk">${esc(e.risk)}</span>${sinTag(e.sin)}</span></span></button>`;
+  return `<div class="vh"><h2>E.G.O</h2><span class="muted">${list.length} / ${DATA.ego.length}개</span></div>
+  ${sel?egoDetail(sel):""}
+  <div class="sins"><button class="chip" data-esin="" aria-pressed="${!EU.sinner}">전체</button>${SINNERS.map(s=>`<button class="chip" data-esin="${s}" aria-pressed="${EU.sinner===s}">${SIN_KR[s]}</button>`).join("")}</div>
+  <div class="row" style="margin-bottom:12px"><input type="search" id="egq" placeholder="E.G.O 이름 검색" value="${esc(EU.q)}"></div>
+  ${by.map(([s,l])=>`<h3 style="font-size:15px;margin:16px 0 8px">${SIN_KR[s]} <span class="muted">${l.length}</span></h3><div class="egogrid">${l.map(card).join("")}</div>`).join("")||'<p class="empty">조건에 맞는 E.G.O가 없어요.</p>'}`;
+}
+function egoDetail(e){
+  const ups=Object.keys((e.skill.a||{})).map(Number); const u=ups.includes(EU.up)?EU.up:Math.max(...ups,1);
+  const sk=(k,lab)=>{const x=e.skill[k]&&(e.skill[k][u]||e.skill[k][Math.max(...Object.keys(e.skill[k]).map(Number))]); if(!x) return "";
+    return skillCard({slot:lab,sin:x.sin||e.sin,type:x.type,coin:x.coin,u:{[u]:x}},u);};
+  return `<section class="det" id="egdet"><div class="art">${img("ego",e.n,"",e.kn)}</div><div>
+   <span class="risk">${esc(e.risk)}</span> <span class="muted">${esc(e.date)} 출시</span><h3>${esc(e.kn)} <span style="font-size:15px" class="muted">${esc(e.sk)}</span></h3><span class="muted">${esc(e.n)}</span>
+   <div class="stats"><span>침식 정신력 소모<b>${esc(e.san[0])} / ${esc(e.san[1])}</b></span><span>자원 ${Object.entries(e.cost).map(([k,v])=>`${sinTag(k)}<b>${esc(v)}</b>`).join(" ")}</span></div>
+   <div class="stats">${Object.entries(e.res).map(([k,v])=>`<span>${sinTag(k)}<b>${esc((RES_KR[v]||v).split(" ")[0])}</b></span>`).join("")}</div>
+   <div class="row"><span class="muted">동기화</span><div class="upt">${ups.map(n=>`<button data-eup="${n}" aria-pressed="${u===n}">${n}</button>`).join("")}</div><button class="btn ghost" data-esel="">닫기</button></div>
+   <div class="sks">${sk("a","각성")}${sk("c","침식")}
+   ${e.ps?`<div class="sk" style="--sc:${SINC[e.sin]}"><div class="h"><span class="lab">패시브</span><b>${esc(e.ps.nm)}</b></div><p class="ds">${esc(e.ps.d)}</p>${e.ps.en?'<span class="ennote">한국어 자료가 아직 없어 영문으로 표시</span>':""}</div>`:""}</div>
+   <p class="note">위력·자원·내성은 위키, 이름·효과는 게임 한국어 텍스트 기준이에요. 최신 E.G.O 일부는 영문이에요.</p>
+  </div></section>`;
+}
+
+const VIEWS={home:vHome,allpacks:vAllPacks,ids:vIds,egos:vEgos,events:vEvents,sheet:vSheet,deck:vDeck,grace:vGrace,keyword:vKeyword,observe:vObserve,packs:vPacks,prio:vPrio,gifts:vGifts,notes:vNotes,share:vShare};
+const cur=()=>VIEWS[location.hash.slice(1)]?location.hash.slice(1):"home";
 function render(keepFocus){
   if(!D) return;
   const v=cur(); const ae=document.activeElement, aid=ae&&ae.id, pos=ae&&ae.selectionStart;
@@ -660,6 +843,8 @@ function render(keepFocus){
   document.getElementById("run").innerHTML=vRun();
   document.getElementById("run").hidden=v==="sheet"; document.querySelector(".layout").style.gridTemplateColumns=v==="sheet"?"minmax(0,1fr)":"";
   document.querySelectorAll("#steps a").forEach(a=>a.classList.toggle("on",a.dataset.v===v));
+  const md=MD_VIEWS.includes(v); document.body.classList.toggle("nomd",!md);
+  document.querySelectorAll("#mainnav a").forEach(a=>a.classList.toggle("on",a.dataset.m===(md?"md":v)));
   if(keepFocus&&aid){const el=document.getElementById(aid); if(el){el.focus(); try{el.setSelectionRange(pos,pos);}catch(e){}}}
 }
 function upd(){save();render();}
@@ -696,6 +881,20 @@ document.addEventListener("click",e=>{
   if(d.svsel!==undefined){SV.sel=d.svsel||null;SV.delArm=SV.loadArm=null;SV.msg="";render();scrollTo({top:0});return;}
   if(d.svdel){ if(SV.delArm!==d.svdel){SV.delArm=d.svdel;return render();} SAVED=SAVED.filter(x=>x.id!==d.svdel); saveSaved(); SV.sel=null; SV.delArm=null; SV.msg="삭제했어요."; return render(); }
   if(d.svload){ if(SV.loadArm!==d.svload){SV.loadArm=d.svload;return render();} const x=SAVED.find(y=>y.id===d.svload); if(x){PLAN_KEYS.forEach(k=>{if(x.plan[k]!==undefined&&x.plan[k]!==null) S[k]=JSON.parse(JSON.stringify(x.plan[k]));});} SV.loadArm=null; SV.sel=null; SV.msg=x?`"${x.title}"을(를) 불러왔어요. 각 탭에서 고칠 수 있어요.`:""; return upd(); }
+  if(d.pusel!==undefined){PU.sel=d.pusel||null;PU.gsel=null;render();if(PU.sel){const el=document.getElementById("pkdet");el&&el.scrollIntoView({block:"start"});}return;}
+  if(d.pugs){PU.gsel=PU.gsel===d.pugs?null:d.pugs;return render();}
+  if(d.pucat!==undefined){PU.cat=d.pucat;return render();}
+  if(d.pumode){PU.mode=d.pumode;PU.floor=0;return render();}
+  if(d.pufloor!==undefined){PU.floor=+d.pufloor;return render();}
+  if(d.isin!==undefined){IU.sinner=d.isin;return render();}
+  if(d.irar!==undefined){IU.rar=d.irar;return render();}
+  if(d.ikw){IU.kw=IU.kw===d.ikw?"":d.ikw;return render();}
+  if(d.isel!==undefined){IU.sel=d.isel||null;render();if(IU.sel){const el=document.getElementById("iddet");el&&el.scrollIntoView({block:"start"});}return;}
+  if(d.iup){IU.up=+d.iup;return render();}
+  if(d.iequip){const i=idBy(d.iequip);if(i){S.deck[i.s]=i.n;if(!S.order.includes(i.s)&&S.order.length<7)S.order.push(i.s);}return upd();}
+  if(d.esin!==undefined){EU.sinner=d.esin;return render();}
+  if(d.esel!==undefined){EU.sel=d.esel||null;render();if(EU.sel){const el=document.getElementById("egdet");el&&el.scrollIntoView({block:"start"});}return;}
+  if(d.eup){EU.up=+d.eup;return render();}
   if(d.evk!==undefined){evui.kind=d.evk; return render();}
   if(d.bopen){SH.open=SH.open===d.bopen?null:d.bopen; return render();}
   if(d.bload){ if(SH.loadArm!==d.bload){SH.loadArm=d.bload;return render();} SH.loadArm=null; const b=allBuilds().find(x=>x.uid+"/"+x.id===d.bload); if(b&&b.plan){PLAN_KEYS.forEach(k=>{if(b.plan[k]!==undefined&&b.plan[k]!==null) S[k]=JSON.parse(JSON.stringify(b.plan[k]));}); SH.msg=`"${b.title}"을(를) 불러왔어요.`; upd();} return; }
@@ -707,6 +906,9 @@ document.addEventListener("input",e=>{
   else if(t.id==="gq"){ui.gq=t.value;render(true);}
   else if(t.id==="rq"){ui.rq=t.value;render(true);}
   else if(t.id==="evq"){evui.q=t.value;render(true);}
+  else if(t.id==="pkq"){PU.q=t.value;render(true);}
+  else if(t.id==="idq"){IU.q=t.value;render(true);}
+  else if(t.id==="egq"){EU.q=t.value;render(true);}
   else if(t.dataset.tname!==undefined){S.tierNames[+t.dataset.tname]=t.value||"칸";save();}
   else if(t.dataset.memo){S.memo[t.dataset.memo]=t.value;save();}
   else if(t.id==="btitle"){SH.title=t.value;}
