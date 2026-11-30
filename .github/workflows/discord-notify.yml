@@ -1,0 +1,63 @@
+# 사이트 배포(GitHub Pages)가 끝나면 디스코드 웹후크로 변경 내용을 보냅니다.
+# 저장소 Settings → Secrets and variables → Actions 에 DISCORD_WEBHOOK 를 넣어야 동작합니다.
+# 비어 있으면 아무것도 보내지 않고 조용히 끝납니다.
+name: 디스코드 배포 알림
+
+on:
+  workflow_run:
+    workflows: ["pages build and deployment"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 디스코드로 보내기
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+          RESULT: ${{ github.event.workflow_run.conclusion || 'success' }}
+          RUN_URL: ${{ github.event.workflow_run.html_url || format('{0}/{1}/actions/runs/{2}', github.server_url, github.repository, github.run_id) }}
+          SITE: https://protocole23.github.io/limbus_1st_project/planner/
+        run: |
+          if [ -z "$WEBHOOK" ]; then echo "DISCORD_WEBHOOK 시크릿이 없어 건너뜁니다."; exit 0; fi
+
+          # 이 배포에 들어간 PR(있으면) 제목과 '## 요약' 부분을 가져옵니다.
+          gh api "repos/$REPO/commits/$SHA/pulls" > pulls.json || echo '[]' > pulls.json
+          TITLE=$(jq -r '.[0].title // empty' pulls.json)
+          URL=$(jq -r '.[0].html_url // empty' pulls.json)
+          BODY=$(jq -r '.[0].body // empty' pulls.json | awk '/^## 요약/{f=1;next} /^## /{f=0} f' | sed '/^[[:space:]]*$/d')
+          if [ -z "$TITLE" ]; then
+            gh api "repos/$REPO/commits/$SHA" > commit.json
+            TITLE=$(jq -r '.commit.message | split("\n")[0]' commit.json)
+            URL=$(jq -r '.html_url' commit.json)
+            BODY=$(jq -r '.commit.message | split("\n")[1:] | map(select(test("^(Co-Authored-By|Claude-Session):")|not)) | join("\n")' commit.json | sed '/^[[:space:]]*$/d')
+          fi
+
+          if [ "$RESULT" = "success" ]; then
+            HEAD="✅ 별빛 사무소 업데이트 완료"; COLOR=5763719
+          else
+            HEAD="❌ 별빛 사무소 배포 실패 ($RESULT)"; COLOR=15548997
+          fi
+
+          jq -n --arg head "$HEAD" --arg title "$TITLE" --arg url "$URL" --arg body "$BODY" \
+                --arg site "$SITE" --arg run "$RUN_URL" --arg sha "${SHA:0:7}" --argjson color "$COLOR" '{
+            username: "별빛 사무소",
+            embeds: [{
+              title: $head,
+              url: $url,
+              description: (("**" + $title + "**\n" + $body + "\n\n[사이트 열기](" + $site + ") · [배포 기록](" + $run + ")")[0:4000]),
+              color: $color,
+              footer: {text: ("커밋 " + $sha)}
+            }]
+          }' > payload.json
+
+          curl -fsS -H "Content-Type: application/json" -d @payload.json "$WEBHOOK"
+          echo "보냄"
