@@ -181,6 +181,9 @@ ol.plist img{width:44px;height:44px}
 .packs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 .pk{background:var(--panel);border:1px solid var(--line);padding:0;text-align:left;display:flex;flex-direction:column}
 .pk.on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+.pimg{position:relative;display:block;overflow:hidden}
+.pimg .pkr{position:absolute;left:0;right:0;top:69.5%;height:22%;display:flex;align-items:center;justify-content:center;padding:0 6px;background:linear-gradient(rgba(14,12,16,.55),rgba(14,12,16,.97) 14%,rgba(14,12,16,.97) 86%,rgba(14,12,16,.55));color:#fff;font-weight:900;font-size:13px;line-height:1.15;text-align:center;text-shadow:0 0 6px #000;word-break:keep-all;font-size:clamp(12px,1.25vw,15px);font-family:var(--serif)}
+.pshead .pimg{width:76px}.pshead .pimg .pkr{font-size:10px;padding:0 2px}
 .pk img{width:100%;aspect-ratio:380/700;object-fit:cover;display:block}
 .pk .t{padding:8px;display:flex;flex-direction:column;gap:4px;font-size:12px}
 .pk .t b{font-size:13px}
@@ -233,6 +236,30 @@ textarea{width:100%;font:inherit;min-height:90px;background:var(--panel);border:
 @media (max-width:640px){.shdeck{grid-template-columns:repeat(4,minmax(0,1fr))}.shtier{grid-template-columns:70px minmax(0,1fr)}}
 @media print{nav.steps,aside.run,header.top,.noprint{display:none!important}.layout{display:block}body{background:#121114}}
 
+/* 이벤트 */
+.evs{display:flex;flex-direction:column;gap:8px}
+.ev{background:var(--panel);border:1px solid var(--line)}
+.ev>summary{list-style:none;cursor:pointer;padding:10px 12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.ev>summary::-webkit-details-marker{display:none}
+.ev>summary::before{content:"▸";color:var(--muted);font-size:12px}
+.ev[open]>summary::before{content:"▾"}
+.ev[open]{border-color:var(--gold)}
+.ev .et{font-weight:700;font-size:14px}
+.ev .es{font-size:12px;color:var(--muted)}
+.ev .eg{display:flex;gap:3px;margin-left:auto}
+.ev .eg img{width:28px;height:28px;object-fit:contain}
+.ptag{font-size:11px;padding:1px 6px;border:1px solid var(--line);border-radius:2px;color:var(--muted)}
+.chs{list-style:none;margin:0;padding:0 12px 12px;display:flex;flex-direction:column;gap:6px;counter-reset:c}
+.chs>li{counter-increment:c;display:grid;grid-template-columns:24px minmax(0,1fr);gap:8px;background:var(--panel2);border:1px solid var(--line);padding:8px 10px}
+.chs>li::before{content:counter(c);font-family:var(--num);color:var(--red);font-size:16px}
+.chs .cc{font-weight:700;font-size:13.5px}
+.chs .cd{font-size:12px;color:var(--gold);margin-top:2px}
+.chs .cr{font-size:12.5px;margin-top:4px;white-space:pre-line}
+.chs .cr b{font-weight:700;font-size:11px;padding:0 5px;margin-right:4px;border-radius:2px}
+.chs .ok{background:#2fa58f;color:#111}.chs .ng{background:var(--red);color:#fff}.chs .ck{background:var(--gold-dim);color:var(--ink)}
+.gq{color:var(--gold);font-weight:700}
+.chs .sub{margin:6px 0 0;padding-left:14px;border-left:2px solid var(--line);font-size:12.5px}
+
 @media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)} aside.run{position:static;max-height:none}}
 @media (max-width:640px){.deck{grid-template-columns:repeat(4,minmax(0,1fr))}.kws{grid-template-columns:repeat(2,minmax(0,1fr))}.slot .pf{display:none}.slot .cap{margin-top:-34px}}
 </style>
@@ -251,6 +278,7 @@ textarea{width:100%;font:inherit;min-height:90px;background:var(--panel);border:
     <a href="#packs" data-v="packs"><span class="n">5</span>팩 선택</a>
     <span class="gap"></span>
     <a href="#prio" data-v="prio">기프트 우선순위</a>
+    <a href="#events" data-v="events">이벤트 선택지</a>
     <a href="#gifts" data-v="gifts">기프트 도감</a>
     <a href="#notes" data-v="notes">메모</a>
     <span class="gap"></span>
@@ -295,6 +323,7 @@ const gN=g=>g?(g.kn||g.n):"", gD=g=>g?(g.kd||g.d):"", pN=p=>p.kn||p.n, iP=i=>i?(
 const CAT_KR={"Canto Themes":"칸토 테마","Intervallo Themes":"인터발로 테마","Walpurgis Night Themes":"발푸르기스의 밤 테마","Refraction Railway Themes":"굴절 철도 테마","Sin Affinity Themes":"죄악 속성 테마","Attack Type Themes":"공격 유형 테마","Status Keyword Themes":"상태이상 키워드 테마","EXTREME Exclusive Themes":"익스트림 전용 테마","Special Themes":"특수 테마"};
 const lenKr=s=>s.replace(/(\d+) nodes?/,"$1칸").replace("(fixed layout)","· 고정 배치");
 const idBy=n=>D.ids.find(i=>i.n===n);
+const pImg=(p,cls="")=>p.kn?`<span class="pimg ${cls}">${img("pack",p.n,"",p.kn)}<span class="pkr">${esc(p.kn)}</span></span>`:img("pack",p.n,cls,pN(p));
 
 function defaultDeck(){ SINNERS.forEach(s=>{ if(!S.deck[s]){ const lcb=D.ids.find(i=>i.s===s&&i.r===1)||D.ids.find(i=>i.s===s); if(lcb) S.deck[s]=lcb.n; } }); if(!S.order.length) S.order=SINNERS.slice(0,7); }
 
@@ -393,7 +422,7 @@ function vPacks(){
   ${chosen?packGifts(chosen,f,max):""}
   ${trialsBlock(f)}
   ${cats.map(c=>`<h3 style="font-size:14px;margin:16px 0 8px" class="muted">${esc(CAT_KR[c]||c)} · ${list.filter(p=>p.c===c).length}</h3>
-   <div class="packs">${list.filter(p=>p.c===c).map(p=>`<button class="pk${route[f]===p.n?" on":""}" data-pack="${esc(p.n)}">${img("pack",p.n,"",pN(p))}
+   <div class="packs">${list.filter(p=>p.c===c).map(p=>`<button class="pk${route[f]===p.n?" on":""}" data-pack="${esc(p.n)}">${pImg(p)}
     <span class="t"><b>${esc(pN(p))}</b><span class="muted">${esc(lenKr(p.len))}</span><span>보스: ${(p.kb||p.b).map(esc).join(", ")||"-"}</span>${p.u&&p.u.length?`<span class="muted">전용 기프트 ${p.u.length}개</span>`:""}</span></button>`).join("")}</div>`).join("")||`<p class="empty">이 층에 나오는 팩 자료가 없어요.</p>`}
   <p class="note">층별 등장 범위, 보스, 팩 기프트는 위키 테마팩 문서 기준입니다. 스토리 진행도에 따라 아직 안 열린 팩도 함께 보여요.</p>`;
 }
@@ -415,8 +444,9 @@ function packGifts(p,f,max){
   const shown=kwOnly?pool.filter(g=>g.k===S.startKw||rank(g.id)):pool;
   const mine=pool.filter(g=>tierOf(g.id)===0||tierOf(g.id)===1);
   return `<div class="packsel">
-   <div class="pshead">${img("pack",p.n,"pthumb",pN(p))}<div><span class="muted">${f}F 선택</span><h3>${esc(pN(p))}</h3><span class="muted">보스: ${(p.kb||p.b).map(esc).join(", ")||"-"}</span>
+   <div class="pshead">${pImg(p,"pthumb")}<div><span class="muted">${f}F 선택</span><h3>${esc(pN(p))}</h3><span class="muted">보스: ${(p.kb||p.b).map(esc).join(", ")||"-"}</span>
     <div class="row" style="margin-top:8px">${f<max?`<button class="btn" data-floor="${f+1}">다음 층으로</button>`:""}<button class="btn ghost" data-pack="${esc(p.n)}">선택 취소</button></div></div></div>
+   ${(()=>{const es=(EV||[]).filter(e=>e.pk===p.n);return es.length?`<h4>이 팩 이벤트 ${es.length}개</h4><div class="evs">${es.map(e=>evCard(e,false)).join("")}</div>`:"";})()}
    ${p.u.length?`<h4>팩 전용 기프트</h4>${giftGrid(sortByPrio(p.u),g=>g.id===ui.psel,"psel")}`:""}
    ${p.fu.length?`<h4>이 팩의 합성 기프트</h4>${giftGrid(sortByPrio(p.fu),g=>g.id===ui.psel,"psel")}`:""}
    <h4>등장 기프트 ${pool.length}개 <span class="muted">· ${esc(S.tierNames[0])}·${esc(S.tierNames[1])} ${mine.length}개가 맨 앞, ${esc(S.tierNames[3])}는 맨 뒤</span></h4>
@@ -598,7 +628,30 @@ function vSheet(){
   <p class="note noprint">저장한 계획은 이 브라우저에만 남아요. 다른 사람과 보려면 공유 빌드 탭에서 올리세요.</p>`;
 }
 
-const VIEWS={sheet:vSheet,deck:vDeck,grace:vGrace,keyword:vKeyword,observe:vObserve,packs:vPacks,prio:vPrio,gifts:vGifts,notes:vNotes,share:vShare};
+/* ---------- 이벤트 선택지 ---------- */
+let EV=null; const evui={q:"",kind:""};
+const gfx=s=>esc(s).replace(/«([^»]+)»/g,'<b class="gq">$1</b>').replace(/ \/ /g,"\n");
+function evCard(e,open){
+  const line=(cls,lab,v)=>v?`<div class="cr"><b class="${cls}">${lab}</b>${gfx(v)}</div>`:"";
+  return `<details class="ev"${open?" open":""}><summary><span class="et">${esc(e.t)}</span>${e.sub?`<span class="es">${esc(e.sub)}</span>`:""}${e.pkn?`<span class="ptag">${esc(e.pkn)}</span>`:`<span class="ptag">환상체</span>`}
+   <span class="eg">${e.g.slice(0,4).map(id=>img("gift",id,"",gN(giftBy(id))||id)).join("")}</span></summary>
+   <ol class="chs">${e.ch.map(c=>`<li><div><div class="cc">${gfx(c.c||"")}</div>${c.d?`<div class="cd">${gfx(c.d)}</div>`:""}
+     ${line("ck","판정",c.k)}${line("ok","결과",c.r)}${line("ok","성공",c.p)}${line("ng","실패",c.f)}
+     ${c.s?`<div class="sub">${c.s.map(x=>`<div>▸ ${gfx(x.c)}${x.r?` → ${gfx(x.r)}`:""}</div>`).join("")}</div>`:""}</div></li>`).join("")}</ol></details>`;
+}
+function vEvents(){
+  if(!EV) return `<div class="vh"><h2>이벤트 선택지</h2></div><p class="empty">이벤트 자료를 불러오는 중…</p>`;
+  const q=evui.q.trim().toLowerCase();
+  const list=EV.filter(e=>(!evui.kind||(evui.kind==="pack"?e.pk:!e.pk))&&(!q||JSON.stringify([e.t,e.sub,e.en,e.pkn,e.ch]).toLowerCase().includes(q)||e.g.some(id=>(gN(giftBy(id))||id).toLowerCase().includes(q))));
+  return `<div class="vh"><h2>이벤트 선택지</h2><span class="muted">${list.length} / ${EV.length}개</span></div>
+  <p class="lead">거울던전에서 만나는 환상체 이벤트와 테마팩 이벤트의 선택지, 판정 조건, 결과예요. 이벤트 이름이나 기프트 이름으로 찾을 수 있어요. 팩 선택 화면에서도 그 팩 이벤트가 같이 보여요.</p>
+  <div class="row" style="margin-bottom:12px"><input type="search" id="evq" placeholder="이벤트·선택지·기프트 검색" value="${esc(evui.q)}">
+   ${[["","전체"],["abno","환상체"],["pack","테마팩"]].map(([k,l])=>`<button class="chip" data-evk="${k}" aria-pressed="${evui.kind===k}">${l}</button>`).join("")}</div>
+  <div class="evs">${list.map(e=>evCard(e,!!q&&list.length<=5)).join("")||'<p class="empty">찾는 이벤트가 없어요.</p>'}</div>
+  <p class="note">출처: Limbus Company Wiki 각 환상체·테마팩 문서의 거울던전 이벤트 (CC BY-SA). 선택지·결과 문장은 위키 영문을 한국어로 옮긴 것이라 게임 문구와 다를 수 있고, 일부 기프트 이름은 영문 그대로예요.</p>`;
+}
+
+const VIEWS={events:vEvents,sheet:vSheet,deck:vDeck,grace:vGrace,keyword:vKeyword,observe:vObserve,packs:vPacks,prio:vPrio,gifts:vGifts,notes:vNotes,share:vShare};
 const cur=()=>VIEWS[location.hash.slice(1)]?location.hash.slice(1):"deck";
 function render(keepFocus){
   if(!D) return;
@@ -643,6 +696,7 @@ document.addEventListener("click",e=>{
   if(d.svsel!==undefined){SV.sel=d.svsel||null;SV.delArm=SV.loadArm=null;SV.msg="";render();scrollTo({top:0});return;}
   if(d.svdel){ if(SV.delArm!==d.svdel){SV.delArm=d.svdel;return render();} SAVED=SAVED.filter(x=>x.id!==d.svdel); saveSaved(); SV.sel=null; SV.delArm=null; SV.msg="삭제했어요."; return render(); }
   if(d.svload){ if(SV.loadArm!==d.svload){SV.loadArm=d.svload;return render();} const x=SAVED.find(y=>y.id===d.svload); if(x){PLAN_KEYS.forEach(k=>{if(x.plan[k]!==undefined&&x.plan[k]!==null) S[k]=JSON.parse(JSON.stringify(x.plan[k]));});} SV.loadArm=null; SV.sel=null; SV.msg=x?`"${x.title}"을(를) 불러왔어요. 각 탭에서 고칠 수 있어요.`:""; return upd(); }
+  if(d.evk!==undefined){evui.kind=d.evk; return render();}
   if(d.bopen){SH.open=SH.open===d.bopen?null:d.bopen; return render();}
   if(d.bload){ if(SH.loadArm!==d.bload){SH.loadArm=d.bload;return render();} SH.loadArm=null; const b=allBuilds().find(x=>x.uid+"/"+x.id===d.bload); if(b&&b.plan){PLAN_KEYS.forEach(k=>{if(b.plan[k]!==undefined&&b.plan[k]!==null) S[k]=JSON.parse(JSON.stringify(b.plan[k]));}); SH.msg=`"${b.title}"을(를) 불러왔어요.`; upd();} return; }
   if(t.id==="reset"){ if(t.dataset.armed){S={deck:{},order:[],buffs:{},startKw:"",startGifts:[],observe:[],mode:S.mode,route:{},memo:S.memo,prio:S.prio,tier:S.tier,tierNames:S.tierNames};defaultDeck();upd();} else {t.dataset.armed="1";t.textContent="한 번 더 누르면 초기화";} }
@@ -652,6 +706,7 @@ document.addEventListener("input",e=>{
   if(t.id==="oq"){ui.oq=t.value;render(true);}
   else if(t.id==="gq"){ui.gq=t.value;render(true);}
   else if(t.id==="rq"){ui.rq=t.value;render(true);}
+  else if(t.id==="evq"){evui.q=t.value;render(true);}
   else if(t.dataset.tname!==undefined){S.tierNames[+t.dataset.tname]=t.value||"칸";save();}
   else if(t.dataset.memo){S.memo[t.dataset.memo]=t.value;save();}
   else if(t.id==="btitle"){SH.title=t.value;}
@@ -664,6 +719,7 @@ addEventListener("hashchange",()=>{render();scrollTo({top:0});});
 function fillImgs(cat){document.querySelectorAll(`img[data-img="${cat}"]:not([src])`).forEach(el=>{const s=IMG[cat][el.dataset.key]; if(s) el.src=s;});}
 fetch("data.json").then(r=>r.json()).then(d=>{
   D=d; defaultDeck(); render(); initShare();
+  fetch("events.json").then(r=>r.json()).then(e=>{EV=e;render(true);}).catch(()=>{EV=[];});
   ["id","pack","gift","buff","trial"].forEach(c=>fetch(`img-${c}.json`).then(r=>r.json()).then(m=>{IMG[c]=m;fillImgs(c);}).catch(()=>{}));
 }).catch(()=>{document.getElementById("view").innerHTML='<p class="empty">데이터 파일을 불러오지 못했어요. 페이지를 새로고침해 주세요.</p>';});
 new MutationObserver(()=>Object.keys(IMG).forEach(fillImgs)).observe(document.getElementById("wrap")||document.body,{childList:true,subtree:true});
