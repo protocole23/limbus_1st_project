@@ -4,9 +4,8 @@
 name: 디스코드 배포 알림
 
 on:
-  workflow_run:
-    workflows: ["pages build and deployment"]
-    types: [completed]
+  # Pages 배포가 끝나면(성공/실패) GitHub가 deployment_status 이벤트를 보냅니다.
+  deployment_status:
   workflow_dispatch:
 
 permissions:
@@ -16,15 +15,19 @@ permissions:
 jobs:
   notify:
     runs-on: ubuntu-latest
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.deployment.environment == 'github-pages' &&
+       contains(fromJSON('["success","failure","error"]'), github.event.deployment_status.state))
     steps:
       - name: 디스코드로 보내기
         env:
           WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
-          SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
-          RESULT: ${{ github.event.workflow_run.conclusion || 'success' }}
-          RUN_URL: ${{ github.event.workflow_run.html_url || format('{0}/{1}/actions/runs/{2}', github.server_url, github.repository, github.run_id) }}
+          SHA: ${{ github.event.deployment.sha || github.sha }}
+          RESULT: ${{ github.event.deployment_status.state || 'success' }}
+          RUN_URL: ${{ github.event.deployment_status.log_url || format('{0}/{1}/actions/runs/{2}', github.server_url, github.repository, github.run_id) }}
           SITE: https://protocole23.github.io/limbus_1st_project/planner/
         run: |
           if [ -z "$WEBHOOK" ]; then echo "DISCORD_WEBHOOK 시크릿이 없어 건너뜁니다."; exit 0; fi
