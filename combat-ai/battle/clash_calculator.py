@@ -27,6 +27,8 @@ class ClashResult:
     # (승자 'A'/'B', 남은 코인 수) -> (확률, 그 경우의 합 횟수 기댓값)
     outcomes: Dict[Tuple[str, int], Tuple[float, float]] = field(default_factory=dict)
     expected_rounds: float = 0.0
+    first_round_win: float = 0.0     # 첫 코인 던지기에서 이길 확률 (게임의 합 예측 % 와 같은 기준)
+    first_round_tie: float = 0.0
 
     def remaining_coin_distribution(self, side: str) -> Dict[int, float]:
         return {c: p for (s, c), (p, _) in self.outcomes.items() if s == side}
@@ -34,7 +36,8 @@ class ClashResult:
     def summary(self) -> str:
         return (f"합 승률 {self.win * 100:.1f}% · 패배 {self.lose * 100:.1f}%"
                 + (f" · 무승부 {self.draw * 100:.1f}%" if self.draw > 1e-9 else "")
-                + f" · 평균 합 횟수 {self.expected_rounds:.2f}")
+                + f" · 평균 합 횟수 {self.expected_rounds:.2f}"
+                + f" · 첫 판 승률 {self.first_round_win * 100:.1f}%")
 
 
 def _round_probs(dist_a: Dict[int, float], dist_b: Dict[int, float]) -> Tuple[float, float, float]:
@@ -100,13 +103,15 @@ def clash(a: Skill, b: Skill, sp_a: int = 0, sp_b: int = 0,
         return ClashResult(win=float(key[0] == "A"), lose=float(key[0] == "B"), draw=0.0,
                            outcomes={key: (1.0, 0.0)}, expected_rounds=0.0)
 
+    w0, _, t0 = _round_probs(dist_a(na), dist_b(nb))
     raw = solve(na, nb)
     outcomes = {k: (p, (pr / p if p else 0.0)) for k, (p, pr) in raw.items()}
     win = sum(p for (s, _), (p, _) in outcomes.items() if s == "A")
     lose = sum(p for (s, _), (p, _) in outcomes.items() if s == "B")
     draw = sum(p for (s, _), (p, _) in outcomes.items() if s == "draw")
-    exp_rounds = sum(pr for (pr) in (v[1] for v in raw.values()))
-    return ClashResult(win=win, lose=lose, draw=draw, outcomes=outcomes, expected_rounds=exp_rounds)
+    exp_rounds = sum(v[1] for v in raw.values())
+    return ClashResult(win=win, lose=lose, draw=draw, outcomes=outcomes, expected_rounds=exp_rounds,
+                       first_round_win=w0, first_round_tie=t0)
 
 
 def simulate_clash(a: Skill, b: Skill, sp_a: int = 0, sp_b: int = 0,

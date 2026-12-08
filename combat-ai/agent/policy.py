@@ -19,6 +19,10 @@ class RandomPolicy:
     def __init__(self, seed=None):
         self.rng = random.Random(seed)
 
+    def reseed(self, seed):
+        """평가할 때 판마다 시드를 고정해서 병렬로 돌려도 결과가 같게 한다."""
+        self.rng.seed(seed)
+
     def act(self, env) -> np.ndarray:
         masks = env.action_masks().reshape(env.max_allies, env.n_actions)
         return np.array([self.rng.choice(np.flatnonzero(m)) for m in masks])
@@ -36,10 +40,11 @@ class GreedyPolicy:
 
     def score(self, sim, i, choice, j) -> float:
         f = sim.forecast(i, choice, j)
-        e = sim.enemies[j]
         s = f["dealt"] - self.taken_weight * f["taken"] + self.win_bonus * f["win"]
-        if f["dealt"] >= e.hp:
-            s += self.kill_bonus
+        if choice != CHOICE_DEFENSE:
+            e = sim.enemies[sim.slot_owner[j]]
+            if f["dealt"] >= e.hp:
+                s += self.kill_bonus
         return s
 
     def act(self, env) -> np.ndarray:
@@ -61,3 +66,12 @@ class GreedyPolicy:
                 pick = max((x for x in scored if x[1] != CHOICE_EGO), key=lambda x: x[0])
             out.append(pick[2])
         return np.array(out)
+
+
+# 병렬 평가용 팩토리 (프로세스로 넘기려면 모듈 최상위 함수여야 함)
+def make_random():
+    return RandomPolicy(seed=0)
+
+
+def make_greedy():
+    return GreedyPolicy()

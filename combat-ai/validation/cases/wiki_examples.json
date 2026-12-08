@@ -1,0 +1,18 @@
+{
+  "about": "위키 문서에 적힌 계산 예시. 출처: limbuscompany.wiki.gg Damage Formula / Sanity 문서. 계산기가 이 값과 같아야 한다.",
+  "cases": [
+    {"kind": "heads", "name": "정신력 27 → 앞면 77%", "sp": 27, "expected": 0.77},
+    {"kind": "heads", "name": "정신력 -33 → 앞면 17%", "sp": -33, "expected": 0.17},
+    {"kind": "static_mod", "name": "참격 x1.5 · 분노 x0.75 → +37.5%", "phys": 1.5, "sin": 0.75, "stagger": 0, "expected": 0.375},
+    {"kind": "static_mod", "name": "흐트러짐++ · 질투 x1.5 → +250%", "phys": 1.0, "sin": 1.5, "stagger": 3, "expected": 2.5},
+    {"kind": "static_mod", "name": "취약 x2 타격이 흐트러져도 +100% 그대로", "phys": 2.0, "sin": 1.0, "stagger": 1, "expected": 1.0},
+    {"kind": "static_mod", "name": "저항 x0.5 → -25%", "phys": 0.5, "sin": 1.0, "stagger": 0, "expected": -0.25},
+    {"kind": "static_mod", "name": "면역 x0 → -50%", "phys": 1.0, "sin": 0.0, "stagger": 0, "expected": -0.5},
+    {"kind": "level", "name": "레벨 차이 3 → +0.10", "diff": 3, "expected": 0.10, "tol": 0.01},
+    {"kind": "level", "name": "레벨 차이 9 → +0.26", "diff": 9, "expected": 0.26, "tol": 0.01},
+    {"kind": "level", "name": "레벨 차이 25 → +0.50", "diff": 25, "expected": 0.50, "tol": 0.01},
+    {"kind": "level", "name": "레벨 차이 -100 → -0.80", "diff": -100, "expected": -0.80, "tol": 0.01},
+    {"kind": "min_damage", "name": "코인 위력 40의 최소 피해 2", "roll": 40, "static": -3.0, "expected": 2},
+    {"kind": "crit_vs_clash", "name": "치명타(+0.2)는 합 7회(+0.21)와 비슷", "clash_count": 7, "expected": 0.21}
+  ]
+}

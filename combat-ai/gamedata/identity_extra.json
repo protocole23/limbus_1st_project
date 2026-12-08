@@ -1,0 +1,7654 @@
+{
+"meta": {
+"source": "https://limbuscompany.wiki.gg (CC BY-SA)",
+"fetched": "2026-12-08"
+},
+"identities": {
+"Blade Lineage Mentor Meursault": {
+"page": "Blade Lineage Mentor Meursault",
+"hp": 82,
+"hp_growth": 2.73,
+"speed": [
+4,
+6
+],
+"defmod": 3,
+"stagger": [
+0.8,
+0.2,
+0.01
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "At 5+ Poise, Coin Power +1 / [Combat Start] Apply 1 Sword of the Homeland - Rending to (highest A-Reson.) other Blade Lineage allies in ascending order of Speeds (slowest to fastest, 2 times max) / - If there are 6 or more allied Blade Lineage Identities in the Encounter, apply 2 instead / [On Use] Gain +2 Poise Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "At 7+ Poise, Coin Power +1 / [Combat Start] Apply 1 Sword of the Homeland - Penetrating to (highest A-Reson.) other Blade Lineage allies in ascending order of Speeds (slowest to fastest, 2 times max) / - If there are 6 or more allied Blade Lineage Identities in the Encounter, apply 2 instead / [On Use] Gain +3 Poise Count / [Clash Win] Gain 1 Slash Power Up next turn"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[On Use] Gain +3 Aggro to this Skill Slot next turn / [On Use] Until this Skill ends, this unit cannot be Staggered from taking damage / [Clash Win] Gain 5 Poise / [Clash Lose] After getting hit, use 'To Claim Their Bones' Skill / [On Crit] Deal +3% damage on Critical Hit for every Poise Potency on self (Max 75%) / +30% Damage on Critical Hit / Deal +0.5% damage per 1% missing HP on self (Max 25%)"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 8,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Blade Lineage Salsu Don Quixote": {
+"page": "Blade Lineage Salsu Don Quixote",
+"hp": 73,
+"hp_growth": 2.4,
+"speed": [
+4,
+8
+],
+"defmod": -2,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "At 5+ Poise on self, Coin Power +1 / [On Use] Gain +2 Poise Count"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "At 7+ Poise on self, Coin Power +1 / [On Use] Gain +2 Poise Count"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "At 10+ Poise on self, Coin Power +1 / [On Use] Gain 5 Poise"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": -2,
+"base": 3,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Blade Lineage Salsu Faust": {
+"page": "Blade Lineage Salsu Faust",
+"hp": 76,
+"hp_growth": 2.5,
+"speed": [
+3,
+8
+],
+"defmod": -2,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "At 5+ Poise, Coin Power +1 / [On Use] Gain +2 Poise Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "At 7+ Poise, Coin Power +1 / [On Use] Gain +2 Poise Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Deal +3% damage for every Red Plum Blossom on target / Coin Power +1 for every 7 Poise on self (max 3) / [Clash Win] Consume half the Poise Count on self, then gain Poise equal to the Poise Count consumed (max 10) / This Skill does not consume Red Plum Blossom On Crit"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 0,
+"base": 10,
+"coin_power": 4,
+"coins": 1
+}
+},
+"Blade Lineage Salsu Outis": {
+"page": "Blade Lineage Salsu Outis",
+"hp": 82,
+"hp_growth": 2.82,
+"speed": [
+2,
+5
+],
+"defmod": 0,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "At 5+ Poise, Coin Power +1"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[Clash Win] Gain +2 Poise Count"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "If target’s HP is below 50%, Final Power +2"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 1,
+"base": 3,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Blade Lineage Salsu Sinclair": {
+"page": "Blade Lineage Salsu Sinclair",
+"hp": 86,
+"hp_growth": 2.96,
+"speed": [
+2,
+5
+],
+"defmod": 2,
+"stagger": [
+0.6,
+0.3
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If at 3+ Poise Count, Coin Power +1"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[Clash Lose] Gain 2 Attack Power Up next turn / [Clash Win] Do not spend Poise Count with critical attacks landed with this skill"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "At 10+ Poise Count, +150% Critical Damage"
+}
+],
+"defense": {
+"type": "pierce",
+"defmod": 0,
+"base": 9,
+"coin_power": 6,
+"coins": 1
+}
+},
+"Blade Lineage Salsu Yi Sang": {
+"page": "Blade Lineage Salsu Yi Sang",
+"hp": 66,
+"hp_growth": 2.28,
+"speed": [
+3,
+7
+],
+"defmod": -4,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[On Use] Gain +2 Poise Count"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[Clash Win] Gain +2 Poise Count next turn"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[On Use] Gain 2 Poise"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 10,
+"coin_power": 8,
+"coins": 1
+}
+},
+"Blade of the House of Spiders Ryōshū": {
+"page": "Blade of the House of Spiders Ryōshū",
+"hp": 66,
+"hp_growth": 3.03,
+"speed": [
+3,
+7
+],
+"defmod": 2,
+"stagger": [
+0.4
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] At 6+ Poise, Coin Power +1 / [On Use] Final Power +1 for every 6 (Burn + Bleed) on target (max 2) / [On Use] Gain +3 Poise Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] At 6+ Poise, Coin Power +1 / [On Use] Final Power +1 for every 6 (Burn + Bleed) on target (max 2) / [On Use] Gain +3 Poise Count"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[On Use] Final Power +1 for every 4 Poise on self (max 5) / [On Use] Base Power +1 for every 6 (Burn + Bleed) on the main target (max 5) / [On Use] Deal +5% damage for every Entanglement on self / [On Use] Gain 5 Poise / [On Use] Gain +1 Atk Weight for every 2 Entanglement on self (max 2) / [On Use] Deal +30% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts) / [Attack End] Randomly inflict (Entanglement on self + 10) Bladetrail -Afterimage- between targets hit by this Skill"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 2,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Cinq Assoc. East Section 3 Don Quixote": {
+"page": "Cinq Assoc. East Section 3 Don Quixote",
+"hp": 82,
+"hp_growth": 2.82,
+"speed": [
+4,
+7
+],
+"defmod": 2,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's, gain Coin Power based on Speed difference (Coin Power +1 for every 2 Speed difference; max 2) / [On Use] Gain +3 Poise Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's, gain Coin Power based on Speed difference (Coin Power +1 for every 2 Speed difference; max 2) / [Clash Win] Gain 3 Poise / - Gain additional Poise Count equal to Nerve Strike - Don Quixote on target"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Deal +15% damage for every 1 Nerve Strike - Don Quixote on target (max 45%) / If this unit's Speed is faster than the target's, gain Coin Power based on Speed difference (Coin Power +1 for every 2 Speed difference; max 2) / [Clash Win] Gain 5 Poise / - If target has Nerve Strike - Don Quixote, gain 3 additional Poise"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 2,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Cinq Assoc. East Section 3 Hong Lu": {
+"page": "Cinq Assoc. East Section 3 Hong Lu",
+"hp": 82,
+"hp_growth": 2.82,
+"speed": [
+4,
+7
+],
+"defmod": 2,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's by 2 or more, Coin Power +1 / [On Use] Clash Power +1 for every 6 (Poise on self + Burn on target) (max 2) / [On Use] If target does not have Nerve Strike - Hong Lu, Clash Power +1 / [On Use] Gain +3 Poise Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's, gain Coin Power based on Speed difference (Coin Power +1 for every 2 Speed difference; max 2) / [On Use] At 6+ (Poise on self + Burn on target), Final Power +1 / [Clash Win] Gain 3 Poise / - Gain Poise Count equal to Nerve Strike - Hong Lu on target"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's by 2 or more, Coin Power +1 / [On Use] At 6+ (Poise on self + Burn on target), Coin Power +1 / [Clash Win] Gain 5 Poise / - Gain Poise Count equal to Nerve Strike - Hong Lu on target"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 2,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Cinq Assoc. South Section 4 Director Sinclair": {
+"page": "Cinq Assoc. South Section 4 Director Sinclair",
+"hp": 79,
+"hp_growth": 2.73,
+"speed": [
+4,
+8
+],
+"defmod": 0,
+"stagger": [
+0.65,
+0.35
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's by 2 or more, Coin Power +1 / [On Use] Gain +2 Poise Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's, Coin Power +1 for every 2 Speed difference (Max 2) / [Clash Win] Gain +2 Poise Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's, Coin Power +1 for every 2 Speed difference (Max 3) / [Clash Win] Consume 10 Poise Count. Gain Poise equal to Poise Count consumed. Against targets with Declared Duel - Sinclair, gain Poise equal to (Poise Count consumed x 2) instead / [Clash Win] If this unit conducted a Single Combat with the target Slot's Attack Skill, inflict 1 Fragile On Hit (Twice per turn)"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 3,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Cinq Assoc. South Section 4 Outis": {
+"page": "Cinq Assoc. South Section 4 Outis",
+"hp": 82,
+"hp_growth": 2.82,
+"speed": [
+4,
+7
+],
+"defmod": 3,
+"stagger": [
+0.5
+],
+"skills": [
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "[On Use] Gain 2 Haste next turn / [On Use] This slot gains 3 Aggro next turn"
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's, Coin Power +2 / [On Use] Gain +2 Poise Count / [On Use] This Skill Slot gains 4 Aggro next turn"
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "At 7+ Poise, Final Power +4 / [Clash Win] Gain Poise based on Clash Count (Max 10)"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 5,
+"base": 5,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Cinq Assoc. South Section 5 Director Don Quixote": {
+"page": "Cinq Assoc. South Section 5 Director Don Quixote",
+"hp": 72,
+"hp_growth": 2.28,
+"speed": [
+4,
+7
+],
+"defmod": -2,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "At 7+ Speed, Coin Power +2 / [Clash Win] Gain 1 Haste next turn"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[On Use] Gain 2 Haste next turn / [Clash Win] Deal more damage based on Clash count (+5% per Clash Count, Max 50%)"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "At 10+ Speed, Coin Power +3 / [Clash Win] Deal more damage based on Clash count (+10% per Clash Count, Max 100%)"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 0,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Cinq Assoc. West Section 3 Meursault": {
+"page": "Cinq Assoc. West Section 3 Meursault",
+"hp": 69,
+"hp_growth": 2.39,
+"speed": [
+4,
+7
+],
+"defmod": 2,
+"stagger": [
+0.65,
+0.35,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's, gain Coin Power based on Speed difference (Coin Power +1 for every 3 Speed difference; max 2) / [On Use] If target has 15+ Rupture and 3+ Rupture Count, this Skill does not inflict Rupture Potency with its effects, but does not consume Rupture Count On Hit / [On Use] Gain +2 Poise Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's by 3 or more, Coin Power +1 / [On Use] If target has 15+ Rupture and 3+ Rupture Count, this Skill does not inflict Rupture Potency or Count with its effects, but does not consume Rupture Count On Hit / [Clash Win] Gain +2 Poise Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's, gain Coin Power based on Speed difference (Coin Power +1 for every 2 Speed difference; max 3) / [On Use] If target has 15+ Rupture and 3+ Rupture Count, this Skill does not consume Rupture Count On Hit / [Clash Win] Gain 5 Poise / - If target has Focused Attack - Meursault, gain 5 additional Poise"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 2,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Dawn Office Fixer Faust": {
+"page": "Dawn Office Fixer Faust",
+"hp": 66,
+"hp_growth": 2.88,
+"speed": [
+4,
+7
+],
+"defmod": 0,
+"stagger": [
+0.55,
+0.25,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Final Power +1 for every 4 (Burn + Tremor) on target (max 3) / [On Use] Gain 4 Fire Butterfly Coffin / [On Use] Clash Power +1 for every 10 Fire Butterfly Coffin (max 3) / [On Use] At 20+ Fire Butterfly Coffin, Reuse the final Coin once"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Final Power +1 for every 4 (Burn + Tremor) on target (max 3) / [On Use] Gain 6 Fire Butterfly Coffin / [On Use] For every 10 Fire Butterfly Coffin, gain the following effects: / - Clash Power +1 (max 3) / - Reuse the final Coin once (2 times per Skill)"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[Before Use] At 30 Fire Butterfly Coffin, activate as \"Eject - High Noon\" instead (once per turn) / [On Use] Coin Power +1 for every 6 (Burn + Tremor) on target (max 2) / [On Use] Gain 8 Fire Butterfly Coffin / [On Use] For every 10 Fire Butterfly Coffin, gain the following effects: / - Clash Power +1 (max 3) / - Inflict +1 Burn Count (max 3) / - Inflict +1 Tremor Count (max 3) / - Reuse the final Coin once (2 times per Skill)"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 5,
+"coin_power": 4,
+"coins": 2
+}
+},
+"Dawn Office Fixer Sinclair": {
+"page": "Dawn Office Fixer Sinclair",
+"hp": 66,
+"hp_growth": 2.28,
+"speed": [
+3,
+7
+],
+"defmod": 0,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If target has 4+ Burn, Clash Power +1 / [On Use] When in a Volatile E.G.O state, consume 5 SP / [Before Attack] When in a Volatile E.G.O state, Atk Weight +1 / - At 45 SP, Atk Weight +2 instead / [Attack End] When in a Volatile E.G.O state, consume 5 SP"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Coin Power +1 for every 7 Burn on target (max 2) / When in a Volatile E.G.O state, activate Blazing Strike instead / [Clash Win] Heal 10 SP / [Clash Lose] Lose 10 SP"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 5,
+"base": 15,
+"coin_power": 5,
+"coins": 1
+}
+},
+"Dawn Office Rep Gregor": {
+"page": "Dawn Office Rep Gregor",
+"hp": 85,
+"hp_growth": 3.1,
+"speed": [
+4,
+6
+],
+"defmod": 4,
+"stagger": [
+0.55
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Final Power +1 for every 4 (Burn + Tremor) on target (max 3) / [On Use] At 20+ Light of Daybreak, this Skill gains an extra Coin 2 as an Unbreakable Coin"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Final Power +1 for every 4 (Burn + Tremor) on target (max 4) / [On Use] At 20+ Light of Daybreak, gain the following effects: / - This Skill gains an extra Coin 3 as an Unbreakable Coin / - On Hit using the extra Coin, trigger Tremor Burst; then, reduce target's Tremor Count by 1"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "Deal +(Burn on self + Burn on target)% damage (max 30%) / [Combat Start] Apply 2 Protection on 2 other random allies (prioritize allies that do not have Protection; among them, prioritize Dawn Office allies) / [Before Use] At 30 Light of Daybreak, activate \"Crack of Dawn\" instead (once per turn) / [On Use] Coin Power +1 for every 6 (Burn + Tremor) on target (max 2) / [On Use] At 20+ Light of Daybreak, activate the following effects: / - Final Power +1 / - Convert all Coins in this Skill into Unbreakable Coins / - On final Coin Hit, activate Burn on target; then, reduce target's Burn Count by 1 / [Attack End] Apply 1 Dawnherald next turn on all allies / - At 20+ Light of Daybreak, apply 1 additional Dawnherald"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 3,
+"coin_power": 4,
+"coins": 2
+}
+},
+"Dead Rabbits Boss Meursault": {
+"page": "Dead Rabbits Boss Meursault",
+"hp": 76,
+"hp_growth": 2.6,
+"speed": [
+4,
+7
+],
+"defmod": 2,
+"stagger": [
+0.65,
+0.35
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "If target has 5+ Rupture, Coin Power +2"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] If target has 6+ Rupture, Coin Power +1 / [Clash Win] Inflict +2 Rupture Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] If target has 3+ Rupture, Clash Power +1 / [On Use] If target has 6+ Rupture, Coin Power +1 / [Clash Win] Inflict 2 Offense Level Down"
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 7,
+"coin_power": 6,
+"coins": 1
+}
+},
+"Devyat' Assoc. North Section 3 Rodion": {
+"page": "Devyat' Assoc. North Section 3 Rodion",
+"hp": 81,
+"hp_growth": 2.88,
+"speed": [
+4,
+7
+],
+"defmod": 2,
+"stagger": [
+0.6,
+0.3
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Coin Power +1 for every 10 Courier Trunk - Rodion or for every 6 Rupture on target (max 2) / [On Use] If target has 15+ Rupture and 3+ Rupture Count: this Skill does not consume target's Rupture Count On Hit, but does not inflict Rupture with this Skill's On Hit effects"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Deal +2% damage for every Courier Trunk - Rodion on self (max 40%) / Coin Power +1 for every 10 Courier Trunk - Rodion or for every 6 Rupture on target (max 2) / [On Use] If target has 15+ Rupture and 3+ Rupture Count: this Skill does not consume target's Rupture Count On Hit"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "Deal +4% damage for every Courier Trunk - Rodion (max 80%) / Coin Power +1 for every 10 Courier Trunk - Rodion on self or for every 6 Rupture on target (max 2) / [On Use] If target has 15+ Rupture and 3+ Rupture Count: this Skill does not inflict Rupture Count with its On Hit effects; instead, Reuse its last Coin"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 9,
+"coin_power": 7,
+"coins": 1
+}
+},
+"Devyat' Assoc. North Section 3 Sinclair": {
+"page": "Devyat' Assoc. North Section 3 Sinclair",
+"hp": 73,
+"hp_growth": 2.39,
+"speed": [
+3,
+7
+],
+"defmod": -2,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Coin Power +1 for every 10 Courier Trunk - Sinclair on self or for every 6 Rupture on target (max 2) / [On Use] If target has 15+ Rupture and 3+ Rupture Count, this Skill does not inflict Rupture Count with its On Hit effects; instead, it inflicts 2 Defense Level Down (once per Coin)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Coin Power +1 for every 10 Courier Trunk - Sinclair on self or for every 6 Rupture on target (max 2) / [On Use] If target has 15+ Rupture and 3+ Rupture Count, this Skill does not inflict Rupture or Rupture Count with its On Hit effects; instead, it inflicts 2 Defense Level Down (once per Coin) / [On Use] At 30- Courier Trunk - Sinclair, gain 1 Haste next turn (once per turn)"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "Coin Power +1 for every 10 Courier Trunk - Sinclair on self or for every 6 Rupture on target (max 2) / [On Use] If target has 15+ Rupture and 3+ Rupture Count, this Skill does not inflict Rupture or Rupture Count with its On Hit effects; instead, the final Coin gains +4 Coin Power / [On Use] If target has 15+ Rupture, deal +4% damage for every Courier Trunk - Sinclair (max 120%)"
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 9,
+"coin_power": 7,
+"coins": 1
+}
+},
+"Dieci Assoc. South Section 4 Director Meursault": {
+"page": "Dieci Assoc. South Section 4 Director Meursault",
+"hp": 82,
+"hp_growth": 2.82,
+"speed": [
+4,
+6
+],
+"defmod": 2,
+"stagger": [
+0.65,
+0.35,
+0.01
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "Gain (Insight x 5% of Max HP) Shield if this Skill is Discarded / [On Use] Discard 1 Skill of the lowest rank in all of this unit's Skill Slots / [On Use] Gain (Insight - 1) Clash Power (max 2) / [Clash Win] Gain 2 Erudition (once per turn)"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "Deal +5% damage for every Insight on self (max 15%) / [Combat Start] Apply Erudition equal to Insight on self to 2 random allies and on self (prioritizes allies with Discard that has the least Erudition) / [On Use] Discard 2 of this unit's Skills in ascending order of ranks from all of its Skill Slots / [On Use] Coin Power +1 for every 6 Sinking on target (max 2)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Deal +5% damage for every Insight (max 45%) / [On Use] Coin Power +1 for every 6 Sinking on target (max 2) / [Before Attack] Consume all Erudition on self and gain the same value as additional Insight / [Attack End] At 4+ Insight, reset value to 1 (if this Skill defeats an enemy, reset value to 3 instead)"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 4,
+"base": 15,
+"coin_power": 5,
+"coins": 1
+}
+},
+"Dieci Assoc. South Section 4 Hong Lu": {
+"page": "Dieci Assoc. South Section 4 Hong Lu",
+"hp": 79,
+"hp_growth": 2.51,
+"speed": [
+3,
+7
+],
+"defmod": -1,
+"stagger": [
+0.7,
+0.3
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Discard 1 Skill of the highest rank in all of this unit's Skill Slots / [On Use] Clash Power +(Insight - 1)"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Randomly Discard 2 of this unit's Skills in ascending order of ranks from all of its Skill Slots / [On Use] Coin Power +(Insight - 1)"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[On Use] At 2+ Insight, gain Coin Power equal to Insight / Deal +3% damage per Sinking on target (Max 30%)"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": -3,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Dieci Assoc. South Section 4 Rodion": {
+"page": "Dieci Assoc. South Section 4 Rodion",
+"hp": 88,
+"hp_growth": 3.1,
+"speed": [
+4,
+6
+],
+"defmod": 5,
+"stagger": [
+0.5
+],
+"skills": [
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "Gain (Insight x 5% of Max HP) Shield if this Skill is Discarded / [On Use] If Insight is 2 or higher, gain Coin Power by (Insight -1)"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "Gain (Insight x 10% of Max HP) Shield if this Skill is Discarded / [On Use] Discard 1 Skill of the lowest rank in all of this unit's Skill Slots / [On Use] This Slot gains 5 Aggro next turn / [On Use] If target has 5+ Sinking, gain Clash Power +2"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Gain (Insight x 20% of Max HP) Shield if this Skill is Discarded / [On Use] Discard 2 Skills of the lowest ranks in all of this unit's Skill Slots / [On Use] This Slot gains 5 Aggro next turn / [On Use] If target has 7+ Sinking, gain Coin Power +1"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 5,
+"base": 15,
+"coin_power": 5,
+"coins": 1
+}
+},
+"Dieci Assoc. South Section 4 Yi Sang": {
+"page": "Dieci Assoc. South Section 4 Yi Sang",
+"hp": 82,
+"hp_growth": 2.82,
+"speed": [
+4,
+6
+],
+"defmod": 3,
+"stagger": [
+0.6,
+0.3
+],
+"skills": [
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "Gain (Insight x 3% of max HP) Shield if this Skill is Discarded / [On Use] Discard 1 Skill of the highest rank in all of this unit's Skill Slots / [On Use] If target has 5+ Sinking, Coin Power +1"
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "Gain (Insight x 6% of max HP) Shield if this Skill is Discarded / [On Use] Discard 1 Skill of the highest rank in all of this unit's Skill Slots / [On Use] If the target has 5+ Sinking, Coin Power +1 / [On Use] Gain +3 Aggro to this Skill Slot next turn"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Gain (Insight x 12% of max HP) Shield if this Skill is Discarded / [On Use] Gain +10 Aggro to this Skill Slot next turn / [On Use] At less than 50% HP, Coin Power +1"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 3,
+"base": 12,
+"coin_power": 6,
+"coins": 1
+}
+},
+"District 20 Yurodivy Hong Lu": {
+"page": "District 20 Yurodivy Hong Lu",
+"hp": 70,
+"hp_growth": 2.4,
+"speed": [
+3,
+7
+],
+"defmod": 0,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Gain +2 Tremor Count / At 6+ Tremor Count, Coin Power +1"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] If target has 6+ Tremor, Clash Power +1 / [On Use] Gain +3 Tremor Count / At 5+ Tremor Count, Coin Power +1"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[On Use] Clash Power +1 for every 6 Tremor on target (max 2) / [On Use] At less than 15 Tremor Count on self, consume 10 Tremor Count to gain Coin Power +2 / [On Use] Consume 15 Tremor Count on self to gain Coin Power +3"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 0,
+"base": 10,
+"coin_power": 4,
+"coins": 1
+}
+},
+"District 20 Yurodivy Ryōshū": {
+"page": "District 20 Yurodivy Ryōshū",
+"hp": 71,
+"hp_growth": 2.4,
+"speed": [
+4,
+7
+],
+"defmod": 0,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain +2 Tremor Count / [On Use] At 4+ Tremor Count, Clash Power +2"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain +2 Tremor Count / [On Use] At 4+ Tremor Count, Clash Power +1 / At 4+ Tremor Count, Coin Power +1"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain +2 Tremor Count / Consume 8 Tremor Count on self to gain Coin Power +1 / If target has 6+ Tremor, Coin Power +1"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 1,
+"base": 7,
+"coin_power": 6,
+"coins": 1
+}
+},
+"Drifting Blade of Hongyuan Ryōshū": {
+"page": "Drifting Blade of Hongyuan Ryōshū",
+"hp": 82,
+"hp_growth": 2.82,
+"speed": [
+4,
+7
+],
+"defmod": 2,
+"stagger": [
+0.3,
+0.01
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 6 (Poise on self + Rupture on target) (max 2) / [On Use] Gain +1 Poise Count / [On Unopposed Attack] Inflict +1 Rupture Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 6 (Poise on self + Rupture on target) (max 2) / [On Use] Gain +2 Poise Count"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[On Use] Gain 2 Protector's Stance / [On Use] If target has 3+ types of negative effects, Final Power +1 / [On Use] Coin Power +1 for every 6 (Poise on self + Rupture on target) (max 2) / [On Use] Gain +3 Poise Count / [On Use] Gain 3 Poise"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 4,
+"base": 3,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Edgar Family Butler Ishmael": {
+"page": "Edgar Family Butler Ishmael",
+"hp": 73,
+"hp_growth": 2.51,
+"speed": [
+4,
+6
+],
+"defmod": -1,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's, Coin Power +1 / [On Use] Gain +2 Poise Count"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's, Coin Power +1 / [On Use] Gain +2 Poise Count / [Clash Win] Gain 2 Poise"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's, Coin Power +1 / [On Use] Gain 6 Poise"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": -1,
+"base": 3,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Edgar Family Chief Butler Ryōshū": {
+"page": "Edgar Family Chief Butler Ryōshū",
+"hp": 70,
+"hp_growth": 2.4,
+"speed": [
+3,
+8
+],
+"defmod": -2,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's, gain Clash Power +1 for every 2 Speed difference (max 3) / [On Use] Gain +2 Poise Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the main target's, gain Clash Power +1 for every 2 Speed difference (max 3) / [Combat Start] Consume 6 Poise Count on self to gain +2 Atk Weight for this Skill"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "If target has B.M., Clash Power +1 / If this unit's Speed is faster than the target's, gain Coin Power +1 for every 2 Speed difference (max 2) / [On Use] Gain +7 Poise Count"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 0,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Edgar Family Heir Gregor": {
+"page": "Edgar Family Heir Gregor",
+"hp": 66,
+"hp_growth": 2.28,
+"speed": [
+3,
+8
+],
+"defmod": -4,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 3 Sinking on target (max 2) / [On Use] Clash Power +1 for every 3 Sinking Count on target (max 2)"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[On Use] If target has 6+ Sinking, Coin Power +1 / [On Use] Clash Power +1 for every 3 Sinking Count on target (max 2) / [Clash Win] Inflict +2 Sinking Count"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[On Use] Clash Power +1 for every 3 Sinking Count on target (max 3) / [Attack End] If target is Staggered, inflict +3 Sinking Count / [Attack End] If target is defeated, inflict +3 Sinking Count on 2 random enemies"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": -4,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Effloresced E.G.O::Spicebush Yi Sang": {
+"page": "Effloresced E.G.O::Spicebush Yi Sang",
+"hp": 66,
+"hp_growth": 2.28,
+"speed": [
+3,
+7
+],
+"defmod": -4,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[On Use] Gain +3 Tremor Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[Combat Start] Consume 6 Tremor Count on self to turn this into an AoE skill with 3 Atk Weight / If main target has 6+ Sinking Count, Coin Power +1"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[Clash Lose] Lose 20 SP / [On Use] Gain +6 Tremor Count"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": -2,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Family Hierarch Candidate Ishmael": {
+"page": "Family Hierarch Candidate Ishmael",
+"hp": 70,
+"hp_growth": 2.28,
+"speed": [
+3,
+7
+],
+"defmod": 0,
+"stagger": [
+0.7,
+0.4,
+0.15
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] If target has 5+ types of negative effects, Clash Power +1 / [On Use] Coin Power +1 for every 3 Rupture on target (max 2) / [Clash Win] Gain 3 Poise and +2 Poise Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] If target has 5+ types of negative effects, Coin Power +1 / [On Use] If target has 4+ Rupture, Coin Power +1"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[Before Attack] If main target has 5+ types of negative effects, Atk Weight +1 / [Before Attack] At 3+ Launcher -始-, Atk Weight +1 / [On Use] Coin Power +2 for every 3 types of negative effect on the main target (max 6) / [On Use] Coin Power +1 for every 7 (Rupture + Rupture Count) on the main target (max 5) / [Clash Win] Gain 4 Poise"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 0,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Fanghunt Office Fixer Hong Lu": {
+"page": "Fanghunt Office Fixer Hong Lu",
+"hp": 73,
+"hp_growth": 2.51,
+"speed": [
+3,
+6
+],
+"defmod": 0,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "If target has 6+ Rupture, Coin Power +1"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If target has 6+ Rupture, Coin Power +1 / [On Use] If target has 15+ Rupture and 3+ Rupture Count: this Skill does not inflict Rupture or Rupture Count; instead, gain Coin Power +1 / - If target is a or a , gain an additional Coin Power +1 / [Clash Win] Inflict +1 Rupture Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If target has 6+ Rupture, Coin Power +1 / [On Use] If target has 15+ Rupture and 3+ Rupture Count: this Skill does not inflict Rupture or Rupture Count; instead, gain Coin Power +1 / - If target is a or a , gain an additional Coin Power +1 / [Clash Win] Inflict +2 Rupture Count"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 0,
+"base": 10,
+"coin_power": 4,
+"coins": 1
+}
+},
+"Firefist Office Survivor Gregor": {
+"page": "Firefist Office Survivor Gregor",
+"hp": 82,
+"hp_growth": 2.95,
+"speed": [
+4,
+6
+],
+"defmod": 3,
+"stagger": [
+0.7,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Coin Power +1 for every 3 Burn on target (max 2)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Coin Power +1 for every 6 Burn on target (max 2) / Coins that consumed District 12 Fuel deal +15% damage / - When in Overheated Fuel state, deal +30% damage instead"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "Coin Power +1 for every 3 Burn Count on target (max 2) / [On Use] Base Power +1 for every 6 Burn on target (max 3) / [On Use] Consume up to 25 District 12 Fuel and deal +2% damage for every District 12 Fuel consumed (max 50%) / - When in Overheated Fuel state, deal +4% damage for every District 12 Fuel consumed (max 100%) / [Attack End] If target is defeated, or if this Skill consumed District 12 Fuel, gain 2 Blunt DMG Up next turn"
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 9,
+"coin_power": 7,
+"coins": 1
+}
+},
+"Full-Stop Office Fixer Heathcliff": {
+"page": "Full-Stop Office Fixer Heathcliff",
+"hp": 70,
+"hp_growth": 2.3,
+"speed": [
+3,
+8
+],
+"defmod": -1,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain +2 Poise Count / [On Use] Gain 2 Haste next turn (once per turn)"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's, deal +10% damage for every 1 Speed difference (max 50%) / [On Use] Gain 3 Poise and +2 Poise Count / [On Use] Gain 2 Haste next turn (once per turn)"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[Before Use] If this unit has Ammo - Atelier Logic, activate 'AL-HV Pulverisation Round' instead / If this unit's Speed is faster than the target's, deal +10% damage for every 1 Speed difference (max 50%) / [On Use] Gain 5 Poise / [On Use] Consume all Concentration-Sniper- on self, gain (value consumed x 2) Poise Potency, and deal +(value consumed x 12.5)% damage / [Attack End] Gain +2 Poise Count"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 3,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Full-Stop Office Rep Hong Lu": {
+"page": "Full-Stop Office Rep Hong Lu",
+"hp": 70,
+"hp_growth": 2.4,
+"speed": [
+3,
+7
+],
+"defmod": 0,
+"stagger": [
+0.7,
+0.3,
+0.01
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain +3 Poise Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Base Power +1 for every Ammo about to be spent by this Skill / [On Use] If Full-Stop Office Fixer Heathcliff is on the field, every Reson. of the highest Reson. adds 25% chance that this unit activates Target Spotted / [On Use] Gain +3 Poise Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Base Power +1 for every Ammo about to be spent by this Skill / [On Use] If Full-Stop Office Fixer Heathcliff is on the field, activate Target Spotted / [On Use] Gain 5 Poise / [Clash Win] Gain +2 Poise Count"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 0,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"G Corp. Head Manager Outis": {
+"page": "G Corp. Head Manager Outis",
+"hp": 76,
+"hp_growth": 2.6,
+"speed": [
+4,
+8
+],
+"defmod": 2,
+"stagger": [
+0.65,
+0.35
+],
+"skills": [
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "If target has 5+ Sinking, Coin Power +2"
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "[On Use] Apply 1 Attack Power Up to the ally with the slowest Speed"
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": ""
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 2,
+"base": 9,
+"coin_power": 4,
+"coins": 1
+}
+},
+"G Corp. Manager Corporal Gregor": {
+"page": "G Corp. Manager Corporal Gregor",
+"hp": 66,
+"hp_growth": 2.28,
+"speed": [
+3,
+7
+],
+"defmod": -2,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[Clash Win] Damage +40% / If target has 5+ Rupture, Coin Power +1"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "If target has 5+ Rupture, deal +50% damage"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "If target has 5+ Rupture, Coin Power +1"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 0,
+"base": 10,
+"coin_power": 4,
+"coins": 1
+}
+},
+"Haute Couture::Alteration Shop Rodion": {
+"page": "Haute Couture::Alteration Shop Rodion",
+"hp": 72,
+"hp_growth": 3.03,
+"speed": [
+4,
+7
+],
+"defmod": 3,
+"stagger": [
+0.7,
+0.3,
+0.01
+],
+"skills": [
+{
+"atkmod": -2,
+"weight": 1,
+"effect": "[Unclashable] / [Target Fixed] / Duality / / [Attack End] If target is an ally, apply +4 Charge Count and 1 Offense Level Up / [Attack End] If target is an ally, activate the following effects (2 times per turn): / - Apply Shield equal to 10% of this unit's max HP (min 1) / - Apply 1 Second is Welcome-snipping / - If target is a Charge ID, apply 2 Attack Power Up"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[Combat Start] Apply the following effects to this unit, 1 other ally with the earliest Deployment Order (prioritizes Charge IDs), and 1 ally with the lowest current HP percentage (once per turn): / - Apply 2 Offense Level Up / - Apply Shield equal to 5% of this unit's max HP (min 1) / - If the said ally is a Charge ID, apply an additional 1 Offense Level Up and Shield equal to 5% of this unit's max HP / / [On Use] Coin Power +1 for every 6 Tremor Potency on target (max 2) / [On Use] Consume 5 Inertia of Drifting Count to gain Final Power +2"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Deal +30% damage for every Blossom Scissors on self (max 60%) / / [Combat Start] Apply the following effects to this unit, 1 other ally with the earliest Deployment Order (prioritizes Charge IDs), and 1 ally with the lowest HP percentage (once per turn): / - Apply 1 Second is Welcome-snipping / - Apply Shield equal to 10% of this unit's max HP (min 1) / / [On Use] Coin Power +1 for every 6 Tremor Potency on target (max 2) / [On Use] Final Power +1 for every 3 Inertia of Drifting Potency (max 2) / [On Use] Consume 5 Inertia of Drifting Count to gain Final Power +2 / / [Attack End] Gain +5 Inertia of Drifting Count"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 7,
+"coin_power": 4,
+"coins": 1
+}
+},
+"Haute Couture::Boutique du Rouge Ishmael": {
+"page": "Haute Couture::Boutique du Rouge Ishmael",
+"hp": 85,
+"hp_growth": 2.28,
+"speed": [
+4,
+6
+],
+"defmod": 0,
+"stagger": [
+0.5,
+0.01
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "At 2+ Pulsation (Ally), Coin Power +1 / [On Use] At 80%+ HP, gain +5 Pulsation (Ally) Count / [On Use] Clash Power +1 for every 3 Bleed on target (max 2)"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Final Power +1 for every 2 Pulsation (Ally) (max 2) / [On Use] At fewer than 10 Pulsation (Ally) Count, consume 3(10 - current Pulsation (Ally) Count)% HP to raise Pulsation (Ally) Count to 10 / [On Use] Consume 10 Pulsation (Ally) Count to gain Coin Power +1 / [On Use] If the target has 6+ Bleed, Coin Power +1 / [Before Attack] If this unit has Full Makeover, deal +40% damage / - If this unit does not have Full Makeover, consume 20% HP on self to activate the above effect"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Deal +10% damage for every Pulsation (Ally) on self (max 50%) / [Combat Start] At lower than 50% HP, or if this unit has Full Makeover, convert all Coins on this Skill to Unbreakable Coins / [On Use] At fewer than 15 Pulsation (Ally) Count, consume 3(15 - current Pulsation (Ally) Count)% HP to raise Pulsation (Ally) Count to 15 / [On Use] Consume 15 Pulsation (Ally) Count to gain Coin Power +3 / [On Use] Coin Power +1 for every 6 Bleed on target (max 2) / [Before Attack] If this unit has Full Makeover, deal +40% damage / - If this unit does not have Full Makeover, consume 20% HP on self to activate the above effect"
+}
+],
+"defense": {
+"type": "pierce",
+"defmod": 0,
+"base": 4,
+"coin_power": 5,
+"coins": 2
+}
+},
+"Haute Couture::Le Noir 3F Public Address Room Hong Lu": {
+"page": "Haute Couture::Le Noir 3F Public Address Room Hong Lu",
+"hp": 95,
+"hp_growth": 3.4,
+"speed": [
+4,
+6
+],
+"defmod": 4,
+"stagger": [
+0.45,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Deal +5% damage for every 2 Preservation Potency on self (max 10%) / [On Use] Consume 3 Preservation Count to gain Coin Power +1 (max 2 times) / [Skill End] At fewer than 10 Preservation Count, gain +3 Preservation Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Deal +10% damage for every 2 Preservation Potency on self (max 20%) / [On Use] Consume 3 Preservation Count to gain Coin Power +1 (max 2 times)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Deal +10% damage for every 2 Preservation Potency on self (max 30%) / [On Use] Gain (Preservation Potency on self x 2) Le Noir Worsted Overcoat (max 10 per Skill) / [On Use] Consume 5 Preservation Count to gain Coin Power +1 (max 3 times) / [Attack End] If this unit does not have Time to Listen, gain 1 Ready to Narrate (once per turn)"
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 5,
+"coin_power": 4,
+"coins": 2
+}
+},
+"Haute Couture::Le Noir B3F Drying Room Yi Sang": {
+"page": "Haute Couture::Le Noir B3F Drying Room Yi Sang",
+"hp": 82,
+"hp_growth": 2.82,
+"speed": [
+3,
+7
+],
+"defmod": 2,
+"stagger": [
+0.6,
+0.3,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Final Power +1 for every 4 (Tremor Potency + Tanned Prisoner) on target (max 3) / [On Use] Consume 3 Preservation Count to gain Final Power +1 / [On Use] At 3+ Preservation Potency, Coin Power +1 and deal +20% damage / [Clash Lose] Gain Shield equal to 5% of this unit's max HP and gain +4 Preservation Count (once per turn)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] If target has 6+ (Tremor Potency + Tanned Prisoner), Coin Power +1 / [On Use] Consume 3 Preservation Count to gain Final Power +1 / [On Use] At 3+ Preservation Potency, Coin Power +1 and deal +20% damage"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[Before Use] At 6 Ammo - Prisoner, activate as Unfocused Volley and gain +2 Atk Weight (once per turn) / / [On Use] Coin Power +1 for every 6 (Tremor Potency + Tanned Prisoner) on the main target (max 2) / [On Use] Consume 5 Preservation Count to gain Final Power +2 / [On Use] At 3+ Preservation Potency, Coin Power +1 and deal +20% damage / [On Use] Deal +30% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 2,
+"base": 3,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Haute Couture::Le Noir Brand Manager Don Quixote": {
+"page": "Haute Couture::Le Noir Brand Manager Don Quixote",
+"hp": 88,
+"hp_growth": 3.05,
+"speed": [
+4,
+7
+],
+"defmod": 4,
+"stagger": [
+0.4,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Final Power +1 for every 4 (Tremor Potency + Promised Nail (Don Quixote) on target (max 3) / [On Use] At 3+ Preservation Potency, Coin Power +1 and deal +40% damage / [On Use] Apply +4 Charge Count on self and 1 other \"Le Noir\" allied Identity that has the lowest Charge Count (once per turn)"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Final Power +1 for every 4 (Tremor Potency + Promised Nail (Don Quixote)) on target (max 3) / [On Use] At 3+ Preservation Potency, Coin Power +1 and deal +30% damage / [Before Attack] The final Coin gains Final Power +1 for every highest Reson. (max 4)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[Combat Start] Gain 3 Sanctum of Conservation (Don Quixote) (once per turn) / [Combat Start] Apply 2 Offense Level Up and 2 Defense Level Up on self and 1 other \"Le Noir\" allied Identity with the fastest Speed (once per turn) / [On Use] Coin Power +1 for every 6 (Tremor Potency + Promised Nail (Don Quixote)) on target (max 2) / [On Use] At 3+ Preservation Potency, Coin Power +1 and deal +40% damage / [Before Attack] The final Coin gains Final Power +1 for every highest Reson. (max 4)"
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 5,
+"coin_power": 4,
+"coins": 2
+}
+},
+"Haute Couture::Le Noir Footwear Hall Ryōshū": {
+"page": "Haute Couture::Le Noir Footwear Hall Ryōshū",
+"hp": 73,
+"hp_growth": 3.21,
+"speed": [
+3,
+7
+],
+"defmod": 2,
+"stagger": [
+0.6,
+0.3,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[Combat Start] At 3+ Preservation Potency and 12+ Preservation Count, consume 6 Preservation Count to gain Shield equal to 5% of this unit's max HP (2 times per turn) / [On Use] At fewer than 12 Preservation Count, gain +2 Preservation Count / [On Use] At 50+ Le Noir Gabardine Overcoat, Clash Power +1 and deal +30% damage / [On Use] Consume up to 15 Armure Éveillée to apply the following: / - Final Power +1 / - Deal +(Armure Éveillée consumed x 3)% damage (max 45%)"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] / - At 12+ Preservation Count, consume 6 Preservation Count to gain Final Power +1 and deal +20% damage / - Gain +4 Preservation Count / [On Use] At 50+ Le Noir Gabardine Overcoat, deal +15% damage / [On Use] Consume up to 20 Armure Éveillée to apply the following: / - Final Power +1 / - Deal +(Armure Éveillée consumed)% damage (max 20%)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[Combat Start] Gain 20 Le Noir Gabardine Overcoat (once per turn) / [On Use] / - At 10+ Preservation Count, consume up to 20 Preservation Count to deal +(Preservation Count consumed)% damage (max 20%) / - Gain +5 Preservation Count / [On Use] For every 30 Le Noir Gabardine Overcoat, Clash Power +1 and deal +20% damage (max 3 and 60% respectively)"
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 5,
+"coin_power": 4,
+"coins": 2
+}
+},
+"Haute Couture::Le Rouge B2F Skein Nest Gregor": {
+"page": "Haute Couture::Le Rouge B2F Skein Nest Gregor",
+"hp": 80,
+"hp_growth": 3.2,
+"speed": [
+3,
+7
+],
+"defmod": 3,
+"stagger": [
+0.5,
+0.3,
+0.01
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[Combat Start] Heal 10% HP for the ally that has Thread Tether (once per turn) / [On Use] At fewer than 5 Pulsation (Ally) Count, consume (2 x (5 - current Pulsation (Ally) Count))% HP to raise Pulsation (Ally) Count to 5 / [On Use] Final Power +1 for every 2 Pulsation (Ally) Potency on self (max 2) / [On Use] If target has 6+ Bleed Potency, Coin Power +1"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[Combat Start] Apply +4 Charge Count on allies that have Thread Tether (once per turn) / [Combat Start] Apply 1 Offense Level Up on all \"Le Rouge\" allied Identities or allied Identities that have equipped Lust Skills (including this unit; once per turn) / / [On Use] Final Power +1 for every 2 Pulsation (Ally) Potency on self (max 2) / [On Use] Coin Power +1 for every 6 Bleed Potency on target (max 2) / [On Use] Consume 4 Pulsation (Ally) Count to gain Final Power +1"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[Combat Start] Apply 2 Offense Level Up on self and the ally that has Thread Tether / [Combat Start] Apply 2 Attack Power Up and 3 Stitched on the ally that has Thread Tether (2 times per turn) / - If the said ally is \"Le Rouge\", apply 2 Damage Up additionally / / [On Use] Final Power +1 for every 2 Pulsation (Ally) Potency on self (max 3) / [On Use] Coin Power +1 for every 6 Bleed Potency on target (max 2) / [On Use] Deal +30% damage for every Bound in Crimson on self / / [Attack End] Consume up to 15 Pulsation (Ally) Count on self to apply +(Pulsation (Ally) Count consumed) Charge Count on the ally that has Thread Tether / - If target gained Charge Count beyond its max cap via this effect, heal (surplus Count)% HP on target"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 3,
+"base": 3,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Haute Couture::Le Rouge King of Needleworks Heathcliff": {
+"page": "Haute Couture::Le Rouge King of Needleworks Heathcliff",
+"hp": 72,
+"hp_growth": 3.2,
+"speed": [
+3,
+7
+],
+"defmod": 0,
+"stagger": [
+0.5,
+0.3,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Final Power +1 for every 2 Pulsation (Ally) Potency on self (max 2) / [On Use] At fewer than 5 Pulsation (Ally) Count, consume (2 x (5 - Pulsation (Ally) Count))% HP to raise Pulsation (Ally) Count to 5 / [On Use] If target has 6+ Bleed, Coin Power +1"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Final Power +1 for every 2 Pulsation (Ally) Potency on self (max 2) / [On Use] At fewer than 10 Pulsation (Ally) Count, consume (2 x (10 - Pulsation (Ally) Count))% HP to raise Pulsation (Ally) Count to 10 / [On Use] Consume 7 Pulsation (Ally) Count on self to gain Final Power +2 / [On Use] If target has 6+ Bleed, Coin Power +1"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "Final Power +1 for every 2 Pulsation (Ally) Potency on self (max 2) / [On Use] Gain Atk Weight +1 for every 15 Tiny and Sharp Nails on self (max 2) / [On Use] Deal +30% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts) / [On Use] Consume up to 20 Pulsation (Ally) Count on self to apply the following effects: / - Coin Power +1 for every 7 Pulsation (Ally) Count consumed (max 2) / - Deal +2% damage using this Skill for every Pulsation (Ally) Count consumed / [Attack End] Consume Tiny and Sharp Nails on self equal to (Atk Weight gained from Tiny and Sharp Nails x 15)"
+}
+],
+"defense": {
+"type": "pierce",
+"defmod": 0,
+"base": 7,
+"coin_power": 8,
+"coins": 1
+}
+},
+"Haute Couture::The Crimson God of Le Rouge Sinclair": {
+"page": "Haute Couture::The Crimson God of Le Rouge Sinclair",
+"hp": 77,
+"hp_growth": 2.9,
+"speed": [
+4,
+7
+],
+"defmod": 0,
+"stagger": [
+0.55,
+0.01
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[Target Fixed] / Duality / / [On Use] Gain +(Pulsation (Ally) Potency on self - 1) Atk Weight (max 2) / - Prioritize \"Le Rouge\" allies as sub-targets; selected in ascending order of HP percentage / / [On Use] Clash Power +1 for every 4 Bleed on target (max 2) / [On Use] Gain +5 Pulsation (Ally) Count / - If target is an ally, gain an additional +5 Pulsation (Ally) Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[Target Fixed] / Duality / / [On Use] Gain +1 Atk Weight for every 2 Pulsation (Ally) Potency on self (max 2) / - Prioritize \"Le Rouge\" allies as sub-targets; selected in descending order of HP percentage / / [On Use] Clash Power +1 for every 3 Pulsation (Ally) Count on self (max 3) / [On Use] Gain +3 Pulsation (Ally) Count / [On Use] If target is an ally, end Skill after activating Coin 1 effects"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[Combat Start] Consume 15% of their max HP on 2 other allies and apply 3 Offense Level Up / - Selected in descending order of current HP among allies that have 50%+ HP / - \"Le Rouge\" allies: / &nbsp;· Prioritized regardless of their HP as long as they have 2+ HP / &nbsp;· Consume 25% HP instead of 15%; additionally apply 1 Attack Power Up / / [On Use] Final Power +1 for every 4 Bleed on target (max 2) / [On Use] At 3+ Pulsation (Ally) Potency, Coin Power +1 / / [On Use] When in Uncontrollable Rampage (Sinclair) state, convert all Coins to Unbreakable Coins / - At 10+ Pulsation (Ally) Count, consume up to 10 Pulsation (Ally) Count to gain +2 Atk Weight and Coin Power +1 / [On Use] Deal +50% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 2,
+"base": 3,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Heishou Pack - Mao Branch Adept Faust": {
+"page": "Heishou Pack - Mao Branch Adept Faust",
+"hp": 76,
+"hp_growth": 3.19,
+"speed": [
+4,
+7
+],
+"defmod": 3,
+"stagger": [
+0.5,
+0.01
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's by 3 or more, Coin Power +1 / [On Use] If target has 4+ Rupture, Coin Power +1 / [Clash Win] Inflict +1 Rupture Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's, deal +(Speed difference x Tianjiu Star's Blade on self)% damage (max 50%) / If this unit's Speed is faster than the target's by 3 or more, Coin Power +1 / [On Use] If target has 4+ Rupture, Coin Power +1 / [On Use] Gain 2 Haste next turn (once per turn) / [Clash Win] Inflict +1 Rupture Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's, deal +(Speed difference x Rupture Potency on target)% damage (max 50%) / If this unit's Speed is faster than the target's, gain Coin Power based on Speed difference (Coin Power +1 for every 2 Speed difference; max 2) / [Combat Start] Gain 1 Assist Defense (once per turn) / [Before Use] At 10+ Tianjiu Star's Blade, activate \"Ascendant Heishou - Mao Technique: Cloudsplitting Manifestation\" instead / [On Use] If target has 15+ Rupture, Coin Power +1 / [On Use] Gain 3 Strider -Mao- / [Clash Win] Inflict +2 Rupture Count"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 5,
+"coin_power": 4,
+"coins": 2
+}
+},
+"Heishou Pack - Mao Branch Outis": {
+"page": "Heishou Pack - Mao Branch Outis",
+"hp": 69,
+"hp_growth": 2.34,
+"speed": [
+4,
+7
+],
+"defmod": -3,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's by 3 or more, Coin Power +1 / [On Use] If target has 4+ Rupture, Coin Power +1"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's by 3 or more, Coin Power +1 / [On Use] If target has 4+ Rupture, Coin Power +1 / [On Unopposed Attack] Inflict +1 Rupture Count"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's, deal +(Speed difference x Rupture Potency on target)% damage (max 50%) / If this unit's Speed is faster than the target's, gain Coin Power based on Speed difference (Coin Power +1 for every 2 Speed difference; max 2) / [On Use] If target has 15+ Rupture, Coin Power +1 / [On Use] Gain 3 Strider -Mao- / [On Unopposed Attack] Inflict +2 Rupture Count"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 5,
+"coin_power": 7,
+"coins": 1
+}
+},
+"Heishou Pack - Mao Branch Ryōshū": {
+"page": "Heishou Pack - Mao Branch Ryōshū",
+"hp": 69,
+"hp_growth": 2.34,
+"speed": [
+4,
+7
+],
+"defmod": -2,
+"stagger": [
+0.65,
+0.35,
+0.01
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's by 3 or more, Coin Power +1 / [On Use] If target has 4+ Rupture, Coin Power +1 / [Clash Win] Inflict +1 Rupture Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's, deal +(Speed difference x Rupture Potency on target)% damage (max 50%) / If this unit's Speed is faster than the target's by 3 or more, Coin Power +1 / [On Use] If target has 4+ Rupture, Coin Power +1 / [On Use] Gain 2 Haste next turn (once per turn) / [Clash Win] Inflict +1 Rupture Count"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's, deal +(Speed difference x Rupture Potency on target)% damage (max 50%) / If this unit's Speed is faster than the target's, gain Coin Power based on Speed difference (Coin Power +1 for every 2 Speed difference; max 2) / [On Use] If target has 15+ Rupture, Coin Power +1 / [On Use] Gain 3 Strider -Mao- / [Clash Win] Inflict +2 Rupture Count"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 5,
+"coin_power": 8,
+"coins": 1
+}
+},
+"Heishou Pack - Si Branch Adept Meursault": {
+"page": "Heishou Pack - Si Branch Adept Meursault",
+"hp": 0,
+"hp_growth": 0.0,
+"speed": [
+3,
+6
+],
+"defmod": 0,
+"stagger": [
+0.01
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": ""
+}
+],
+"defense": null
+},
+"Heishou Pack - Si Branch Gregor": {
+"page": "Heishou Pack - Si Branch Gregor",
+"hp": 69,
+"hp_growth": 2.39,
+"speed": [
+3,
+7
+],
+"defmod": 0,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 10 (Poise on self + Rupture on target) (max 2) / [On Use] Gain +2 Poise Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 10 (Poise on self + Rupture on target) (max 2) / [Clash Win] Inflict +2 Rupture Count / [Clash Win] Gain +2 Poise Count"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 8 (Poise on self + Rupture on target) (max 4) / - If this unit has Serpent Arm, Coin Power +1 for every 5 (Poise on self + Rupture on target) instead (max 6) / [On Use] Gain 3 Serpent Arm / [Clash Win] If target has 5+ Rupture, gain 5 Poise"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 0,
+"base": 3,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Heishou Pack - Si Branch Rodion": {
+"page": "Heishou Pack - Si Branch Rodion",
+"hp": 69,
+"hp_growth": 2.39,
+"speed": [
+3,
+7
+],
+"defmod": 0,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 10 (Poise on self + Rupture on target) (max 2) / [On Use] Gain +2 Poise Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 10 (Poise on self + Rupture on target) (max 2) / [Clash Win] Inflict +2 Rupture Count / [Clash Win] Gain +2 Poise Count"
+},
+{
+"atkmod": 5,
+"weight": 3,
+"effect": "Unfocused Volley / [On Use] Coin Power +1 for every 10 (Poise on self + Rupture on the main target) (max 2) / [On Use] Gain Clash Power equal to Serpent Arm on self / [On Use] Gain 3 Serpent Arm / [Clash Win] Inflict +1 Rupture Count on all targets"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 0,
+"base": 3,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Heishou Pack - Wei Branch Don Quixote": {
+"page": "Heishou Pack - Wei Branch Don Quixote",
+"hp": 82,
+"hp_growth": 2.82,
+"speed": [
+4,
+7
+],
+"defmod": 3,
+"stagger": [
+0.65,
+0.35,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If target has Shattermark, deal +25% damage / Coin Power +1 for every 6 (Rupture + Sinking) on target (max 2)"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Coin Power +1 for every 6 (Rupture + Sinking) on target (max 2) / [Combat Start] If this unit has Burgeoning of Horns -發角-, convert the last Coin of this Skill into Unbreakable Coin; the last Coin deals +5% damage for every Burgeoning of Horns -發角- Stack on this unit (max 15%)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Coin Power +1 for every 6 (Rupture + Sinking) on target (max 2) / [Combat Start] If this unit has Burgeoning of Horns -發角-, convert all Coins of this Skill into Unbreakable Coin and deal +10% damage for every Burgeoning of Horns -發角- Stack on this unit (max 30%) / [On Use] Gain 3 Burgeoning of Horns -發角-"
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 5,
+"coin_power": 4,
+"coins": 2
+}
+},
+"Heishou Pack - Wu Branch Adept Yi Sang": {
+"page": "Heishou Pack - Wu Branch Adept Yi Sang",
+"hp": 66,
+"hp_growth": 3.41,
+"speed": [
+4,
+7
+],
+"defmod": 5,
+"stagger": [
+0.6,
+0.3,
+0.01
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's, Coin Power +1 / [On Use] If target has 5+ (Rupture + Tremor), Coin Power +1 / [Clash Win] Inflict 1 Bind next turn (2 times per turn)"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's: / - Coin Power +1 / - If this unit's Speed is faster than the target's by 2 or more, deal +(Linebreaker on self x 20)% damage (max 100%) / / [On Use] Coin Power +1 for every 5 (Rupture + Tremor) on target (max 2) / [On Use] Gain 2 Haste next turn (once per turn)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If this unit's Speed is faster than the target's: / - Final Power +1 / - Deal +(Linebreaker on self x 20)% damage (max 80%) / / Deal +(Shield HP on self x 2)% damage (max 50%) / / [Before Use] At 5 Linebreaker, consume all of it to activate \"Obsidian Stormrider's Crescent Decapitator\" instead / [On Use] Gain 3 Strider -Wu- / [On Use] Coin Power +1 for every 5 (Rupture + Tremor) on target (max 2) / [On Use] At 3+ Linebreaker, convert all Coins to Unbreakable Coins"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 2,
+"base": 3,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Heishou Pack - You Branch Adept Heathcliff": {
+"page": "Heishou Pack - You Branch Adept Heathcliff",
+"hp": 92,
+"hp_growth": 2.51,
+"speed": [
+4,
+7
+],
+"defmod": -1,
+"stagger": [
+0.7,
+0.01
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] If target has 6+ (Burn + Rupture), Coin Power +1 / [On Use] Clash Power +1 for every 10 Burn on self (max 2) / [Clash Start] Apply 1 Burn and +1 Burn Count to target and self"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] If target has 6+ (Burn + Rupture), Coin Power +1 / [On Use] Clash Power +1 for every 10 Burn on self (max 2) / [Clash Start] Apply 1 Burn and +1 Burn Count to target and self"
+},
+{
+"atkmod": 3,
+"weight": 3,
+"effect": "Unfocused Volley / Deal +1.5% damage for every Burn on self (max 30%) / [Combat Start] If this unit has Bloodflame -血炎-, or if this unit has less than 50% HP, convert all Coins to Unbreakable Coins / [Before Use] At 20 Battleblood Instinct, activate 'Rooster's Rampaging Blades Under the Ensanguined Heaven' instead / [On Use] Gain 3 Bloodflame -血炎- / [On Use] Coin Power +1 for every 6 (Burn + Rupture) on the main target (max 2) / [On Use] Clash Power +1 for every 20% missing HP on self (max 3) / [Attack End] Gain +2 Burn Count"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 5,
+"coin_power": 4,
+"coins": 2
+}
+},
+"Heishou Pack - You Branch Sinclair": {
+"page": "Heishou Pack - You Branch Sinclair",
+"hp": 75,
+"hp_growth": 2.5,
+"speed": [
+4,
+6
+],
+"defmod": -4,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] If target has 6+ (Burn + Rupture), Coin Power +1"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] If target has 6+ (Burn + Rupture), Coin Power +1"
+},
+{
+"atkmod": 3,
+"weight": 3,
+"effect": "Unfocused Volley / Deal +1% damage for every 2% (missing HP percentage on target + missing HP percentage on self) (max 50%) / [Combat Start] If this unit has Bloodflame -血炎-, or if this unit has less than 50% HP, convert all Coins to Unbreakable Coins / [On Use] Gain 1 Bloodflame -血炎- / [On Use] Coin Power +1 for every 6 (Burn + Rupture) on target (max 2) / [On Use] Clash Power +1 for every 20% missing HP on self (max 2) / [Clash Lose] Apply 2 Burn to target and self"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 5,
+"coin_power": 4,
+"coins": 2
+}
+},
+"Hook Office Fixer Hong Lu": {
+"page": "Hook Office Fixer Hong Lu",
+"hp": 69,
+"hp_growth": 2.36,
+"speed": [
+3,
+7
+],
+"defmod": -3,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "At 2+ Haste, Final Power +1"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "At 6+ Speed, Coin Power +1 / [On Use] Gain 2 Haste next turn"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "At 6+ Speed, Coin Power +1 / Deal more damage based on target's missing HP (+0.5% damage per 1% missing HP)"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 0,
+"base": 3,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Jeong's Office Rep Ishmael": {
+"page": "Jeong's Office Rep Ishmael",
+"hp": 88,
+"hp_growth": 2.28,
+"speed": [
+3,
+8
+],
+"defmod": 0,
+"stagger": [
+0.65,
+0.35
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] If the other Skill in the same Skill Slot is a different Skill, Discard that Skill / [On Use] Coin Power +1 for every 6 (Tremor + Sinking) on target (max 2)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] If the other Skill in the same Skill Slot is a different Skill, Discard that Skill / [On Use] Coin Power +1 for every 6 (Tremor + Sinking) on target (max 2)"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "Deal +10% damage for every Bright -光- Potency on self / [On Use] If the other Skill in the same Skill Slot is a different Skill, Discard that Skill / [On Use] Coin Power +1 for every 6 (Tremor + Sinking), on target (max 3)"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 5,
+"coin_power": 4,
+"coins": 2
+}
+},
+"K Corp. Class 3 Excision Staff Hong Lu": {
+"page": "K Corp. Class 3 Excision Staff Hong Lu",
+"hp": 99,
+"hp_growth": 3.41,
+"speed": [
+2,
+6
+],
+"defmod": 5,
+"stagger": [
+0.5
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "If target has 5+ Rupture, Coin Power +3 / [On Use] Gain +5 Aggro to this Skill Slot next turn"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[On Use] Gain +5 Aggro to this Skill Slot next turn"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "At 80% or more HP, Coin Power +2"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 5,
+"base": 15,
+"coin_power": 5,
+"coins": 1
+}
+},
+"Kurokumo Clan Captain Gregor": {
+"page": "Kurokumo Clan Captain Gregor",
+"hp": 76,
+"hp_growth": 2.6,
+"speed": [
+4,
+6
+],
+"defmod": 1,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] If target has 7+ Bleed, Clash Power +2 / [Clash Win] Inflict 1 Bleed"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] If target has 7+ Bleed, Clash Power +2"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] If target has 7+ Bleed, Clash Power +1 / [On Use] If target has 10+ Bleed, Coin Power +1"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 1,
+"base": 8,
+"coin_power": 8,
+"coins": 1
+}
+},
+"Kurokumo Clan Captain Ishmael": {
+"page": "Kurokumo Clan Captain Ishmael",
+"hp": 93,
+"hp_growth": 2.28,
+"speed": [
+4,
+6
+],
+"defmod": 3,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Coin Power +1 for every 6 Bleed on target (max 2) / Deal +10% damage for every type of negative effect on target (max 30%)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Coin Power +1 for every 6 Bleed on target (max 2) / Deal +10% damage for every type of negative effect on target (max 50%) / [Combat Start] On 2 other allied Kurokumo Clan Identities with the fastest Speed: apply 2 Damage Up (once per turn) / - If there are 6+ Kurokumo Clan units, including this unit, apply 4 Damage Up to 5 allies instead"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "Coin Power +1 for every 6 Bleed on target (max 2) / [On Kill] Gain 2 Slash Power Up next turn (once per turn)"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 1,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Kurokumo Clan Wakashu Heathcliff": {
+"page": "Kurokumo Clan Wakashu Heathcliff",
+"hp": 70,
+"hp_growth": 3.19,
+"speed": [
+3,
+7
+],
+"defmod": 3,
+"stagger": [
+0.6,
+0.3,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Coin Power +1 for every 6 Bleed on target (max 2) / [On Use] Gain 2 Defense Power Up next turn (once per turn)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Coin Power +1 for every 6 Bleed on target (max 2) / [On Use] Gain 1 Defense Power Up next turn (once per turn)"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "Coin Power +1 for every 6 Bleed on target (max 2) / [Combat Start] Gain 1 Cumulus Wall next turn / [On Use] Gain 1 Defense Power Up next turn (once per turn) / [Clash Win] Gain 1 Dark Cloud Blade next turn (once per turn)"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 4,
+"coin_power": 5,
+"coins": 1
+}
+},
+"Kurokumo Clan Wakashu Hong Lu": {
+"page": "Kurokumo Clan Wakashu Hong Lu",
+"hp": 76,
+"hp_growth": 2.6,
+"speed": [
+3,
+7
+],
+"defmod": 1,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[Before Attack] If target has less than 4 Bleed Count, use Coin 1 and 2 an additional time"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[Combat Start] This skill inflicts 1 additional Bleed and Paralyze"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 2,
+"base": 9,
+"coin_power": 3,
+"coins": 1
+}
+},
+"Kurokumo Clan Wakashu Rodion": {
+"page": "Kurokumo Clan Wakashu Rodion",
+"hp": 86,
+"hp_growth": 2.96,
+"speed": [
+2,
+5
+],
+"defmod": 2,
+"stagger": [
+0.6,
+0.3
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "At 4+ Poise, Coin Power +2"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Gain +2 Poise Count / At 5+ Poise, Coin Power +2"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If target has 6+ Bleed, double the crit chance / At 10+ Poise, +100% Critical Damage"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 9,
+"coin_power": 6,
+"coins": 1
+}
+},
+"Kurokumo Clan Wakashu Ryōshū": {
+"page": "Kurokumo Clan Wakashu Ryōshū",
+"hp": 73,
+"hp_growth": 2.51,
+"speed": [
+3,
+6
+],
+"defmod": 0,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If target has 2+ Bleed Count, deal +20% damage"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If target has 5+ Bleed Count, deal +20% damage"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If target has 9+ Bleed Count, deal +40% damage"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 0,
+"base": 10,
+"coin_power": 6,
+"coins": 1
+}
+},
+"LCA Udjat Vanguard Team 3 Leader Outis": {
+"page": "LCA Udjat Vanguard Team 3 Leader Outis",
+"hp": 73,
+"hp_growth": 2.85,
+"speed": [
+4,
+7
+],
+"defmod": 3,
+"stagger": [
+0.5,
+0.01
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain +3 Aggro to this Skill Slot next turn / [On Use] Coin Power +1 for every 6 (Sinking + Tremor) on target (max 2) / [On Use] If this unit has The Udjat -Vanguard-, Clash Power +1 / [Clash Win] Inflict 2 Sheut Fracture"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Gain +5 Aggro to this Skill Slot next turn / [On Use] Coin Power +1 for every 6 (Sinking + Tremor) on target (max 2) / [On Use] If this unit has The Udjat -Vanguard-, Clash Power +2 and deal +30% damage / [Clash Win] Inflict 2 Sheut Fracture"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If this unit has The Udjat -Vanguard-, deal +50% damage / [On Use] Gain +8 Aggro to this Skill Slot next turn / [On Use] At 6+ (Sinking + Tremor) on target, Coin Power +1 / [On Use] Base Power +1 for every LCA Fracture Round about to be spent by this Skill / [Attack End] Gain 2 Protection next turn (once per turn) / [Attack End] At 2 or fewer LCA Fracture Round, Reload (5 times per Encounter)"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 5,
+"base": 15,
+"coin_power": 5,
+"coins": 1
+}
+},
+"LCB Sinner Don Quixote": {
+"page": "LCB Sinner Don Quixote",
+"hp": 66,
+"hp_growth": 2.28,
+"speed": [
+3,
+6
+],
+"defmod": -2,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[Clash Win] Gain 2 Haste next turn"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[Clash Win] Gain 2 Attack Power Up next turn"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "At 10+ Speed, Coin Power +2"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": -2,
+"base": 2,
+"coin_power": 10,
+"coins": 1
+}
+},
+"LCB Sinner Faust": {
+"page": "LCB Sinner Faust",
+"hp": 84,
+"hp_growth": 2.9,
+"speed": [
+2,
+4
+],
+"defmod": 1,
+"stagger": [
+0.6,
+0.3,
+0.15
+],
+"skills": [
+{
+"atkmod": -1,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": ""
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 1,
+"base": 2,
+"coin_power": 10,
+"coins": 1
+}
+},
+"LCB Sinner Gregor": {
+"page": "LCB Sinner Gregor",
+"hp": 72,
+"hp_growth": 2.48,
+"speed": [
+3,
+7
+],
+"defmod": 0,
+"stagger": [
+0.7,
+0.3
+],
+"skills": [
+{
+"atkmod": -1,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": ""
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 0,
+"base": 8,
+"coin_power": 3,
+"coins": 1
+}
+},
+"LCB Sinner Heathcliff": {
+"page": "LCB Sinner Heathcliff",
+"hp": 78,
+"hp_growth": 2.69,
+"speed": [
+2,
+5
+],
+"defmod": 0,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[On Use] Gain 1 Attack Power Up and Damage Up next turn"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": ""
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 7,
+"coin_power": 4,
+"coins": 1
+}
+},
+"LCB Sinner Hong Lu": {
+"page": "LCB Sinner Hong Lu",
+"hp": 66,
+"hp_growth": 2.28,
+"speed": [
+3,
+6
+],
+"defmod": -2,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If user took no damage last turn, Coin Power +1"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If user took no damage last turn, Coin Power +2"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": -2,
+"base": 2,
+"coin_power": 10,
+"coins": 1
+}
+},
+"LCB Sinner Ishmael": {
+"page": "LCB Sinner Ishmael",
+"hp": 78,
+"hp_growth": 2.69,
+"speed": [
+5,
+8
+],
+"defmod": 0,
+"stagger": [
+0.6,
+0.3
+],
+"skills": [
+{
+"atkmod": -1,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "[Clash Win] Inflict 3 Defense Power Down"
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": ""
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 0,
+"base": 7,
+"coin_power": 3,
+"coins": 1
+}
+},
+"LCB Sinner Meursault": {
+"page": "LCB Sinner Meursault",
+"hp": 90,
+"hp_growth": 3.1,
+"speed": [
+2,
+3
+],
+"defmod": 3,
+"stagger": [
+0.5,
+0.2
+],
+"skills": [
+{
+"atkmod": -3,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": -3,
+"weight": 1,
+"effect": "[On Use] Gain 3 Defense Power Up next turn"
+},
+{
+"atkmod": -3,
+"weight": 1,
+"effect": "[On Use] Gain 3 Protection next turn"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 3,
+"base": 10,
+"coin_power": 3,
+"coins": 1
+}
+},
+"LCB Sinner Outis": {
+"page": "LCB Sinner Outis",
+"hp": 60,
+"hp_growth": 2.07,
+"speed": [
+3,
+7
+],
+"defmod": -4,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If target’s HP is above 50%, deal +20% damage"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": -3,
+"base": 2,
+"coin_power": 10,
+"coins": 1
+}
+},
+"LCB Sinner Rodion": {
+"page": "LCB Sinner Rodion",
+"hp": 78,
+"hp_growth": 2.69,
+"speed": [
+2,
+5
+],
+"defmod": 0,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "Skill Power +1 when below 0 SP"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 7,
+"coin_power": 4,
+"coins": 1
+}
+},
+"LCB Sinner Ryōshū": {
+"page": "LCB Sinner Ryōshū",
+"hp": 66,
+"hp_growth": 2.28,
+"speed": [
+3,
+6
+],
+"defmod": -4,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[Combat Start] Gain 2 Slash DMG Up"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": -2,
+"base": 2,
+"coin_power": 10,
+"coins": 1
+}
+},
+"LCB Sinner Sinclair": {
+"page": "LCB Sinner Sinclair",
+"hp": 60,
+"hp_growth": 2.07,
+"speed": [
+3,
+7
+],
+"defmod": -4,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[Clash Win] +30% damage"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[Clash Win] Gain 1 Attack Power Up"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 7,
+"coin_power": 4,
+"coins": 1
+}
+},
+"LCB Sinner Yi Sang": {
+"page": "LCB Sinner Yi Sang",
+"hp": 72,
+"hp_growth": 2.48,
+"speed": [
+4,
+8
+],
+"defmod": -2,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": ""
+}
+],
+"defense": {
+"type": "guard",
+"defmod": -2,
+"base": 7,
+"coin_power": 3,
+"coins": 1
+}
+},
+"LCCB Assistant Manager Ishmael": {
+"page": "LCCB Assistant Manager Ishmael",
+"hp": 82,
+"hp_growth": 2.82,
+"speed": [
+2,
+6
+],
+"defmod": 3,
+"stagger": [
+0.55,
+0.2
+],
+"skills": [
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "[On Use] Gain +4 Aggro to this Skill Slot next turn / If target has 8+ Tremor, Skill Power +2"
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "If target has 5+ Tremor Count, Coin Power +1"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 5,
+"base": 10,
+"coin_power": 8,
+"coins": 1
+}
+},
+"LCCB Assistant Manager Rodion": {
+"page": "LCCB Assistant Manager Rodion",
+"hp": 63,
+"hp_growth": 2.17,
+"speed": [
+3,
+7
+],
+"defmod": -4,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "If the next skill on the Dashboard does Blunt DMG, this skill's Coin Power +2"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "If the next skill on the Dashboard does Blunt DMG, this skill's Coin Power +2"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "If target took no damage from attacks this turn, Coin Power +3"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": -2,
+"base": 8,
+"coin_power": 8,
+"coins": 1
+}
+},
+"LCCB Assistant Manager Ryōshū": {
+"page": "LCCB Assistant Manager Ryōshū",
+"hp": 76,
+"hp_growth": 2.6,
+"speed": [
+4,
+7
+],
+"defmod": 0,
+"stagger": [
+0.65,
+0.35
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain 2 Poise Count / At 7+ Poise, Coin Power +1"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "At 7+ Poise, Coin Power +1"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Gain 4 Poise / Gain +1 Coin Power for every 7 Poise on self (max 2)"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 3,
+"base": 8,
+"coin_power": 8,
+"coins": 1
+}
+},
+"LCD OSIR Team Ishmael": {
+"page": "LCD OSIR Team Ishmael",
+"hp": 85,
+"hp_growth": 2.96,
+"speed": [
+4,
+6
+],
+"defmod": 3,
+"stagger": [
+0.4
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] At 5+ Poise, Coin Power +1 / [On Use] Clash Power +1 for every 5 Bleed on target (max 2) / [On Use] At 3+ Haste, Clash Power +1 / [On Use] Gain +2 Poise Count / [Attack End] If this unit has Haste, gain 1 Mook Workshop - Ye -銳- Type II Bladedraw / Thrust Force - Dokkaebi Fire (once per turn)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] At 5+ Poise, Coin Power +1 / [On Use] Clash Power +1 for every 5 Bleed on target (max 2) / [On Use] At 3+ Haste, Clash Power +2 / [On Use] Gain +3 Poise Count / [Attack End] Gain 1 Mook Workshop - Ye -銳- Type II Bladedraw / Thrust Force - Dokkaebi Fire for every Haste on self (max 2, once per turn)"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "Deal +1.5% damage on Critical Hit for every Poise on self (max 30%) / [On Use] Final Power +1 for every 2 Haste on self (max 2) / [On Use] Coin Power +1 for every 6 (Poise on self + Bleed on target) (max 2) / [On Use] At 10+ Mook Workshop - Ye -銳- Type II Bladedraw / Thrust Force - Dokkaebi Fire, convert all Coins into Unbreakable Coins / [On Use] Gain 3 Poise / [On Use] Gain 2 Haste next turn (once per turn) / [Attack End] Gain 1 Mook Workshop - Ye -銳- Type II Bladedraw / Thrust Force - Dokkaebi Fire for every Haste on self (max 3, once per turn)"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 2,
+"base": 5,
+"coin_power": 8,
+"coins": 1
+}
+},
+"LCE E.G.O::AEDD Gregor": {
+"page": "LCE E.G.O::AEDD Gregor",
+"hp": 86,
+"hp_growth": 3.14,
+"speed": [
+5,
+7
+],
+"defmod": 3,
+"stagger": [
+0.6,
+0.3,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Deal +6% damage for every Charge on self (max 30%) / [On Use] At 3+/5+ Charge, Coin Power +1/+2 / [On Use] Clash Power +1 for every 5 Charge Count on self (max 2) / [On Use] At less than 10 Charge Count, gain +2 Charge Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Deal +3% damage for every Charge on self (max 15%) / [On Use] At 3+/5+ Charge, Coin Power +1/+2 / - At 3+ Charge, convert the final Coin into Unbreakable Coin / [On Use] At 10+ Charge Count, consume 5 Charge Count to gain Base Power +1"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[Combat Start] Gain High-voltage Exoskeleton equal to Charge (max 5, once per turn) / [Before Use] At 3+ Charge, activate as 'Maximum Output - Ultra High-voltage Current Discharge' (once per turn) / [On Use] At 3+/5+ Charge, Coin Power +1/+2 / - At 3+ Charge, convert the final Coin into Unbreakable Coin / [On Use] At 10+ Charge Count, consume 10 Charge Count to gain Coin Power +2"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 2,
+"base": 5,
+"coin_power": 10,
+"coins": 1
+}
+},
+"LCE E.G.O::Ardor Blossom Star Faust": {
+"page": "LCE E.G.O::Ardor Blossom Star Faust",
+"hp": 66,
+"hp_growth": 2.28,
+"speed": [
+3,
+7
+],
+"defmod": -1,
+"stagger": [
+0.5,
+0.2,
+0.01
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] At 10+ Burn, deal +10% damage / [On Use] Gain 7 Burn and +1 Burn Count / [On Use] Coin Power +1 for every 10 (Burn on self + Burn on target) (max 2)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Deal +10% damage for every 10 Burn on self (max 20%) / [On Use] Gain +4 Burn Count / [On Use] Coin Power +1 for every 4 (Burn on self + Burn on target) (max 2)"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[Combat Start] Gain 7 Burn and +1 Burn Count / [Before Use] At 30+ Burn, activate \"A.B.S Max Attunement 【Degraded Corrosion】\" instead / Deal +12.5% damage for every 5 Burn on self (max 50%) / [On Use] Base Power +1 for every 10 (Burn on self + Burn on target) (max 2) / [On Use] For every 30% missing HP on this unit, Coin Power +1 (max 2)"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": -2,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"LCE E.G.O::Dimension Shredder Yi Sang": {
+"page": "LCE E.G.O::Dimension Shredder Yi Sang",
+"hp": 60,
+"hp_growth": 3.03,
+"speed": [
+3,
+7
+],
+"defmod": -2,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Final Power +1 for every 6 (Charge Count on self + Rupture and Dimensional Rift on target) (max 3) / [On Use] Consume 2 Charge Count to gain Coin Power +1"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Final Power +1 for every 6 (Rupture + Dimensional Rift) on target (max 3) / [On Use] Consume 5 Charge Count to gain Final Power +2 / [On Use] At 3+ Charge Potency, Coin Power +1"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[Before Use] At 15+ Charge Count, activate \"Four-dimensional Refraction Time Series Severance\" instead / [On Use] At 7~14 Charge Count: / - Consume all Charge Count and gain Coin Power +1 for every 7 Charge Count consumed (max 2) / / [On Use] Final Power +1 for every 6 (Rupture + Dimensional Rift) on target (max 4) / [On Use] Gain 1 Dimensional Castaway and 1 Quadricolor Dimensions"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 2,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"LCE E.G.O::Lantern Yi Sang": {
+"page": "LCE E.G.O::Lantern Yi Sang",
+"hp": 73,
+"hp_growth": 2.51,
+"speed": [
+4,
+6
+],
+"defmod": 0,
+"stagger": [
+0.5
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[Combat Start] On Clash Lose, gain Final Power equal to the number of Skills targeting this unit (max 3) / [On Use] Gain +3 Aggro next turn / [On Use] If target has 15+ Rupture and 3+ Rupture Count, this Skill does not inflict Rupture with its effects / [Clash Lose] Rupture Potency inflicted by this Skill +2"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[Combat Start] On Clash Lose, gain (# of Skills targeting this unit x 2) Final Power (max 6) / [On Use] Gain +4 Aggro next turn / [On Use] If target has 15+ Rupture and 3+ Rupture Count, this Skill does not inflict Rupture Count with its effects / [Clash Lose] Rupture Count inflicted by this Skill +2"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "Deal +0.8% damage for every 1% missing HP on self / [Combat Start] Base Power +1 for every Skill that targets this unit (max 3) / [On Use] Gain 3 Fairy Lure (once per turn) / [On Use] Gain +8 Aggro next turn / [On Use] If target has 15+ Rupture and 3+ Rupture Count, this Skill does not inflict Rupture Potency or Count with its effects; instead, gain Base Power +1 / [Attack End] Heal 30 SP"
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 10,
+"coin_power": 5,
+"coins": 1
+}
+},
+"Liu Assoc. South Section 3 Yi Sang": {
+"page": "Liu Assoc. South Section 3 Yi Sang",
+"hp": 66,
+"hp_growth": 2.73,
+"speed": [
+4,
+6
+],
+"defmod": 2,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Coin Power +1 for every 3 Burn on target (max 2) / Deal +10% damage for every 10 Burn on target (max 30%)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Coin Power +1 for every 6 Burn on target (max 2)"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "Coin Power +1 for every 6 Burn on target (max 2) / Deal +10% damage for every 6 Burn on target (max 30%) / [Attack End] Heal 15 SP for 1 other ally that has the lowest SP / - If this attack killed the target, or if target had 10+ Burn, heal 1 more ally"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 5,
+"coin_power": 3,
+"coins": 2
+}
+},
+"Liu Assoc. South Section 4 Director Rodion": {
+"page": "Liu Assoc. South Section 4 Director Rodion",
+"hp": 79,
+"hp_growth": 2.74,
+"speed": [
+3,
+7
+],
+"defmod": 0,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Coin Power +1 for every 3 Burn on target (Max 2)"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Coin Power +1 for every 6 Burn on target (Max 2)"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If target has 6+ Burn, Coin Power +1 / If target has 6+ Burn and Burn Count, deal +30% damage"
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 9,
+"coin_power": 7,
+"coins": 1
+}
+},
+"Liu Assoc. South Section 4 Ishmael": {
+"page": "Liu Assoc. South Section 4 Ishmael",
+"hp": 79,
+"hp_growth": 2.73,
+"speed": [
+3,
+6
+],
+"defmod": 0,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Coin Power +1 for every 3 Burn on target (Max 2)"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Coin Power +1 for every 6 Burn on target (Max 2)"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If target has 6+ Burn and Burn Count, deal +50% damage"
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 9,
+"coin_power": 7,
+"coins": 1
+}
+},
+"Liu Assoc. South Section 4 Ryōshū": {
+"page": "Liu Assoc. South Section 4 Ryōshū",
+"hp": 76,
+"hp_growth": 2.6,
+"speed": [
+3,
+7
+],
+"defmod": -1,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "If target has 6+ Burn, Clash Power +1 / If target has 10+ Burn, Coin Power +1"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "If target has 6+ Burn, Clash Power +1 / If the target has 6+ Burn, Coin Power +1"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If target has 6+ Burn, Clash Power +1 / If target has 6+ Burn, Coin Power +1"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": -1,
+"base": 8,
+"coin_power": 8,
+"coins": 1
+}
+},
+"Liu Assoc. South Section 5 Hong Lu": {
+"page": "Liu Assoc. South Section 5 Hong Lu",
+"hp": 76,
+"hp_growth": 2.6,
+"speed": [
+3,
+6
+],
+"defmod": 1,
+"stagger": [
+0.7,
+0.3
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[On Use] Heal 3 SP"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "If target has 6+ Burn Count, Coin Power +2"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "If target has 6+ Burn Count, Coin Power +1"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 2,
+"base": 8,
+"coin_power": 8,
+"coins": 1
+}
+},
+"Liu Assoc. South Section 6 Gregor": {
+"page": "Liu Assoc. South Section 6 Gregor",
+"hp": 63,
+"hp_growth": 2.17,
+"speed": [
+3,
+7
+],
+"defmod": -4,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "If target has 6+ Burn, Coin Power +1"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "If target has 6+ Burn, Coin Power +1"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "If target has 6+ Burn, deal +10% damage"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": -2,
+"base": 8,
+"coin_power": 5,
+"coins": 1
+}
+},
+"Liu Assoc. South Section 6 Meursault": {
+"page": "Liu Assoc. South Section 6 Meursault",
+"hp": 82,
+"hp_growth": 2.82,
+"speed": [
+2,
+5
+],
+"defmod": 1,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "If target has 5+ Burn, Coin Power +1"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 1,
+"base": 8,
+"coin_power": 8,
+"coins": 1
+}
+},
+"Lobotomy Corp. Remnant Faust": {
+"page": "Lobotomy Corp. Remnant Faust",
+"hp": 69,
+"hp_growth": 2.39,
+"speed": [
+3,
+6
+],
+"defmod": -4,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Gain +2 Poise Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If this unit took no damage last turn, Coin Power +3"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 0,
+"base": 3,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Lobotomy E.G.O::Faint Aroma & Solitude Ryōshū": {
+"page": "Lobotomy E.G.O::Faint Aroma & Solitude Ryōshū",
+"hp": 75,
+"hp_growth": 2.17,
+"speed": [
+3,
+7
+],
+"defmod": 0,
+"stagger": [
+0.65,
+0.35,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 6 (Tremor + Sinking) on target (max 2)"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 6 (Tremor + Sinking) on target (max 2) / [On Use] Deal +1% damage for every Faint Aroma on target"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 6 (Tremor + Sinking) on target (max 2) / [On Use] Deal +1% damage for every Faint Aroma on target"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 3,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Lobotomy E.G.O::Hornet【Alteration】 Meursault": {
+"page": "Lobotomy E.G.O::Hornet【Alteration】Meursault",
+"hp": 72,
+"hp_growth": 2.52,
+"speed": [
+4,
+8
+],
+"defmod": 0,
+"stagger": [
+0.65,
+0.35,
+0.01
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Deal +10% damage for every 5 Spore on target (max 30%) / [Before Use] At max Spore Round -Base-, inflict 1 Pierce Fragility On Hit (once per turn) / [On Use] Coin Power +1 for every 6 (Burn + Bleed) on target (max 2)"
+},
+{
+"atkmod": 4,
+"weight": 2,
+"effect": "Deal -50% damage against sub-targets / Deal +15% damage for every 5 Spore on target (max 45%) / [On Use] If the main target has 6+ (Burn + Bleed), Coin Power +1 / [On Use] If this unit has Loyalty Pheromone, Clash Power +1 / [On Use] Convert Coins equal to Loyalty Pheromone into Unbreakable Coins, beginning with the final Coin / [Attack End] At 1 or fewer Spore Round -Base-, Reload -Germination-"
+},
+{
+"atkmod": 5,
+"weight": 2,
+"effect": "Deal +50% damage for every excess Atk Weight beyond the # of actual targets (for Focused Encounters, the part) / Deal +10% damage for every 5 Spore on target (max 30%) / [Before Use] At 2 or fewer Spore Round -Base-, consume 6 SP to gain 3 Spore Round -Base- / [On Use] Coin Power +1 for every 6 (Burn + Bleed) on the main target (max 3) / [On Use] If this unit has Loyalty Pheromone, Clash Power +1 / [On Use] Convert Coins equal to Loyalty Pheromone into Unbreakable Coins, beginning with the 3rd Coin / [On Use] At 3 Loyalty Pheromone, gain Atk Weight +1 / [Attack End] Reload -Germination-"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 3,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Lobotomy E.G.O::In the Name of Love and Hate Don Quixote": {
+"page": "Lobotomy E.G.O::In the Name of Love and Hate Don Quixote",
+"hp": 69,
+"hp_growth": 2.39,
+"speed": [
+4,
+7
+],
+"defmod": 2,
+"stagger": [
+0.7,
+0.4,
+0.15
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Consume 5 Love-Hate Count on self to gain Coin Power +1 / [On Use] Coin Power +1 for every 2 Love-Hate (max 2) / [On Use] Gain +3 Love-Hate Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Deal +12.5% damage for every Love-Hate on self (max 75%) / [On Use] Consume 6 Love-Hate Count on self to gain Coin Power +1 / [On Use] Gain +5 Love-Hate Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Deal +30% damage for every Magical Arcana on self (max 90%) / [On Use] At 2+ Love-Hate, deal +(Love-Hate x 25)% damage (max 125%) / [On Use] At 2+ Love-Hate, Base Power +2 / [On Use] Consume Love-Hate Count to gain Coin Power (Coin Power +1 for every 5 Count consumed, max 4) / [On Use] Gain +6 Love-Hate Count / [Attack End] Gain 1 Magical Arcana"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 0,
+"base": 2,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Lobotomy E.G.O::Lamp Gregor": {
+"page": "Lobotomy E.G.O::Lamp Gregor",
+"hp": 86,
+"hp_growth": 3.14,
+"speed": [
+1,
+4
+],
+"defmod": 5,
+"stagger": [
+0.4,
+0.01
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "If any of the following conditions are met, Coin Power +1 / - If target's Speed is faster than this unit's by 3 or more / - If this unit's Speed is 1 or slower / - If target has Dazzle / [On Use] If target has 6+ (Sinking + Burn), Coin Power +1 / [On Use] Gain 1 Bind next turn"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If any of the following conditions are met, Clash Power +2 / - If target's Speed is faster than this unit's by 3 or more / - If this unit's Speed is 1 or slower / - If target has Dazzle / [On Use] If target has 6+ (Sinking + Burn), Coin Power +1"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "If any of the following conditions are met, Coin Power +1 and deal +40% damage / - If target's Speed is faster than this unit's by 3 or more / - If this unit's Speed is 1 or slower / - If target has Dazzle / [On Use] If target has 6+ (Sinking + Burn), Coin Power +1 / [On Use] If target has Dazzle, convert all Coins on this Skill to Unbreakable Coins and gain Clash Power +3 / [Attack End] If target is defeated, or if it has 3 Dazzle, gain 1 Plus Coin Boost next turn (once per turn)"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 5,
+"base": 3,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Lobotomy E.G.O::Lantern Don Quixote": {
+"page": "Lobotomy E.G.O::Lantern Don Quixote",
+"hp": 82,
+"hp_growth": 2.82,
+"speed": [
+4,
+6
+],
+"defmod": 4,
+"stagger": [
+0.5,
+0.2
+],
+"skills": [
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "[On Use] Gain +3 Aggro to this Skill Slot next turn"
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "[On Use] Gain +4 Aggro to this Skill Slot next turn / [On Use] If target has 6+ Rupture, Coin Power +1"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain +5 Aggro to this Skill Slot next turn / [On Use] If target has 6+ Rupture, Coin Power +1"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 4,
+"base": 12,
+"coin_power": 6,
+"coins": 1
+}
+},
+"Lobotomy E.G.O::Magic Bullet Outis": {
+"page": "Lobotomy E.G.O::Magic Bullet Outis",
+"hp": 66,
+"hp_growth": 2.28,
+"speed": [
+3,
+7
+],
+"defmod": -3,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Coin Power +1 for every 3 Burn on target (Max 3)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Coin Power +1 for every 6 Burn on target (Max 3)"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "Deal +1% damage for every Burn on target (Max 30%) / / [Before Attack] Gain 1 Magic Bullet / - Lose ((Magic Bullet -1)x5) SP / - Atk Weight becomes equal to Magic Bullet value / - At 10 or less SP, 50% chance to attack indiscriminately / / [Attack End] If at 7 Magic Bullet, reset to 0 (Counts as spending the last Ammo)"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": -3,
+"base": 10,
+"coin_power": 4,
+"coins": 1
+}
+},
+"Lobotomy E.G.O::Red Eyes & Penitence Ryōshū": {
+"page": "Lobotomy E.G.O::Red Eyes & Penitence Ryōshū",
+"hp": 69,
+"hp_growth": 2.34,
+"speed": [
+3,
+7
+],
+"defmod": 0,
+"stagger": [
+0.65,
+0.35,
+0.01
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "At 7+ Red Eyes, Coin Power +1 / At 7+ Penitence, Clash Power +2"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If the sum of Red Eyes and Penitence is 15 or higher, Coin Power +1 / If target has 6+ Bleed, Coin Power +1"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[Before Use] If Red Eyes and Penitence are both at 15+, activate 'Serious Skullbuster' instead / If this unit's Speed is faster than the target's, Coin Power +1 / [On Use] At max SP, gain Clash Power +2 and Coin Power +1 / - [Attack End] If this effect activated, lose 15 SP"
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 5,
+"coin_power": 4,
+"coins": 2
+}
+},
+"Lobotomy E.G.O::Red Sheet Sinclair": {
+"page": "Lobotomy E.G.O::Red Sheet Sinclair",
+"hp": 76,
+"hp_growth": 2.7,
+"speed": [
+3,
+7
+],
+"defmod": 0,
+"stagger": [
+0.7,
+0.3
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": ""
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 1,
+"base": 8,
+"coin_power": 8,
+"coins": 1
+}
+},
+"Lobotomy E.G.O::Regret Faust": {
+"page": "Lobotomy E.G.O::Regret Faust",
+"hp": 82,
+"hp_growth": 2.82,
+"speed": [
+3,
+6
+],
+"defmod": 1,
+"stagger": [
+0.65,
+0.35
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Gain +3 Tremor Count / [Clash Lose] Gain +3 Tremor Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[Combat Start] Consume 5 Tremor Count on self and gain +1 Atk Weight for this Skill / [On Use] Gain +4 Tremor Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[Combat Start] Consume 5 Tremor Count on self and gain +1 Atk Weight for this Skill (max +2) / [Clash Lose] Lose 20 SP / Deal +6% damage for every type of negative effect on target (max 30%) / [On Kill] Gain +2 Tremor Count"
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 9,
+"coin_power": 6,
+"coins": 1
+}
+},
+"Lobotomy E.G.O::Sloshing Ishmael": {
+"page": "Lobotomy E.G.O::Sloshing Ishmael",
+"hp": 90,
+"hp_growth": 3.1,
+"speed": [
+2,
+7
+],
+"defmod": 5,
+"stagger": [
+0.5,
+0.2
+],
+"skills": [
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "[On Use] Gain +4 Aggro to this Skill Slot next turn / [Clash Lose] Inflict 2 Tremor and 2 Rupture"
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "[On Use] Gain +4 Aggro to this Skill Slot next turn / [Clash Lose] Inflict 3 Tremor and 3 Rupture"
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "[On Use] Gain +4 Aggro to this Skill Slot next turn / [Clash Lose] Inflict 5 Tremor and 5 Rupture"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 5,
+"base": 15,
+"coin_power": 5,
+"coins": 1
+}
+},
+"Lobotomy E.G.O::Solemn Lament Yi Sang": {
+"page": "Lobotomy E.G.O::Solemn Lament Yi Sang",
+"hp": 66,
+"hp_growth": 2.28,
+"speed": [
+3,
+8
+],
+"defmod": 2,
+"stagger": [
+0.6,
+0.3,
+0.15
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "At 10+ The Living & The Departed, Clash Power +1 / If the sum of the target's Sinking and both Butterfly is 6 or higher, Coin Power +1 / [Clash Win] Inflict +2 Sinking Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "At 10+ The Living & The Departed, Clash Power +1 / Coin Power +1 for every 6 value of the sum of the target's Sinking and both Butterfly (max 2) / [Clash Win] Inflict +1 Sinking Count / [Attack End] Gain (highest Reson.) of The Living & The Departed (max 6) / - If the said Reson. was an A-Reson., gain (highest Reson. x 2) of The Living & The Departed (max 12) / - If the said Reson. was at 4+ A-Reson., Reload (Solemn Lament) instead"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "Base Power +1 for every 5 value of The Living & The Departed (max 4) / Coin Power +1 for every 6 value of the sum of the target's Sinking and both Butterfly (max 2) / [Clash Win] Inflict +3 Sinking Count / [Attack End] Reload (Solemn Lament)"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 1,
+"base": 10,
+"coin_power": 4,
+"coins": 1
+}
+},
+"Lobotomy E.G.O::Sunshower Heathcliff": {
+"page": "Lobotomy E.G.O::Sunshower Heathcliff",
+"hp": 86,
+"hp_growth": 2.96,
+"speed": [
+3,
+5
+],
+"defmod": 2,
+"stagger": [
+0.55,
+0.2
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Gain +1 Sinking Count / [Clash Lose] Gain 3 Sinking"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] When below -15 SP, Final Power +3 / [On Use] When below -25 SP, Final Power +2"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Gain 6 Sinking and +3 Sinking Count"
+}
+],
+"defense": {
+"type": "pierce",
+"defmod": 0,
+"base": 10,
+"coin_power": -5,
+"coins": 2
+}
+},
+"Lobotomy E.G.O::The Sword Sharpened with Tears Rodion": {
+"page": "Lobotomy E.G.O::The Sword Sharpened with Tears Rodion",
+"hp": 90,
+"hp_growth": 3.14,
+"speed": [
+4,
+7
+],
+"defmod": 5,
+"stagger": [
+0.5
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "If target has 6+ Sinking, Coin Power +1 / At 3+ Protecting Sword, Clash Power +1"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If target has 6+ Sinking, Coin Power +1 / Clash Power +1 for every 2 Protecting Sword (max 2) / [On Use] At 15+ Deep Tears, consume 5 Deep Tears to deal +15% damage"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If target has 6+ Sinking, Coin Power +1 / Clash Power +1 for every Protecting Sword (max 5) / [On Use] At 10+ Deep Tears, consume up to 20 Deep Tears / - Deal +(Stack consumed x 1.5)% damage / - Base Power +1 for every 5 Stack consumed / [Attack End] If target is defeated, regain half of Deep Tears consumed by this Skill"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 1,
+"base": 3,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Los Mariachis Jefe Sinclair": {
+"page": "Los Mariachis Jefe Sinclair",
+"hp": 95,
+"hp_growth": 3.26,
+"speed": [
+2,
+3
+],
+"defmod": 3,
+"stagger": [
+0.5
+],
+"skills": [
+{
+"atkmod": -3,
+"weight": 1,
+"effect": "If target has 4+ Sinking, Coin Power +1"
+},
+{
+"atkmod": -3,
+"weight": 1,
+"effect": "If target has 6+ Sinking, Coin Power +2"
+},
+{
+"atkmod": -3,
+"weight": 1,
+"effect": "If target's SP is below 0, boost crit chance proportional to target's SP / If user has 5+ Poise Count, +30% Critical Damage"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 5,
+"base": 5,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Molar Boatworks Fixer Ishmael": {
+"page": "Molar Boatworks Fixer Ishmael",
+"hp": 70,
+"hp_growth": 2.4,
+"speed": [
+3,
+6
+],
+"defmod": -2,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Gain +3 Tremor Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "At 5+ Tremor Count, Coin Power +1"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "Coin Power +1 for every 5 Tremor Count on self (Max 2) / If target has 6+ Sinking, deal +40% damage"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": -2,
+"base": 10,
+"coin_power": 4,
+"coins": 1
+}
+},
+"Molar Boatworks Fixer Sinclair": {
+"page": "Molar Boatworks Fixer Sinclair",
+"hp": 69,
+"hp_growth": 2.39,
+"speed": [
+4,
+6
+],
+"defmod": -2,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "At 10+ Tremor Count, Coin Power +1"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain +6 Tremor Count"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "Coin Power +1 for every 10 Tremor Count on self (Max 2)"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": -2,
+"base": 8,
+"coin_power": 8,
+"coins": 1
+}
+},
+"Molar Office Fixer Outis": {
+"page": "Molar Office Fixer Outis",
+"hp": 68,
+"hp_growth": 2.39,
+"speed": [
+3,
+7
+],
+"defmod": -3,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "If this Skill is Discarded, gain +4 Tremor Count / [On Use] Gain +2 Tremor Count / At 6+ Tremor Count, gain Final Power +2"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "If this Skill is Discarded, gain 1 Offense Level Up / [On Use] Discard the Skill of lowest rank in all of this unit's Skill Slots"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[On Use] Discard this unit's Skills in descending order of ranks from all its Skill Slots / Spend 10 Tremor Count to gain Coin Power +2"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 0,
+"base": 12,
+"coin_power": 5,
+"coins": 1
+}
+},
+"Molar Office Fixer Yi Sang": {
+"page": "Molar Office Fixer Yi Sang",
+"hp": 73,
+"hp_growth": 2.51,
+"speed": [
+4,
+7
+],
+"defmod": -2,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": -2,
+"weight": 1,
+"effect": "If this Skill is Discarded, gain +4 Tremor Count / [On Use] Gain +2 Tremor Count / At 5+ Tremor Count, gain Coin Power +1"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If this Skill is Discarded, gain +4 Tremor Count / [On Use] Discard 1 Skill of the lowest rank in all of this unit's Skill Slots"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[On Use] Discard 1 Skill of the lowest rank in all of this unit's Skill Slots / [On Use] Consume 10 Tremor Count on self to gain Coin Power +2"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 0,
+"base": 10,
+"coin_power": 5,
+"coins": 1
+}
+},
+"MultiCrack Office Fixer Heathcliff": {
+"page": "MultiCrack Office Fixer Heathcliff",
+"hp": 71,
+"hp_growth": 2.55,
+"speed": [
+4,
+7
+],
+"defmod": -1,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[On Use] Consume 5 Charge Count to gain Coin Power +1"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] At 5~9 Charge Count, consume 2(10 - current Charge Count)% HP to raise Charge Count to 10 / [On Use] Consume 10 Charge Count to gain Coin Power +2"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Coin Power +1 for every 2 Charge on self (max 2)"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 2,
+"base": 12,
+"coin_power": 6,
+"coins": 1
+}
+},
+"MultiCrack Office Rep Faust": {
+"page": "MultiCrack Office Rep Faust",
+"hp": 66,
+"hp_growth": 2.28,
+"speed": [
+3,
+7
+],
+"defmod": -1,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Consume 5 Charge Count to gain Coin Power +2"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[On Use] At 5~9 Charge Count, consume 2(10 - current Charge Count)% HP to raise Charge Count to 10 / [On Use] Consume 10 Charge Count to gain Coin Power +2"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Coin Power +1 for every Charge (max 4)"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 0,
+"base": 12,
+"coin_power": 6,
+"coins": 1
+}
+},
+"N Corp. E.G.O::Contempt, Awe Ryōshū": {
+"page": "N Corp. E.G.O::Contempt, Awe Ryōshū",
+"hp": 69,
+"hp_growth": 2.39,
+"speed": [
+4,
+7
+],
+"defmod": -2,
+"stagger": [
+0.5,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] If target has Gaze (Ryoshu) or Contempt (Ryoshu), Clash Power +1 / [On Use] Coin Power +1 for every 6 (Bleed + Tremor) on target (max 2)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] If target has Gaze (Ryoshu) or Contempt (Ryoshu), Clash Power +1 / [On Use] Coin Power +1 for every 6 (Bleed + Tremor) on target (max 2)"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "If target has Gaze (Ryoshu), this Skill inflicts +2 more Bleed and Tremor potency / [Before Use] At 7+ (sum of Gaze (Ryoshu) on all enemies), or at 1+ (sum of Contempt (Ryoshu) on all enemies), activates 'Cascading Gaze of Awe Underneath Contempt' instead / [On Use] Coin Power +1 for every 8 (Bleed + Tremor) on target (max 2) / [On Use] Deal +1% damage for every (Bleed + Tremor) on target (max 40%)"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": -2,
+"base": 10,
+"coin_power": 5,
+"coins": 1
+}
+},
+"N Corp. E.G.O::Fell Bullet Yi Sang": {
+"page": "N Corp. E.G.O::Fell Bullet Yi Sang",
+"hp": 66,
+"hp_growth": 2.28,
+"speed": [
+4,
+7
+],
+"defmod": 2,
+"stagger": [
+0.7,
+0.3,
+0.15
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "Deal +15% damage for every Torn Memory on self (max 105%) / [On Use] Coin Power +1 for every 5 Poise on self (max 2) / [On Use] Base Power +1 for every 3 Poise Count on self (max 2) / [On Use] Gain +2 Poise Count and 1 Torn Memory"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Deal +15% damage for every Torn Memory on self (max 105%) / [On Use] Coin Power +1 for every 5 Poise on self (max 2) / [On Use] Gain 2 Poise"
+},
+{
+"atkmod": 5,
+"weight": 2,
+"effect": "[Combat Start] Targets the unit that has the lowest HP / - At 7 Torn Memory, primarily targets among allies as the main target / [Combat Start] Gain +1 Atk Weight for every 3 Torn Memory on self (max 2) / [On Use] Coin Power +1 for every 5 Poise on self (max 2) / [On Use] Base Power +1 for every 3 Poise Count on self (max 2) / [On Use] Gain 1 Poise for every Torn Memory on self (max 7) / [Attack End] Lose (Torn Memory on self x 2) SP (max 14) / [Attack End] If this unit has 7 Torn Memory at Combat Start, lose them all / - If this unit lost all Torn Memory, and if an ally is killed, heal 20 SP on self"
+}
+],
+"defense": {
+"type": "pierce",
+"defmod": 0,
+"base": 5,
+"coin_power": 7,
+"coins": 1
+}
+},
+"N Corp. Großhammer Meursault": {
+"page": "N Corp. Großhammer Meursault",
+"hp": 99,
+"hp_growth": 3.41,
+"speed": [
+3,
+5
+],
+"defmod": 5,
+"stagger": [
+0.5
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[On Use] Gain +4 Aggro to this Skill Slot next turn / At less than 50% HP, Coin Power +2"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[On Use] Gain +6 Aggro to this Skill Slot next turn"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[On Use] Gain +6 Aggro to this Skill Slot next turn"
+}
+],
+"defense": {
+"type": "pierce",
+"defmod": 0,
+"base": 15,
+"coin_power": -5,
+"coins": 1
+}
+},
+"N Corp. Kleinhammer Heathcliff": {
+"page": "N Corp. Kleinhammer Heathcliff",
+"hp": 76,
+"hp_growth": 2.6,
+"speed": [
+3,
+7
+],
+"defmod": 1,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[Clash Win] Heal 5 SP"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": ""
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 2,
+"base": 8,
+"coin_power": 8,
+"coins": 1
+}
+},
+"N Corp. Mittelhammer Don Quixote": {
+"page": "N Corp. Mittelhammer Don Quixote",
+"hp": 82,
+"hp_growth": 2.82,
+"speed": [
+2,
+5
+],
+"defmod": 1,
+"stagger": [
+0.65,
+0.35
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": ""
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 3,
+"base": 10,
+"coin_power": 5,
+"coins": 1
+}
+},
+"N Corp. Mittelhammer Rodion": {
+"page": "N Corp. Mittelhammer Rodion",
+"hp": 69,
+"hp_growth": 2.39,
+"speed": [
+3,
+7
+],
+"defmod": 0,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[Clash Win] Gain 1 Fanatic next turn"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If this unit is Fanatic, deal +15% damage / Deal +5% damage for each 'N Corp. Fanatic' present in the party"
+}
+],
+"defense": {
+"type": "pierce",
+"defmod": 0,
+"base": 7,
+"coin_power": 6,
+"coins": 1
+}
+},
+"Night Awls Capitano Gregor": {
+"page": "Night Awls Capitano Gregor",
+"hp": 69,
+"hp_growth": 2.39,
+"speed": [
+3,
+6
+],
+"defmod": -2,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Gain 1 Haste next turn (once per turn) / [On Use] Coin Power +1 for every 6 (Bleed + Tremor) on target (max 2)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 6 (Bleed + Tremor) on target (max 2) / [Clash Win] Inflict 1 Tremor and trigger Tremor Burst; then, reduce target's Tremor Count by 1"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[Before Use] If target has Deep Wound, activate 'The Night's Awl' instead (once per turn) / [On Use] Coin Power +1 for every 6 (Bleed + Tremor) on target (max 2) / [Clash Win] Inflict 2 Tremor and trigger Tremor Burst; then, reduce target's Tremor Count by 1"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 0,
+"base": 3,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Night Drifter of the Drunken Palm Sinclair": {
+"page": "Night Drifter of the Drunken Palm Sinclair",
+"hp": 0,
+"hp_growth": 0.0,
+"speed": [
+3,
+6
+],
+"defmod": 0,
+"stagger": [
+0.01
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": ""
+}
+],
+"defense": null
+},
+"R.B. Chef de Cuisine Ryōshū": {
+"page": "R.B. Chef de Cuisine Ryōshū",
+"hp": 70,
+"hp_growth": 2.4,
+"speed": [
+3,
+6
+],
+"defmod": -2,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Gain 1 Appetite"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Boost damage by 5% of target’s missing HP (Max 20)"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 3,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"R.B. Sous-chef Gregor": {
+"page": "R.B. Sous-chef Gregor",
+"hp": 76,
+"hp_growth": 2.7,
+"speed": [
+3,
+7
+],
+"defmod": 0,
+"stagger": [
+0.7,
+0.3
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "If target has 4+ Bind, deal +30% damage"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "If user's Speed is faster than target's by 3+, Coin Power +3"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If target has 10+ Bleed Count, Coin Power +1"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 2,
+"base": 8,
+"coin_power": 8,
+"coins": 1
+}
+},
+"R Corp. 4th Pack Rabbit Heathcliff": {
+"page": "R Corp. 4th Pack Rabbit Heathcliff",
+"hp": 66,
+"hp_growth": 2.28,
+"speed": [
+3,
+7
+],
+"defmod": -4,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 5,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "Coin Power +1 at 6+ Speed"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "Coin Power +2 at 6+ Speed"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": -2,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"R Corp. 4th Pack Reindeer Hong Lu": {
+"page": "R Corp. 4th Pack Reindeer Hong Lu",
+"hp": 65,
+"hp_growth": 2.39,
+"speed": [
+3,
+6
+],
+"defmod": -1,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Deal +3% damage for every Charge (max 15%) / At 2+ Charge, Coin Power +1 / At 5+ Charge Count, Coin Power +1 / [On Use] Gain +2 Charge Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Deal +4% damage for every Charge (max 20%) / [On Use] At 5~9 Charge Count: / - Gain 10 Sinking and raise this unit's Charge Count to 10 / - This Skill gains the following attributes: [Indiscriminate], Unfocused Volley, and Atk Weight +1 / - [Before Use] At 5+ Charge, this Skill does not gain the [Indiscriminate] effect / [On Use] Consume 10 Charge Count to gain Coin Power +2 / [Before Attack] At 8+ remaining Charge Count, consume 8 Charge Count to deal +40% damage"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "Base Power +1 and Coin Power +1 for every Charge (max 5 each) / At 10+ Charge Count, Final Power +4 / [On Use] Gain +7 Charge Count"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 2,
+"base": 10,
+"coin_power": 6,
+"coins": 1
+}
+},
+"R Corp. 4th Pack Reindeer Ishmael": {
+"page": "R Corp. 4th Pack Reindeer Ishmael",
+"hp": 79,
+"hp_growth": 2.69,
+"speed": [
+3,
+7
+],
+"defmod": 3,
+"stagger": [
+0.7,
+0.3
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain +2 Charge Count"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain +7 Charge Count"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[Combat Start] Spend 8 Charge Count / If at less than 8 Charge Count at Combat Start, target a random unit for an unopposed attack"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 3,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"R Corp. 4th Pack Reindeer Rodion": {
+"page": "R Corp. 4th Pack Reindeer Rodion",
+"hp": 86,
+"hp_growth": 2.4,
+"speed": [
+3,
+7
+],
+"defmod": 1,
+"stagger": [
+0.7,
+0.35,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Deal +12.5% damage for every Charge on self (max 50%) / At 2+ Charge, Coin Power +1 / At 5+ Charge Count, Coin Power +1 / [Clash Lose] Gain 4 Sinking and +4 Charge Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Deal +15% damage for every Charge on self (max 60%) / Coin Power +1 for every 5 Charge Count (max 2) / [Clash Lose] Gain 5 Sinking and +5 Charge Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Deal +10% damage for every Charge (max 40%) / [On Use] At 5~9 Charge Count: / - Gain 5 Sinking and +5 Charge Count / - This Skill gains the following attributes: [Indiscriminate], Unfocused Volley, and Atk Weight +1 / - [Before Use] At 3+ Charge, this Skill does not gain the [Indiscriminate] effect / [On Use] At 10+ Charge Count, consume all Charge Count to gain the following effects: / - Coin Power +2 / - Deal +12% damage for every 1 excess Charge Count consumed past 10 (max 60%)"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 2,
+"base": 10,
+"coin_power": 5,
+"coins": 1
+}
+},
+"R Corp. 4th Pack Rhino Meursault": {
+"page": "R Corp. 4th Pack Rhino Meursault",
+"hp": 95,
+"hp_growth": 3.0,
+"speed": [
+3,
+5
+],
+"defmod": 5,
+"stagger": [
+0.4
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "At 10+ Charge Count, Final Power +2 / At 7+ Speed, deal +25% Damage / [On Use] Gain +2 Charge Count"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "At 7+ Speed, inflict +1 Bleed Count with this skill / [On Use] Gain +4 Charge Count"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[On Use] At 10+ Charge Count, Coin Power +2"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 5,
+"base": 15,
+"coin_power": 5,
+"coins": 1
+}
+},
+"Rosespanner Workshop Fixer Gregor": {
+"page": "Rosespanner Workshop Fixer Gregor",
+"hp": 69,
+"hp_growth": 2.39,
+"speed": [
+4,
+6
+],
+"defmod": -2,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain +2 Charge Count"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain +3 Charge Count"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "If target has 5+ Tremor Count, Coin Power +1"
+}
+],
+"defense": {
+"type": "defense",
+"defmod": -1,
+"base": 8,
+"coin_power": 8,
+"coins": 1
+}
+},
+"Rosespanner Workshop Fixer Meursault": {
+"page": "Rosespanner Workshop Fixer Meursault",
+"hp": 76,
+"hp_growth": 2.7,
+"speed": [
+3,
+8
+],
+"defmod": 0,
+"stagger": [
+0.65,
+0.35
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "If target has 5+ Tremor Count, Coin Power +2"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "If target has 7+ Tremor Count, Final Power +1"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "If target has 10+ Tremor Count, Coin Power +1"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 0,
+"base": 8,
+"coin_power": 8,
+"coins": 1
+}
+},
+"Rosespanner Workshop Rep Rodion": {
+"page": "Rosespanner Workshop Rep Rodion",
+"hp": 73,
+"hp_growth": 2.51,
+"speed": [
+3,
+6
+],
+"defmod": -1,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Gain +2 Charge Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If target has 10+ Tremor Count, Coin Power +1"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Gain +6 Charge Count"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 0,
+"base": 10,
+"coin_power": 6,
+"coins": 1
+}
+},
+"S Corp. Ch'unokkun Hong Lu": {
+"page": "S Corp. Ch'unokkun Hong Lu",
+"hp": 84,
+"hp_growth": 2.9,
+"speed": [
+4,
+6
+],
+"defmod": 2,
+"stagger": [
+0.55,
+0.2
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 6 (Poise on self + Bleed on target) (max 2) / [On Use] If target has Trussed -Hong Lu-, Final Power +1 / [On Use] Gain +3 Poise Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 6 (Poise on self + Bleed on target) (max 2) / [On Use] If target has Trussed -Hong Lu-, Final Power +1 / [On Use] Gain +2 Poise Count"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 6 (Poise on self + Bleed on target) (max 2) / [On Use] If target has Avulsion Wound, deal +20% damage / [On Use] If target has Trussed -Hong Lu-, convert all Coins in this Skill to Unbreakable Coins, gain Final Power +1, and the final Coin applies the following On Hit: / - Inflict +2 Bleed Count / - Inflict 1 Attack Power Down next turn / [On Use] Gain 5 Poise / [On Use] Gain +3 Poise Count"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 5,
+"coin_power": 8,
+"coins": 1
+}
+},
+"Seven Assoc. South Section 4 Faust": {
+"page": "Seven Assoc. South Section 4 Faust",
+"hp": 76,
+"hp_growth": 2.4,
+"speed": [
+4,
+7
+],
+"defmod": -2,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Coin Power +1 for every 3 Rupture on target (max 2)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Coin Power +1 for every 6 Rupture on target (max 2) / [Clash Win] Inflict +3 Rupture Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Deal +10% damage for every 3 Rupture on target (max 50%) / [Clash Win] Inflict +2 Rupture Count"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": -2,
+"base": 10,
+"coin_power": 4,
+"coins": 1
+}
+},
+"Seven Assoc. South Section 4 Heathcliff": {
+"page": "Seven Assoc. South Section 4 Heathcliff",
+"hp": 76,
+"hp_growth": 2.7,
+"speed": [
+3,
+7
+],
+"defmod": -1,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "If target has 6+ Rupture, Coin Power +1"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[Clash Win] Inflict +1 Rupture Count"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "If target has 6+ Rupture, Coin Power +1"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": -1,
+"base": 8,
+"coin_power": 8,
+"coins": 1
+}
+},
+"Seven Assoc. South Section 6 Director Outis": {
+"page": "Seven Assoc. South Section 6 Director Outis",
+"hp": 86,
+"hp_growth": 2.96,
+"speed": [
+5,
+8
+],
+"defmod": 3,
+"stagger": [
+0.6
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "In a clash, opponent has -2 Clash Power"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "In a clash, opponent has -2 Clash Power"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "In a clash, opponent has -2 Clash Power / If target has 7+ Rupture, Coin Power +2"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 5,
+"base": 13,
+"coin_power": 7,
+"coins": 1
+}
+},
+"Seven Assoc. South Section 6 Ryōshū": {
+"page": "Seven Assoc. South Section 6 Ryōshū",
+"hp": 63,
+"hp_growth": 2.17,
+"speed": [
+3,
+7
+],
+"defmod": -4,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 5,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "Skill Power +2 against units that have Slash Fragility / [Clash Win] Gain 1 Attack Power Up next turn"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[Clash Win] This skill inflicts 2 additional Slash Fragility"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 8,
+"coin_power": 4,
+"coins": 1
+}
+},
+"Seven Assoc. South Section 6 Yi Sang": {
+"page": "Seven Assoc. South Section 6 Yi Sang",
+"hp": 82,
+"hp_growth": 2.82,
+"speed": [
+5,
+8
+],
+"defmod": 2,
+"stagger": [
+0.6,
+0.3
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[Clash Win] Inflict 3 Paralyze next turn / [Clash Win] Inflict +1 Rupture Count"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": ""
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 2,
+"base": 9,
+"coin_power": 3,
+"coins": 1
+}
+},
+"Shi Assoc. East Section 3 Faust": {
+"page": "Shi Assoc. East Section 3 Faust",
+"hp": 60,
+"hp_growth": 2.82,
+"speed": [
+3,
+7
+],
+"defmod": -1,
+"stagger": [
+0.7,
+0.5,
+0.2
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] At 4+ (Poise on self + Bleed on target), Coin Power +1 / [On Use] Gain 2 Poise"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Clash Power +1 for every 4 (Poise on self + Bleed on target) (max 4) / [On Use] Deal +11% damage for every 4 Poise on self (max 44%) / [On Use] Deal +11% damage for every Arrow - Shi spent (max 44%) / [On Use] Gain +1 Poise Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 4 (Poise on self + Bleed on target) (max 2) / [On Use] Deal +11% damage for every 4 Poise on self (max 44%) / [On Use] Deal +11% damage for every Arrow - Shi spent (max 44%) / [On Use] Gain +2 Poise Count"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 1,
+"base": 14,
+"coin_power": 4,
+"coins": 1
+}
+},
+"Shi Assoc. South Section 5 Director Don Quixote": {
+"page": "Shi Assoc. South Section 5 Director Don Quixote",
+"hp": 69,
+"hp_growth": 2.39,
+"speed": [
+3,
+6
+],
+"defmod": -4,
+"stagger": [
+0.8,
+0.6
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Gain 2 Haste next turn"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] At less than 50% HP, gain 4 Haste next turn"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "At 10+ Speed, Skill Power +5"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 0,
+"base": 3,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Shi Assoc. South Section 5 Heathcliff": {
+"page": "Shi Assoc. South Section 5 Heathcliff",
+"hp": 82,
+"hp_growth": 2.82,
+"speed": [
+2,
+5
+],
+"defmod": 1,
+"stagger": [
+0.8,
+0.6
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "At less than 50% HP, Skill Power +2 / [On Use] Gain +3 Poise Count"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "At less than 50% HP, +2 Skill Power / [On Use] Gain 3 Poise"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "At 10+ Poise Count, Skill Power +2 / At less than 50% HP, Atk Weight +1"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 8,
+"coin_power": 5,
+"coins": 1
+}
+},
+"Shi Assoc. South Section 5 Ishmael": {
+"page": "Shi Assoc. South Section 5 Ishmael",
+"hp": 82,
+"hp_growth": 2.82,
+"speed": [
+2,
+5
+],
+"defmod": 1,
+"stagger": [
+0.8,
+0.6
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "At less than 50% HP, this skill gives 3 additional Poise"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] At less than 50% HP, use Coin 1 and 2 an additional time"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "At 5+ Poise Count, +50% Critical Damage"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 8,
+"coin_power": 8,
+"coins": 1
+}
+},
+"T Corp. Class 2 Collection Staff Rodion": {
+"page": "T Corp. Class 2 Collection Staff Rodion",
+"hp": 86,
+"hp_growth": 2.96,
+"speed": [
+4,
+7
+],
+"defmod": -1,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain +2 Tremor Count / [On Use] Clash Power +1 for every 6 Tremor on target (max 2)"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "Deal +5% damage for every Bind on target (max 15%) / [On Use] Gain +2 Tremor Count / [On Use] Clash Power +1 for every 6 Tremor on target (max 2)"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "Deal +5% damage for every Bind on target (max 20%) / [On Use] If target has 8+ Tremor, Clash Power +2 / [On Use] Consume 8 Tremor Count on self to gain Coin Power +1"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 2,
+"base": 15,
+"coin_power": 4,
+"coins": 1
+}
+},
+"T Corp. Class 3 Collection Staff Don Quixote": {
+"page": "T Corp. Class 3 Collection Staff Don Quixote",
+"hp": 95,
+"hp_growth": 3.26,
+"speed": [
+4,
+7
+],
+"defmod": 4,
+"stagger": [
+0.5,
+0.01
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[On Use] Gain +2 Tremor Count / [On Use] Gain Clash Power +1 for every 6 Tremor on target (max 2) / [On Use] Gain +3 Aggro to this Skill Slot next turn"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[On Use] Gain +3 Tremor Count / [On Use] Clash Power +1 for every 6 Tremor on target (max 2)"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[On Use] Clash Power +1 for every 6 Tremor on target (max 2) / [On Use] If target has Bind, gain Clash Power +1 / [On Use] Consume 10 Tremor Count on self to gain Coin Power +2"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 2,
+"base": 15,
+"coin_power": 5,
+"coins": 1
+}
+},
+"T Corp. Class 3 VDCU Staff Outis": {
+"page": "T Corp. Class 3 VDCU Staff Outis",
+"hp": 73,
+"hp_growth": 2.39,
+"speed": [
+4,
+7
+],
+"defmod": 2,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain +3 Tremor Count / [On Use] If target has 6+ Tremor, Coin Power +1"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Gain +4 Tremor Count / [On Use] If target has 6+ Tremor, Coin Power +1"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "If target is in either Amplitude Conversion or Amplitude Entanglement states, deal +30% damage / If target has Time Moratorium, deal +30% damage / [On Use] Coin Power +1 for every 6 Tremor on target (max 2) / [On Use] If target has Bind, Clash Power +1 / [Attack End] Lose Borrowed Time on self / [Attack End] Gain Violent Collections (once per Encounter)"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 3,
+"base": 3,
+"coin_power": 10,
+"coins": 1
+}
+},
+"The Barber of La Manchaland Outis": {
+"page": "The Barber of La Manchaland Outis",
+"hp": 73,
+"hp_growth": 2.23,
+"speed": [
+3,
+7
+],
+"defmod": 0,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "On Hit with this Skill: heal 10% of the HP damage dealt (max 10) / [On Use] Consume up to 40 Bloodfeast and gain 1 Blood-tinged Scissorblades (Ally) for every 8 Bloodfeast this unit consumed / - If this unit failed to consume Bloodfeast, gain +2 Bleed Count / [On Use] Coin Power +1 for every 6 Bleed on target (max 2)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "On Hit with this Skill: heal 20% of the HP damage dealt (max 20) / [On Use] Consume up to 60 Bloodfeast and gain 1 Blood-tinged Scissorblades (Ally) for every 6 Bloodfeast this unit consumed / - If this unit failed to consume Bloodfeast, gain 5 Bleed / [On Use] If target has 6+ Bleed, Coin Power +1"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "On Hit with this Skill: heal 30% of the HP damage dealt (max 20) / [Before Attack] At 10+ Blood-tinged Scissorblades (Ally), Atk Weight +1 / - At 20+ Blood-tinged Scissorblades (Ally), replace the above effect with Atk Weight +2 instead / [On Use] If target has 5+ Bleed, Coin Power +1 / [On Use] Clash Power +1 for every 6 Bleed on target (max 2) / [Attack End] Consume 10 Blood-tinged Scissorblades (Ally) for every Atk Weight gained / [Attack End] If target is killed, increase Bloodfeast by 20. Regain half of Blood-tinged Scissorblades (Ally) consumed by this Skill (once per turn) / - If target is Sewing Target (Ally), additionally increase Bloodfeast by 20 more, and gain 5 Blood-tinged Scissorblades (Ally) (once per turn)"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 7,
+"coin_power": 6,
+"coins": 1
+}
+},
+"The House of Spiders: The Index Nursefather Yi Sang": {
+"page": "The House of Spiders: The Index Nursefather Yi Sang",
+"hp": 66,
+"hp_growth": 3.03,
+"speed": [
+3,
+8
+],
+"defmod": 2,
+"stagger": [
+0.65,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "(75 - (Karmic Consequence / 2))% chance to produce a Blunt weapon / - Coins using Blunt weapons deal +15% damage / If this Skill is marked with Mark of the Prescript, Clash Power +1 and deal +20% damage / Coin Power +1 for every 6 (Poise on self + Sinking on target) (max 2) / [On Use] Convert Coins equal to (Unlock stage - 1) into Unbreakable Coins, beginning with the final Coin / [On Use] Gain + 2 Poise Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "(75 - (Karmic Consequence / 2))% chance to produce a Pierce weapon / - Coins using Pierce weapons deal +15% damage / If this Skill is marked with Mark of the Prescript, Final Power +1 / Coin Power +1 for every 6 (Poise on self + Sinking on target) (max 2) / [On Use] Convert Coins equal to (Unlock stage) into Unbreakable Coins, beginning with the final Coin / [On Use] Gain 3 Poise"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "Turn Start: At 9 Procuration -Hermes-, replace this Skill with \"Furioso-Replica\" (once per turn) / - Prioritizes the Skill on the leftmost Slot's bottom row on the Dashboard / - [Before Use] At less than 9 Procuration -Hermes-, use as Skill 3 / (75 - (Karmic Consequence / 2))% chance to produce a Slash weapon / - Coins using Slash weapons deal +25% damage / If this Skill is marked with Mark of the Prescript, deal +20% damage / Coin Power +1 for every 6 (Poise on self + Sinking on target) (max 2) / [On Use] Convert Coins equal to (Unlock stage + 1) into Unbreakable Coins, beginning with the final Coin / [On Use] Gain +3 Poise Count / - Gain additional Poise equal to (Unlock stage)"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 2,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"The House of Spiders: The Middle Apprentice Ishmael": {
+"page": "The House of Spiders: The Middle Apprentice Ishmael",
+"hp": 92,
+"hp_growth": 3.05,
+"speed": [
+4,
+7
+],
+"defmod": 4,
+"stagger": [
+0.5,
+0.3,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If target has 6+ (Burn + Bleed), Coin Power +1 / [On Use] Heal 5 SP"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If target has 6+ (Burn + Bleed), Coin Power +1 / [Combat Start] This Skill gains Offense Level by (highest Reson. / 2) (max 3; rounded down) / - If there was an A-Reson. in the Reson. chain, double the amount of Offense Level gained from the above effect / [On Use] Gain +5 Aggro to this Slot next turn / [On Use] If this unit has Thermal Blades, On Hit with 1st and 2nd Coins, inflict Burn by the base amount of Bleed this Skill inflicts"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If target has 6+ (Burn + Bleed), Coin Power +1 / [Combat Start] This Skill gains Offense Level by (highest Reson. / 2) (max 3; rounded down) / - If there was an A-Reson. in the Reson. chain, double the amount of Offense Level gained from the above effect / [On Use] If this unit has Thermal Blades, On Hit with 1st, 2nd, and 4th Coins, inflict Burn by the base amount of Bleed this Skill inflicts / [On Use] Final Power +1 for every 5 The Middle - Grudge (Ishmael) on self (max 3) / [Attack End] Consume all The Middle - Grudge (Ishmael) on self / [Attack End] If this Skill was activated as a Counter Skill, gain 1 Blunt DMG Up next turn (once per turn)"
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 4,
+"coin_power": 5,
+"coins": 2
+}
+},
+"The House of Spiders: The Middle Nursefather Outis": {
+"page": "The House of Spiders: The Middle Nursefather Outis",
+"hp": 91,
+"hp_growth": 3.24,
+"speed": [
+4,
+7
+],
+"defmod": 5,
+"stagger": [
+0.75,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Coin Power +1 for every 6 (Burn + Bleed) on target (max 2) / [Before Use] If this unit has Lævateinn (Outis), activate as \"I'll Gut You Like a Fish\" / [On Use] If this unit has The Middle - Vengeance Tattoo -Great Sister-, convert Coin 2 into Unbreakable Coin / [On Use] Heal 5 SP"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Coin Power +1 for every 6 (Burn + Bleed) on target (max 2) / [Before Use] If this unit has Lævateinn (Outis), activate as \"Gut Stab\" / [On Use] This Skill gains Offense Level equal to (highest Reson. / 2) (max 3, rounded down) / [On Use] Convert this Skill's Coins equal to The Middle - Vengeance Tattoo -Great Sister- on this unit into Unbreakable Coins, beginning with Coin 3 / [On Use] If this unit's sword is at First Seal Removed (Outis) or Second Seal Removed (Outis) stage, inflict Burn by the base amount of Bleed the Skill inflicts On Coin Hit / [On Use] Gain +5 Aggro to this Skill Slot next turn"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "Final Power +1 for every 4 (Burn + Bleed) on target (max 3) / At 6+ Envy A-Reson., Coin Power +1 / [Before Use] If this unit has Lævateinn (Outis), activate as \"Complete and Total Extermination\" / [On Use] This Skill gains Offense Level equal to (highest Reson.) (max 6) / [On Use] Final Power +1 for every The Middle - Vengeance Tattoo -Great Sister- on self (max 3) / [On Use] Convert this Skill's Coins into Unbreakable Coins equal to The Middle - Vengeance Tattoo -Great Sister- on this unit, beginning with Coin 3 / [On Use] If this unit's sword is at First Seal Removed (Outis) or Second Seal Removed (Outis) stage, inflict Burn by the base amount of Bleed the Skill inflicts On Coin Hit / [Attack End] Consume all The Middle - Grudge (Outis) on self / [Attack End] If this Skill was activated as a Counter Skill, gain 1 Blunt DMG Up next turn (once per turn)"
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 4,
+"coin_power": 6,
+"coins": 2
+}
+},
+"The House of Spiders: The Pinky Apprentice Sinclair": {
+"page": "The House of Spiders: The Pinky Apprentice Sinclair",
+"hp": 66,
+"hp_growth": 2.28,
+"speed": [
+4,
+6
+],
+"defmod": -2,
+"stagger": [
+0.65,
+0.35,
+0.01
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain +3 Poise Count / [On Use] Coin Power +1 for every 6 Poise on self (max 2)"
+},
+{
+"atkmod": 3,
+"weight": 3,
+"effect": "Unfocused Volley / [On Use] Base Power +1 for every 6 Poise on self (max 2)"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "Deal +50% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Part) / [On Use] At 20 Moonlit Azure Blade, convert all Coins of this Skill into Unbreakable Coins / [On Use] Coin Power +1 for every 4 Poise on self (max 5) / [On Use] Base Power +1 for every 4 Moonlit Azure Blade on self (max 5) / [On Use] Gain 7 Poise / / [Before Attack] Atk Weight +1 for every 10 Moonlit Azure Blade on self (max 2) / [Attack End] Consume 5 Moonlit Azure Blade for every Atk Weight gained due to this Skill's effect"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 2,
+"base": 3,
+"coin_power": 10,
+"coins": 1
+}
+},
+"The House of Spiders: The Ring Apprentice Faust": {
+"page": "The House of Spiders: The Ring Apprentice Faust",
+"hp": 92,
+"hp_growth": 3.19,
+"speed": [
+3,
+6
+],
+"defmod": 2,
+"stagger": [
+0.5,
+0.3
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "Iron Maiden exclusive Skill / [On Use] Clash Power +1 for every type of negative effect on target (max 2) / [On Use] Final Power +1 for every 4 Bleed on target (max 3)"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Iron Maiden exclusive Skill / [On Use] Clash Power +1 for every type of negative effect on target (max 2) / [On Use] Final Power +1 for every 4 Bleed on target (max 4) / [On Use] At 10+ Corpus Ingredient (Ally) Count, consume 5 Corpus Ingredient (Ally) Count to gain the following effects: / - Clash Power +1 / - Convert the final Coin on this Skill to Unbreakable Coin"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Iron Maiden exclusive Skill / [On Use] Final Power +1 for every 4 Bleed on target (max 3) / [On Use] At 10+ Corpus Ingredient (Ally) Count, consume up to 20 Corpus Ingredient (Ally) Count to gain the following effects: / - Final Power +2 / - Deal +3% damage for every Corpus Ingredient (Ally) Count consumed"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 5,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"The House of Spiders: The Ring Nursefather Hong Lu": {
+"page": "The House of Spiders: The Ring Nursefather Hong Lu",
+"hp": 66,
+"hp_growth": 3.03,
+"speed": [
+4,
+7
+],
+"defmod": 2,
+"stagger": [
+0.5
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Deal +10% damage for every type of negative effect on target (max 30%) / [On Use] Final Power +1 for every 4 Bleed on target (max 3)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Deal +10% damage for every type of negative effect on target (max 30%) / [On Use] Final Power +1 for every 4 Bleed on target (max 4) / [On Use] At 10+ Corpus Ingredient (Ally) Count, consume 5 Corpus Ingredient (Ally) Count to gain the following effects: / - Clash Power +1 / - Convert the final Coin on this Skill to Unbreakable Coin"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[On Use] Deal +30% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Part) / [On Use] Final Power +1 for every 4 Bleed on the main target (max 3) / [On Use] At 10+ Corpus Ingredient (Ally) Count, consume up to 20 Corpus Ingredient (Ally) Count and gain the following effects: / - Final Power +2 / - Deal +1% damage for every Corpus Ingredient (Ally) Count consumed / - At 3+/5+ Corpus Ingredient (Ally), gain +1/+2 Atk Weight / - Convert all Coins on this Skill to Unbreakable Coins"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 2,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"The House of Spiders: The Thumb Apprentice Heathcliff": {
+"page": "The House of Spiders: The Thumb Apprentice Heathcliff",
+"hp": 83,
+"hp_growth": 2.95,
+"speed": [
+4,
+7
+],
+"defmod": 2,
+"stagger": [
+0.55,
+0.2,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 6 (Burn + Tremor) on target (max 2)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 6 (Burn + Tremor) on target (max 2) / [Clash Win] If target has The Duel Escalates (Heathcliff), inflict +1 Tremor Count"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[Before Use] If target has 5 The Duel Escalates (Heathcliff), activate \"Sezionatura di Cervo\" instead (once per turn) / [On Use] Coin Power +1 for every 6 (Burn + Tremor) on target (max 2) / [On Use] Gain the following effects based on The Duel Escalates (Heathcliff) Stack on target: / - Deal +6% damage for every Stack (max 30%) / - 1+ The Duel Escalates (Heathcliff): Inflict +1 more Tremor Potency / - 2+ The Duel Escalates (Heathcliff): Inflict +1 more Tremor Count / - 3+ The Duel Escalates (Heathcliff): Inflict +1 more Burn Potency / - 4+ The Duel Escalates (Heathcliff): Inflict +1 more Burn Count / [On Use] If this unit has Maturing Textbook, or if target has 3+ The Duel Escalates (Heathcliff), convert all Coins on this Skill to Unbreakable Coins"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 5,
+"coin_power": 4,
+"coins": 2
+}
+},
+"The House of Spiders: The Thumb Nursefather Rodion": {
+"page": "The House of Spiders: The Thumb Nursefather Rodion",
+"hp": 66,
+"hp_growth": 3.03,
+"speed": [
+4,
+7
+],
+"defmod": 0,
+"stagger": [
+0.6
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] At 6+ Poise, Final Power +1 / [On Use] Coin Power +1 for every 6 (Burn + Tremor) on target (max 2) / [Clash Win] Lose (# of remaining Coins) Eye of Precognition (Rodion) Stack on self; deal +5% damage for every Stack lost (max 10%)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Turn Start: If this unit does not have Acceleration Round, activate as \"Sezionatura di Cervo\" / [On Use] At 6+ Poise, Final Power +1 / [On Use] Coin Power +1 for every 6 (Burn + Tremor) on target (max 2) / [Clash Win] Lose (# of remaining Coins) Eye of Precognition (Rodion) Stack on self; deal +5% damage for every Stack lost (max 15%)"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[On Use] At 6+ Poise, Final Power +1 / [On Use] Coin Power +1 for every 6 (Burn + Tremor) on target (max 2) / [Before Attack] Lose up to 10 Eye of Precognition (Rodion) Stack on self (once per turn)"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 3,
+"coin_power": 4,
+"coins": 2
+}
+},
+"The Index Proselyte:【Paper Slip】 Faust": {
+"page": "The Index Proselyte:【Paper Slip】Faust",
+"hp": 57,
+"hp_growth": 2.69,
+"speed": [
+3,
+7
+],
+"defmod": 1,
+"stagger": [
+0.6,
+0.3,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If this Skill is marked with Mark of the Prescript, Clash Power +1 and deal +20% damage / Coin Power +1 for every 6 (Poise on self + Sinking on target) (max 2) / [On Use] Gain +2 Poise Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If this Skill is marked with Mark of the Prescript, Final Power +1 / Coin Power +1 for every 6 (Poise on self + Sinking on target) (max 2) / [On Use] Gain 3 Poise and +2 Poise Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If this Skill is marked with Mark of the Prescript, Final Power +1 and deal +30% damage on Critical Hit / Coin Power +1 for every 6 (Poise on self + Sinking on target) (max 2) / [Combat Start] At 6+ Grace of the Prescript, convert all Coins of this Skill to Unbreakable Coins and deal +30% damage / [On Use] Gain +3 Poise Count / - Gain Poise equal to (Grace of the Prescript / 3) (rounded down)"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 3,
+"coin_power": 3,
+"coins": 3
+}
+},
+"The Index Proxy - Effloresced E.G.O::Procuration Don Quixote": {
+"page": "The Index Proxy - Effloresced E.G.O::Procuration Don Quixote",
+"hp": 76,
+"hp_growth": 2.39,
+"speed": [
+3,
+6
+],
+"defmod": 2,
+"stagger": [
+0.65,
+0.35,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If this Skill is marked with Mark of the Prescript, Final Power +1 and deal +15% damage / Coin Power +1 for every 6 (Poise on self + Sinking on target) (max 2) / [On Use] Gain +2 Poise Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If this Skill is marked with Mark of the Prescript, Final Power +1 / Coin Power +1 for every 6 (Poise on self + Sinking on target) (max 2) / [On Use] Gain 3 Poise"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "If this Skill is marked with Mark of the Prescript, Coin Power +1 and deal +40% damage on Critical Hit / Final Power +1 for every 4 (Poise on self + Sinking on target) (max 4) / [Combat Start] At 2+ Unlock stage, convert all Coins of this Skill to Unbreakable Coins and deal +20% damage for every Unlock stage (max 60%) / [On Use] Gain +3 Poise Count / - Gain Poise equal to current Unlock stage"
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 3,
+"coin_power": 3,
+"coins": 3
+}
+},
+"The Lord of Hongyuan Hong Lu": {
+"page": "The Lord of Hongyuan Hong Lu",
+"hp": 60,
+"hp_growth": 2.2,
+"speed": [
+4,
+8
+],
+"defmod": -2,
+"stagger": [
+0.65,
+0.35,
+0.01
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[Combat Start] Apply 1 Defense Power Up to 1 + (highest Reson. / 3) other allies. (once per turn; max 3; prioritizes targets that have Assist Defense; includes Unique Assist Defenses) / [On Use] At 6+ (Rupture on target + Poise on self), Coin Power +1 / [On Use] If target has 3+ types of negative effects, Clash Power +1"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[Combat Start] Apply 1 Gluttony DMG Up to all other allies that have Gluttony Skills equipped this turn (once per turn) / [On Use] Coin Power +1 for every 6 (Rupture on target + Poise on self) (max 2) / [On Use] Gain 3 Poise"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "This Skill does not trigger Defense Skills / / [On Use] Coin Power +1 for every 4 (Rupture on target + Poise on self) (max 3) / [On Use] Gain 5 Poise and +3 Poise Count / / [Attack End] Among ally Heishou Pack units that can act, choose 1 unit that has the least Unrelenting Storm Stack and apply Unrelenting Storm; then, bestow Exalted Command. (once per turn) / - After Exalted Command is complete, The Lord of Hongyuan Hong Lu activates 'I Carve the Path of a Lord' / - If Exalted Command did not activate, or if the combo Identity is Staggered or defeated before Exalted Command is complete, use 'Lonesome Stand: Sacrifice to Claim The Garden' instead"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 6,
+"coin_power": 7,
+"coins": 1
+}
+},
+"The Manager of La Manchaland Don Quixote": {
+"page": "The Manager of La Manchaland Don Quixote",
+"hp": 63,
+"hp_growth": 2.17,
+"speed": [
+4,
+7
+],
+"defmod": 0,
+"stagger": [
+0.65,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "On Hit with this Skill: heal 30% of the HP damage dealt (max 10) / [On Use] Consume up to 50 Bloodfeast and gain 1 Hardblood (Ally) for every 5 Bloodfeast this unit consumed / - If this unit failed to consume Bloodfeast, gain 5 Bleed / [On Use] Coin Power +1 for every 6 Bleed on target (max 2)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "On Hit with this Skill: heal 30% of the HP damage dealt (max 10) / [On Use] Consume up to 50 Bloodfeast and gain 1 Hardblood (Ally) for every 10 Bloodfeast this unit consumed / - If this unit failed to consume Bloodfeast, gain 5 Bleed / [On Use] Coin Power +1 for every 6 Bleed on target (max 2) / [Before Attack] Atk Weight +1 for every 10 Hardblood (Ally) on self (max 2)"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "On Hit with this Skill: heal 50% of the HP damage dealt (max 10) / [On Use] Clash Power +1 for every 10 Hardblood (Ally) (max 2) / [On Use] Coin Power +1 for every 5 Bleed on target (max 2) / [On Use] Consume up to 50 Bloodfeast and gain 1 Hardblood (Ally) for every 10 Bloodfeast consumed / - If this unit failed to consume Bloodfeast, gain 10 Bleed / Deal +5% damage for every Bleed on target (max 50%) / Deal +20% damage for every 100 Bloodfeast Consumed by self (max 100%) / [Attack End] If target is defeated, increase Bloodfeast by 60; gain 10 Hardblood (Ally) (once per turn)"
+}
+],
+"defense": {
+"type": "pierce",
+"defmod": 0,
+"base": 5,
+"coin_power": 4,
+"coins": 2
+}
+},
+"The Middle Big Brother Heathcliff": {
+"page": "The Middle Big Brother Heathcliff",
+"hp": 90,
+"hp_growth": 3.2,
+"speed": [
+4,
+6
+],
+"defmod": 5,
+"stagger": [
+0.5
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If target has 6+ (Burn + Bleed), Coin Power +1 / [On Use] If target has Vengeance Mark, Final Power +1 / [On Use] Gain +3 Aggro to this Slot next turn"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If target has 6+ (Burn + Bleed), Coin Power +1 / [Combat Start] Apply 2 Offense Level Up on allies adjacent to this unit on the Dashboard / [Combat Start] This Skill gains (highest Reson. / 2) Offense Level (max 3, rounded down) / [On Use] If target has Vengeance Mark, Final Power +2 / [On Use] Gain +5 Aggro to this Slot next turn"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "Final Power +1 for every 4 (Burn + Bleed) on the main target (max 3) / Final Power +1 for every 2 Envy Reson. (max 3) / [Combat Start] This Skill gains (highest Reson.) Offense Level (max 6) / [On Use] If the main target has Vengeance Mark, Final Power +2 / [On Use] At 6+ Envy A-Reson., gain +1 Atk Weight / [On Use] At 20+ Book of Vengeance -Heathcliff-, gain +1 Atk Weight / [On Use] Deal +60% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Part) / [On Kill] For every enemy killed using this Skill, gain 2 Vengeance Tattoo (max 6 per turn)"
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 5,
+"coin_power": 4,
+"coins": 2
+}
+},
+"The Middle Little Brother Meursault": {
+"page": "The Middle Little Brother Meursault",
+"hp": 82,
+"hp_growth": 2.82,
+"speed": [
+4,
+6
+],
+"defmod": 3,
+"stagger": [
+0.55,
+0.2
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[Clash Lose] Gain 1 Envy DMG Up next turn"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[Combat Start] Apply 1 Envy Power Up to 2 allies adjacent to this unit on the Dashboard / Apply 1 Envy DMG Up as well when selecting Envy affinity Skills from the affected Skill Slots"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "At 4+ Envy Reson., Coin Power +1 / At 6+ Envy A-Reson., Coin Power +1"
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 4,
+"coin_power": 4,
+"coins": 2
+}
+},
+"The Middle Little Brother Sinclair": {
+"page": "The Middle Little Brother Sinclair",
+"hp": 92,
+"hp_growth": 3.05,
+"speed": [
+4,
+6
+],
+"defmod": 5,
+"stagger": [
+0.5,
+0.2,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If target has 6+ Bleed, Coin Power +1 / [On Use] Gain +5 Aggro to this Skill Slot next turn / [On Use] Heal 5 SP on self / - At max SP, gain Clash Power +1 instead"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If target has 6+ Bleed, Coin Power +1 / [On Use] Gain +5 Aggro to this Skill Slot next turn / [Combat Start] This Skill gains (highest Reson. / 2) Offense Level (max 3, rounded down) / - If the said Reson. includes an A-Reson., double the Offense Level gained from the above effect"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "Deal +1% damage for every 1 Book of Vengeance -Sinclair- (max 30%) / Coin Power +1 for every 6 Bleed on target (max 2) / [Combat Start] This Skill gains (highest Reson. / 2) Offense Level (max 3, rounded down) / - If the said Reson. includes an A-Reson., double the Offense Level gained from the above effect"
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 5,
+"coin_power": 4,
+"coins": 2
+}
+},
+"The Middle Little Sister Don Quixote": {
+"page": "The Middle Little Sister Don Quixote",
+"hp": 86,
+"hp_growth": 2.95,
+"speed": [
+4,
+6
+],
+"defmod": 5,
+"stagger": [
+0.5,
+0.2
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Heal 5 SP on self"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[Combat Start] This Skill gains 1 Offense Level by (highest A-Reson./2) (Max 6) / If the highest A-Reson is Envy A-Reson., boost the Offense Level gained by the above effect by 50% (rounded down) / Gain double the Offense Level from the above effects in Focused Encounters with 7 or fewer Participant Limits."
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[Combat Start] This Skill gains 1 Offense Level by (highest A-Reson./2) (Max 6) / If the highest A-Reson is Envy A-Reson., boost the Offense Level gained by the above effect by 50% (rounded down) / Gain double the Offense Level from the above effects in Focused Encounters with 7 or fewer Participant Limits."
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 5,
+"coin_power": 4,
+"coins": 2
+}
+},
+"The One Who Grips Faust": {
+"page": "The One Who Grips Faust",
+"hp": 66,
+"hp_growth": 2.28,
+"speed": [
+4,
+7
+],
+"defmod": -1,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[Clash Win] Target loses 3 SP"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "On kill, heal 10 SP for all allies and apply 1 Pierce DMG Up and Blunt DMG Up"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 0,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"The One Who Shall Grip Sinclair": {
+"page": "The One Who Shall Grip Sinclair",
+"hp": 79,
+"hp_growth": 2.73,
+"speed": [
+3,
+8
+],
+"defmod": -4,
+"stagger": [
+0.7,
+0.3
+],
+"skills": [
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[On Use] Lose 7 SP"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[On Use] Lose 10 SP / If this unit is Fanatic, deal +10% damage"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[On Use] Lose 15 SP / - If this unit is Fanatic, deal +15% damage / - If target is a , deal +10% damage"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 2,
+"base": 17,
+"coin_power": -7,
+"coins": 1
+}
+},
+"The Pequod Captain Ishmael": {
+"page": "The Pequod Captain Ishmael",
+"hp": 68,
+"hp_growth": 2.3,
+"speed": [
+4,
+7
+],
+"defmod": -3,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[Combat Start] Apply 2 Defense Level Up to 2 allies adjacent to this unit on the Dashboard / [On Use] Next turn, the leftmost Skill Slot of 1 other ally with the highest Max HP gains +(highest Reson.) Aggro (Once per turn) / - At 4+ highest A-Reson., apply 1 Protection to the ally next turn when they gain Aggro (Once per turn)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[Combat Start] Apply 3 Offense Level Up to 2 allies adjacent to this unit on the Dashboard / [On Use] Every Reson. of the highest Reson. adds 20% chance that this unit orders the ally on its immediate right(on the Dashboard) to use Assist Attack (Ishmael) this turn. / - At 4+ highest A-Reson., apply 2 Damage Up to the ally / - At 4+ Pride A-Reson., apply 2 additional Pride Power Up"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Deal more damage based on target's missing HP (+0.3% damage per 1% missing HP, max +30%) / Coin Power +1 for every 5 Bleed on target (Max 2) / [Attack End] If target is Staggered or defeated, (1+(highest A-Reson./2)) allies with the least SP heal 10 SP, gain 2 Poise, and gain +4 Poise Count. (4 times max. Max # of allies that can be healed: 4)"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": -3,
+"base": 10,
+"coin_power": 4,
+"coins": 1
+}
+},
+"The Pequod First Mate Yi Sang": {
+"page": "The Pequod First Mate Yi Sang",
+"hp": 69,
+"hp_growth": 2.39,
+"speed": [
+4,
+7
+],
+"defmod": -3,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Gain +2 Poise Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Gain +2 Poise Count / At 5+ Poise, Clash Power +3"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Gain 5 Poise / At 7+ Poise, Coin Power +1"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": -3,
+"base": 3,
+"coin_power": 10,
+"coins": 1
+}
+},
+"The Pequod Harpooneer Heathcliff": {
+"page": "The Pequod Harpooneer Heathcliff",
+"hp": 99,
+"hp_growth": 3.41,
+"speed": [
+4,
+6
+],
+"defmod": 5,
+"stagger": [
+0.8
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain +4 Poise Count / [On Use] Gain +5 Aggro to this Skill Slot next turn"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain +5 Aggro to this Skill Slot next turn / [On Use] Gain 1 Poise for every 3 Bleed on target (Max 10)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "At 3+ Envy Reson., Clash Power +1 / At 4+ Envy Reson., Coin Power +1 / At 6+ Envy A-Reson., Coin Power +1"
+}
+],
+"defense": {
+"type": "pierce",
+"defmod": 0,
+"base": 5,
+"coin_power": 4,
+"coins": 2
+}
+},
+"The Priest of La Manchaland Gregor": {
+"page": "The Priest of La Manchaland Gregor",
+"hp": 108,
+"hp_growth": 3.41,
+"speed": [
+4,
+6
+],
+"defmod": 5,
+"stagger": [
+0.8,
+0.01
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain +3 Aggro to this Skill Slot next turn / [On Use] Coin Power +1 for every 6 Bleed on target (max 2) / [On Use] Gain 10 Bleed / - At 50%+ HP, gain 15 additional Bleed"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain +3 Aggro to this Skill Slot next turn / [On Use] Coin Power +1 for every 6 Bleed on target (max 2) / [On Use] Gain 10 Bleed / [On Use] At 5+ Ailing Heart (Ally), consume up to 60 Bloodfeast; then, gain 1 Bloodied Hand (Ally) for every 6 Bloodfeast consumed / - At less than 5 Ailing Heart (Ally), gain 10 Bleed and 3 Bloodied Hand (Ally)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "On Hit with this Skill: heal 50% of the HP damage dealt (max 100 per Skill) / [On Use] Deal +1.5% damage for every 1% missing HP on self (max 90%) / [On Use] If target has 6+ Bleed, Coin Power +1 / [On Use] Consume every excess Stack of Bloodied Hand (Ally) past 10 Stack to gain the following effects: / - Heal (Stacks consumed x 3) HP on self / - If this unit consumed 10+ Stack, Coin Power +1 / - If this unit consumed 20+ Stack, Reuse the final Coin / [On Use] Gain 10 Bleed / [Attack End] Heal 10% HP on self"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 5,
+"base": 15,
+"coin_power": 5,
+"coins": 1
+}
+},
+"The Prince of La Manchaland Meursault": {
+"page": "The Prince of La Manchaland Meursault",
+"hp": 88,
+"hp_growth": 3.05,
+"speed": [
+4,
+7
+],
+"defmod": 2,
+"stagger": [
+0.65,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] On self and 1 ally that has the lowest max HP: Consume up to 10 Bloodfeast and apply 1 Hardblood Armor for every 5 Bloodfeast this unit consumed (once per turn; excludes allies that have max Stack) / - Prioritizes and (Higher Kindred) allies / - If the affected ally is from , this unit applies 1 additional Hardblood Armor / - If this unit failed to consume Bloodfeast, gain 10 Bleed / [On Use] If target has 4+ Bleed, Coin Power +1 / [On Use] If target has 3+ Bleed Count, Final Power +1"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] On self and 1 ally that has the highest max HP: Consume up to 10 Bloodfeast and apply 1 Hardblood Armor for every 5 Bloodfeast this unit consumed (once per turn; excludes allies that have max Stack) / - Prioritizes and (Higher Kindred) allies / - If the affected ally is from , this unit applies 1 additional Hardblood Armor / - If this unit failed to consume Bloodfeast, gain 10 Bleed / [On Use] Coin Power +1 for every 4 Bleed on target (max 2) / [On Use] Final Power +1 for every 3 Bleed Count on target (max 2) / [On Use] Deal +10% damage for every Hardblood Armor on self (max 30%)"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "On Hit with this Skill: Heal 40% of the HP damage dealt (max 80 per Skill) / [Before Use] At 5 Hardblood Armor, activate \"Ouvertüre\" instead / [On Use] Coin Power +1 for every 6 Bleed on target (max 2) / [On Use] Deal +10% damage for every 2 Bleed Count on target (max 40%) / [On Use] Apply 1 Hardblood Armor to self and (highest Reson.) allies (2 times per turn; up to 4 allies; prioritizes first, and (Higher Kindreds) second; excludes allies that have max Stack) / - If it was a Lust Reson., apply 2 Hardblood Armor to 2 allies that have the lowest max HP as well / [Attack End] If the target is defeated, increase Bloodfeast by additional 20 (once per turn)"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 3,
+"base": 5,
+"coin_power": 4,
+"coins": 2
+}
+},
+"The Princess of La Manchaland Rodion": {
+"page": "The Princess of La Manchaland Rodion",
+"hp": 79,
+"hp_growth": 2.73,
+"speed": [
+4,
+7
+],
+"defmod": 3,
+"stagger": [
+0.7,
+0.3,
+0.01
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[Combat Start] On self and 1 ally that has the highest max HP: consume up to 20 Bloodfeast and apply 1 Blooming Thorn (Ally) for every 10 Bloodfeast this unit consumed (2 times per turn) / - Prioritizes allies / - If the affected ally is a , this unit applies 1 additional Blooming Thorn (Ally) / - If this unit failed to consume Bloodfeast, gain 5 Bleed / [On Use] Coin Power +1 for every 6 Bleed on target (max 2)"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[Combat Start] On self and 1 ally that has the lowest max HP: apply 1 Attack Power Up, consume up to 30 Bloodfeast and apply 1 Blooming Thorn (Ally) for every 10 Bloodfeast this unit consumed (2 times per turn) / - Prioritizes allies / - If the affected ally is a , this unit applies additional 1 Attack Power Up and 2 Blooming Thorn (Ally) / - If this unit failed to consume Bloodfeast, gain 5 Bleed / [On Use] Coin Power +1 for every 6 Bleed on target (max 2)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[Before Use] At 25+ Blooming Thorn (Ally), activate 'Ascendant Don Quixote Hardblood Arts - The Finale' instead / [On Use] If target has 6+ Bleed, Coin Power +1 / [On Use] To self and (highest Reson.) allies: apply (3 + (1 for every 50 Bloodfeast Consumed by this unit)) Festive Fever (Ally) this turn and next turn (max 10) / [On Use] To self and (highest Reson.) allies: apply 3 Blooming Thorn (Ally)"
+}
+],
+"defense": {
+"type": "pierce",
+"defmod": 0,
+"base": 5,
+"coin_power": 4,
+"coins": 2
+}
+},
+"The Ring Fauvist Docent Rodion": {
+"page": "The Ring Fauvist Docent Rodion",
+"hp": 71,
+"hp_growth": 2.6,
+"speed": [
+4,
+7
+],
+"defmod": 0,
+"stagger": [
+0.6,
+0.3
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Deal +5% damage for every type of negative effect on target (max 15%) / If target has Palette Vibrante, deal +20% damage / [On Use] Clash Power +1 and Final Power +1 for every 4 (Bleed + Sinking) on target (max 2)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Deal +20% damage for every type of negative effect on target (max 60%) / If target has Palette Vibrante, deal +20% damage / If target has 2+ types of Mauled Color, deal +20% damage / [On Use] Final Power +1 for every 4 (Bleed + Sinking) on target (max 2) / [On Use] Coin Power +1 for every 2 types of negative effects on target (max 3)"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "Deal +20% damage for every type of negative effect on target (max 60%) / If target has Palette Vibrante, deal +20% damage / [Before Use] If target has 6+ types of negative effect, activate as \"Burst Forth the Pulsing Crimson under Your Skin\" (once per turn) / [On Use] Coin Power +1 for every 4 (Bleed + Sinking) on target (max 2)"
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 5,
+"coin_power": 4,
+"coins": 2
+}
+},
+"The Ring Fauvist Student Meursault": {
+"page": "The Ring Fauvist Student Meursault",
+"hp": 69,
+"hp_growth": 2.39,
+"speed": [
+4,
+7
+],
+"defmod": -1,
+"stagger": [
+0.7,
+0.4
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Deal +5% damage for every type of negative effect on target (max 15%) / [On Use] Coin Power +1 for every 6 (Bleed + Sinking) on target (max 2)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Deal +5% damage for every type of negative effect on target (max 20%) / [On Use] If target does not have Mauled Color -Rouge-, Clash Power +1 / [On Use] Coin Power +1 for every 6 (Bleed + Sinking) on target (max 2)"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "Deal +10% damage for every type of negative effect on target (max 60%) / [On Use] Final Power +1 for every 4 (Bleed + Sinking) on target (max 4) / [On Use] At less than 50% HP, or if target has 5+ Mauled Color, use Coin 3 an additional time and convert all Coins on this Skill to Unbreakable Coins / - On Hit with the additional Coin: Randomly inflict (Mauled Color on target / 3) Bleed or Sinking Potency (max 3 each; rounded down)"
+}
+],
+"defense": {
+"type": "blunt",
+"defmod": 0,
+"base": 4,
+"coin_power": 4,
+"coins": 2
+}
+},
+"The Ring Pointillist Student Outis": {
+"page": "The Ring Pointillist Student Outis",
+"hp": 69,
+"hp_growth": 2.26,
+"speed": [
+3,
+6
+],
+"defmod": -2,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "If target has 6+ Bleed, Clash Power +1 / If target has 10+ Bleed, Coin Power +1"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "If target has 6+ Bleed, Clash Power +2"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "If target has 6+ Bleed, Coin Power +1 / Deal +12.5% damage for every type of negative effect on target (max 50%) / [On Use] Apply 1 Haste next turn to 2 allies adjacent to this unit on the Dashboard"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 1,
+"base": 7,
+"coin_power": 6,
+"coins": 1
+}
+},
+"The Ring Pointillist Student Yi Sang": {
+"page": "The Ring Pointillist Student Yi Sang",
+"hp": 70,
+"hp_growth": 2.4,
+"speed": [
+3,
+7
+],
+"defmod": -2,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If target has 6+ Bleed, Clash Power +1"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Clash Power +1 for every 3 Bleed on target (max 2) / Coin Power +1 for every 3 Bleed Count on target (max 2)"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Clash Power +1 for every 3 Bleed on target (max 2) / Coin Power +1 for every 3 Bleed Count on target (max 2)"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 1,
+"base": 10,
+"coin_power": 4,
+"coins": 1
+}
+},
+"The Thumb East Capo IIII Meursault": {
+"page": "The Thumb East Capo IIII Meursault",
+"hp": 82,
+"hp_growth": 2.82,
+"speed": [
+4,
+6
+],
+"defmod": 2,
+"stagger": [
+0.65,
+0.01
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Final Power +1 for every 4 (Burn + Tremor) on the main target (max 3)"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "Final Power +1 for every 4 (Burn + Tremor) on the main target (max 4)"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "If this unit has Savage Tigermark Round, activate 'Savage Tigerslayer's Perfected Flurry of Blades' instead / - [Before Use] If this unit does not have Savage Tigermark Round, cancel activation / Coin Power +1 for every 8 (Burn + Tremor) on the main target, (max 2)"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 5,
+"coin_power": 4,
+"coins": 2
+}
+},
+"The Thumb East Soldato II Sinclair": {
+"page": "The Thumb East Soldato II Sinclair",
+"hp": 79,
+"hp_growth": 2.96,
+"speed": [
+4,
+6
+],
+"defmod": 0,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 6 (Burn + Tremor) on target (max 2) / [On Use] If target has 'Unique Tremor' as Tremor, Clash Power +1"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 6 (Burn + Tremor) on target (max 2) / [On Use] Deal +10% damage for every 4 (Burn + Tremor) on target (max 30%) / [On Use] If target has 10+ 'Unique Tremor', Base Power +2"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 8 (Burn + Tremor) on target (max 2) / [On Use] At 3+ Scorch Propellant Ammo, Base Power +3, deal +30% damage, and convert the Coins to Unbreakable Coins"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 3,
+"base": 9,
+"coin_power": 6,
+"coins": 1
+}
+},
+"Tingtang Gang Gangleader Hong Lu": {
+"page": "Tingtang Gang Gangleader Hong Lu",
+"hp": 76,
+"hp_growth": 2.6,
+"speed": [
+3,
+6
+],
+"defmod": 2,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": ""
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "If target has 7+ Bleed, deal +20% damage"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Kill] Use this skill 1 more time"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 0,
+"base": 2,
+"coin_power": 14,
+"coins": 1
+}
+},
+"Twinhook Pirates First Mate Gregor": {
+"page": "Twinhook Pirates First Mate Gregor",
+"hp": 66,
+"hp_growth": 2.28,
+"speed": [
+3,
+7
+],
+"defmod": -3,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Gain 3 Poise / If target has 7+ Bleed, Coin Power +1"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "Coin Power +1 for every 7 Bleed on target (Max 2) / [On Use] Gain +3 Poise Count"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[On Use] Gain 1 Poise for every 3 Bleed on target (Max 10) / Gain Coin Power +1 for every 7 Poise on self (Max +3)"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": -3,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"W Corp. L2 Cleanup Agent Faust": {
+"page": "W Corp. L2 Cleanup Agent Faust",
+"hp": 88,
+"hp_growth": 3.05,
+"speed": [
+2,
+4
+],
+"defmod": 3,
+"stagger": [
+0.6,
+0.3
+],
+"skills": [
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "[On Use] Gain +2 Charge Count"
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "[On Use] Gain +3 Charge Count"
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "At 5+ Charge Count, Clash Power +2"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 5,
+"base": 10,
+"coin_power": 2,
+"coins": 1
+}
+},
+"W Corp. L2 Cleanup Agent Hong Lu": {
+"page": "W Corp. L2 Cleanup Agent Hong Lu",
+"hp": 82,
+"hp_growth": 2.82,
+"speed": [
+4,
+6
+],
+"defmod": 2,
+"stagger": [
+0.55,
+0.2
+],
+"skills": [
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "[On Use] Gain +4 Charge Count"
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "[On Use] Gain +3 Charge Count / Clash Power +2 when Shielded"
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "[On Use] At 10+ Charge Count, consume all Charge Count to apply (Consumed Charge Count / 2) Charge Barrier (Rounded Down) to 2 allies with the lowest HP percentage"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 2,
+"base": 12,
+"coin_power": 6,
+"coins": 1
+}
+},
+"W Corp. L2 Cleanup Agent Meursault": {
+"page": "W Corp. L2 Cleanup Agent Meursault",
+"hp": 79,
+"hp_growth": 2.73,
+"speed": [
+4,
+8
+],
+"defmod": 4,
+"stagger": [
+0.6,
+0.3
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[On Use] Gain 2 Slash Protection / Gain +3 Charge Count"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "If at 5+ Charge Count, Coin Power +1"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "If at 5+ Charge Count, Coin Power +1"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 5,
+"base": 12,
+"coin_power": 5,
+"coins": 1
+}
+},
+"W Corp. L3 Cleanup Agent Don Quixote": {
+"page": "W Corp. L3 Cleanup Agent Don Quixote",
+"hp": 73,
+"hp_growth": 2.51,
+"speed": [
+3,
+6
+],
+"defmod": -1,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "At 5+ Charge Count, Coin Power +2"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "At 7+ Charge Count, Coin Power +1"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Spend 10 Charge Count to gain +4 Coin Power / At less than 10 Charge Count, lose 20% HP"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 0,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"W Corp. L3 Cleanup Agent Ryōshū": {
+"page": "W Corp. L3 Cleanup Agent Ryōshū",
+"hp": 66,
+"hp_growth": 2.28,
+"speed": [
+3,
+6
+],
+"defmod": -4,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "At 10+ Charge Count, deal +10% damage / At 15+ Charge Count, deal additional +10% damage"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[On Use] Gain +7 Charge Count / At 10+ Charge Count, gain +1 Coin Power / At 15+ Charge Count, gain additional +1 Coin Power"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[On Use] At 7~14 Charge Count / Consume all Charge Count, / And consume 3 x (15 - Charge Count Consumed)% HP to gain +5 Coin Power / [On Use] Consume 15 Charge Count to gain +5 Coin Power"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": -4,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"W Corp. L3 Cleanup Agent Yi Sang": {
+"page": "W Corp. L3 Cleanup Agent Yi Sang",
+"hp": 79,
+"hp_growth": 2.73,
+"speed": [
+3,
+7
+],
+"defmod": -2,
+"stagger": [
+0.65,
+0.35
+],
+"skills": [
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Gain +2 Charge Count / At 10+ Charge Count, Coin Power +2"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] Gain +7 Charge Count / At 10+ Charge Count, Coin Power +1"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[On Use] At less than 15 Charge Count, consume 10 Charge Count to gain Coin Power +1 / [On Use] Consume 15 Charge Count to gain Coin Power +2 / [Before Attack] If 15 Charge Count has been consumed, inflict +3 Rupture Count"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 0,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"W Corp. L3 Cleanup Captain Outis": {
+"page": "W Corp. L3 Cleanup Captain Outis",
+"hp": 70,
+"hp_growth": 2.32,
+"speed": [
+3,
+7
+],
+"defmod": 0,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[On Use] At 4+ Charge Count, Base Power +1 / [On Use] Clash Power +1 for every 5 Charge Count on self (max 2) / [On Use] Gain +2 Charge Count"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[On Use] Consume 6 Charge Count on self to gain Coin Power +1 / - If this unit consumed Charge Count, apply (Charge + 2) Charge Barrier to self and 2 other allies that have the least Charge Count. (Max 8 Charge Barrier per ally. Activates 2 times per turn max) / [On Use] Gain +2 Charge Count"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[Combat Start] To self and (highest Reson.) allies that have Charge: apply Load equal to Charge on self / (Max 5 other allies) / [On Use] At 2+ Charge, and 7~14 Charge Count, consume all Charge Count on self to gain Coin Power +2 / [On Use] Consume 15 Charge Count to gain Coin Power +2"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 0,
+"base": 10,
+"coin_power": 6,
+"coins": 1
+}
+},
+"W Corp. L4 Cleanup Agent - CCA Heathcliff": {
+"page": "W Corp. L4 Cleanup Agent - CCA Heathcliff",
+"hp": 99,
+"hp_growth": 3.41,
+"speed": [
+4,
+6
+],
+"defmod": 3,
+"stagger": [
+0.5,
+0.01
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[On Use] At 3+ Charge, Coin Power +1 / [On Use] Clash Power +1 for every 6 Charge Count on self (max 2)"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[Combat Start] Gain Charge Barrier equal to (2 + Charge Potency on self) (max 6, 1 per turn) / [On Use] Consume 6 Charge Count to gain +1 Coin Power / [On Use] At 3+ Charge, Coin Power +1"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[Combat Start] If this unit has 3+ Charge Potency or less than 50% HP, convert all Coins in this Skill into Unbreakable Coin / - If this unit loses a Clash while this effect is active, Final Power +3 / [On Use] At 10+ Charge Count, consume 10 Charge Count to gain +4 Coin Power / [On Use] Gain Clash Power equal to Charge Potency on self (max 5)"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 3,
+"base": 3,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Wedge Office Fixer Don Quixote": {
+"page": "Wedge Office Fixer Don Quixote",
+"hp": 72,
+"hp_growth": 2.52,
+"speed": [
+4,
+6
+],
+"defmod": 0,
+"stagger": [
+0.6,
+0.3,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Final Power +1 for every 4 (Poise on self + Tremor on target) (max 3) / [On Use] Gain 4 Poise / Joint Combo: Upon Reson. with Wedge Office Fixer Sinclair's Skills, gain the following effects (once per turn): / - [On Use] Clash Power +2 / - [On Use] Gain 1 Field Analysis / - [On Use] Reuse the final Coin once / [Clash Win] Gain 1 Pierce DMG Up next turn (once per turn)"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Final Power +1 for every 4 (Poise on self + Tremor on target) (max 3) / [On Use] Gain 3 Poise / [Clash Win] Inflict 1 Tremor, then trigger Tremor Burst; then, reduce target's Tremor Count by 1"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] At 6+ (Poise on self + Tremor on target), Coin Power +1 / [On Use] Gain 2 Poise / Joint Combo: Upon Reson. with Wedge Office Fixer Sinclair's Skills, gain the following effects (once per turn): / - [On Use] Clash Power +3 / - [On Use] Gain 1 Field Analysis / - [On Use] Deal +40% damage / [Clash Win] Inflict 2 Tremor, then trigger Tremor Burst; then, reduce target's Tremor Count by 1"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 2,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Wedge Office Fixer Sinclair": {
+"page": "Wedge Office Fixer Sinclair",
+"hp": 72,
+"hp_growth": 2.52,
+"speed": [
+4,
+6
+],
+"defmod": 0,
+"stagger": [
+0.6,
+0.3,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Final Power +1 for every 4 (Poise on self + Tremor on target) (max 3) / [On Use] Gain 2 Poise / Joint Combo: Upon Reson. with Wedge Office Fixer Don Quixote's Skills, gain the following effects (once per turn): / - [On Use] Clash Power +2 / - [On Use] Gain 1 Field Analysis / - [On Use] Reuse the final Coin once"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] At 6+ (Poise on self + Tremor on target), Coin Power +1 / [On Use] Gain 3 Poise"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[On Use] At 6+ (Poise on self + Tremor on target), Coin Power +1 / [On Use] Gain 2 Poise / Joint Combo: Upon Reson. with Wedge Office Fixer Don Quixote's Skills, gain the following effects (once per turn): / - [On Use] Clash Power +3 / - [On Use] Gain 1 Field Analysis / - [On Use] Deal +30% damage"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 2,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Wedge Office Rep Outis": {
+"page": "Wedge Office Rep Outis",
+"hp": 85,
+"hp_growth": 3.1,
+"speed": [
+4,
+8
+],
+"defmod": 3,
+"stagger": [
+0.55
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] At 6+ (Poise Potency on self + Tremor Potency on target), Coin Power +1 / [On Use] At 3 Wedge Office, Final Power +1 / [On Use] Gain +2 Poise Count"
+},
+{
+"atkmod": 3,
+"weight": 1,
+"effect": "[Combat Start] Apply 1 Pierce DMG Up to all allied \"Wedge Office\" Identities, including this unit (once per turn) / [On Use] If the other Skill in the same Skill Slot is \"High-speed Stabbing\", Discard that Skill / [On Use] Coin Power +1 for every 6 (Poise Potency on self + Tremor Potency on target) (max 2) / [On Use] Final Power +1 for every Wedge Office on self (max 3) / [On Use] Gain +3 Poise Count"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[On Use] Deal +(Tremor Potency x Tremor Count on target)% damage (max 100%) / [On Use] Deal +(Poise Potency x Poise Count on self)% damage on Critical Hit (max 100%) / [On Use] Final Power +1 for every 4 (Poise Potency on self + Tremor Potency on target) (max 5) / [On Use] At 3 Wedge Office, Clash Power +6 / [On Use] Gain 2 Poise / [On Use] Gain +3 Poise Count / / Joint Combo: Dawn Office Rep Gregor / - [On Use] Gain 1 Dawn's Camaraderie (once per Skill)"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": 3,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Wild Hunt Heathcliff": {
+"page": "Wild Hunt Heathcliff",
+"hp": 73,
+"hp_growth": 2.51,
+"speed": [
+3,
+8
+],
+"defmod": -2,
+"stagger": [
+0.65,
+0.35,
+0.2
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] If target has 6+ Sinking, Clash Power +1 / [On Use] Coin Power +1 for every 3 Sinking Count on target (max 2)"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Coin Power +1 for every 5 Sinking on target (max 2) / [On Use] Atk Weight +1 for every 4 Coffin on self (max 2) / [On Use] If this unit has Dullahan, Atk Weight +1 / [Attack End] If this unit has Dullahan, lose 10 SP"
+},
+{
+"atkmod": 5,
+"weight": 1,
+"effect": "[Clash Win] Heal 10 SP / [Before Use] If this unit has Dullahan, activate 'Lament, Mourn, and Despair' instead / [On Use] Coin Power +1 for every 3 Sinking on target (max 4) / Deal +12% damage for every Coffin on self (max 120%) / [On Use] Gain 1 Coffin / [Attack End] If this Skill attack kills the target, gain 2 Coffin"
+}
+],
+"defense": {
+"type": "slash",
+"defmod": 0,
+"base": 5,
+"coin_power": 4,
+"coins": 2
+}
+},
+"Wuthering Heights Butler Faust": {
+"page": "Wuthering Heights Butler Faust",
+"hp": 76,
+"hp_growth": 2.7,
+"speed": [
+3,
+7
+],
+"defmod": -1,
+"stagger": [
+0.65,
+0.35,
+0.15
+],
+"skills": [
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] If target has 6+ Sinking, Coin Power +1"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] If target has 5+ Sinking, Clash Power +1 / [On Use] If target has 3+ Sinking Count, Coin Power +1"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[On Use] If target has 5+ Sinking Count, Coin Power +2"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 1,
+"base": 7,
+"coin_power": 6,
+"coins": 1
+}
+},
+"Wuthering Heights Chief Butler Outis": {
+"page": "Wuthering Heights Chief Butler Outis",
+"hp": 66,
+"hp_growth": 2.28,
+"speed": [
+3,
+7
+],
+"defmod": -3,
+"stagger": [
+0.7,
+0.4,
+0.2
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] If target has 5+ Sinking, Coin Power +1"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] If target has 5+ Sinking, Coin Power +1 / [Clash Win] Inflict +2 Sinking Count"
+},
+{
+"atkmod": 4,
+"weight": 1,
+"effect": "[On Use] If target has 7+ Sinking, Coin Power +1 / [Clash Win] Inflict +3 Sinking Count"
+}
+],
+"defense": {
+"type": "evade",
+"defmod": -3,
+"base": 4,
+"coin_power": 10,
+"coins": 1
+}
+},
+"Zwei Assoc. South Section 4 Faust": {
+"page": "Zwei Assoc. South Section 4 Faust",
+"hp": 82,
+"hp_growth": 2.82,
+"speed": [
+4,
+6
+],
+"defmod": 2,
+"stagger": [
+0.55,
+0.2
+],
+"skills": [
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "[On Use] Gain +2 Aggro to this Skill Slot next turn / [Clash Lose] Gain 3 Defense Level Up"
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "[On Use] Apply 4 Defense Level Up to the ally that has the lowest current HP percentage (3 times per turn) / At 5+ Defense Level Up, Clash Power +2"
+},
+{
+"atkmod": -1,
+"weight": 1,
+"effect": "At 5+ Defense Level Up, Coin Power +1 / [Clash Win] Heal 4 HP"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 2,
+"base": 12,
+"coin_power": 6,
+"coins": 1
+}
+},
+"Zwei Assoc. South Section 4 Gregor": {
+"page": "Zwei Assoc. South Section 4 Gregor",
+"hp": 90,
+"hp_growth": 3.0,
+"speed": [
+4,
+8
+],
+"defmod": 5,
+"stagger": [
+0.5
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[On Use] Gain 2 Defense Level Up / [Clash Lose] Gain Shield by (5 * Defense Level Up on self); Gain 2 Defense Level Up next turn"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[On Use] Gain 3 Defense Level Up / [On Use] Gain +3 Aggro to this Skill Slot next turn / At 6+ Defense Level Up, Clash Power +1"
+},
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[On Use] Apply 2 Defense Power Up and 3 Defense Level Up to all allies / Coin Power +1 per 6 Defense Level Up (Max 3) / At 10+ Defense Level Up, deal +50% damage"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 5,
+"base": 15,
+"coin_power": 5,
+"coins": 1
+}
+},
+"Zwei Assoc. South Section 5 Rodion": {
+"page": "Zwei Assoc. South Section 5 Rodion",
+"hp": 88,
+"hp_growth": 3.05,
+"speed": [
+2,
+4
+],
+"defmod": 3,
+"stagger": [
+0.55,
+0.2
+],
+"skills": [
+{
+"atkmod": -2,
+"weight": 1,
+"effect": "[On Use] Gain +2 Aggro to this Skill Slot next turn / [Clash Lose] Gain +2 Poise Count"
+},
+{
+"atkmod": -2,
+"weight": 1,
+"effect": "[On Use] At 15+ Shield, gain +2 Poise Count / [On Use] Gain +4 Aggro to this Skill Slot next turn / [On Use] Gain +2 Poise Count"
+},
+{
+"atkmod": -2,
+"weight": 1,
+"effect": "At 15+ Shield, Coin Power +2"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 3,
+"base": 15,
+"coin_power": 5,
+"coins": 1
+}
+},
+"Zwei Assoc. South Section 6 Sinclair": {
+"page": "Zwei Assoc. South Section 6 Sinclair",
+"hp": 88,
+"hp_growth": 3.05,
+"speed": [
+2,
+4
+],
+"defmod": 3,
+"stagger": [
+0.55,
+0.2
+],
+"skills": [
+{
+"atkmod": -2,
+"weight": 1,
+"effect": "[Clash Lose] Gain 2 Protection"
+},
+{
+"atkmod": -2,
+"weight": 1,
+"effect": "[On Use] Gain +4 Aggro to this Skill Slot next turn / [Clash Lose] Inflict 6 Tremor"
+},
+{
+"atkmod": -2,
+"weight": 1,
+"effect": "[On Use] Give 1 Protection to the ally with the least HP next turn / [On Use] Gain +10 Aggro to this Skill Slot next turn"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 5,
+"base": 12,
+"coin_power": 6,
+"coins": 1
+}
+},
+"Zwei Assoc. West Section 3 Ishmael": {
+"page": "Zwei Assoc. West Section 3 Ishmael",
+"hp": 93,
+"hp_growth": 3.21,
+"speed": [
+4,
+6
+],
+"defmod": 5,
+"stagger": [
+0.55
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[On Use] Gain +3 Aggro to this Skill Slot next turn / [On Use] Gain 1 Defense Level Up for every 2 Tremor Count on self (max 3) / [On Use] Base Power +1 for every 4 Defense Level Up (max 2)"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain +5 Aggro to this Skill Slot next turn / [On Use] Gain 1 Defense Level Up for every 2 Tremor Count on self (max 5) / [On Use] At 4+ Defense Level Up, Coin Power +1 / [Clash Win] Gain +3 Tremor Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Gain 1 Defense Level Up for every 2 Tremor Count on self (max 5) / [On Use] If this unit is in Defensive Stance, deal +70% damage / [On Use] Coin Power +1 for every 4 Defense Level Up on self (max 4) / [On Use] Gain +10 Aggro to this Skill Slot next turn / [Clash Win] Gain +3 Tremor Count"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 5,
+"base": 3,
+"coin_power": 12,
+"coins": 1
+}
+},
+"Zwei Assoc. West Section 3 Sinclair": {
+"page": "Zwei Assoc. West Section 3 Sinclair",
+"hp": 86,
+"hp_growth": 2.96,
+"speed": [
+3,
+7
+],
+"defmod": 4,
+"stagger": [
+0.6,
+0.01
+],
+"skills": [
+{
+"atkmod": 0,
+"weight": 1,
+"effect": "[On Use] Gain +3 Aggro to this Skill Slot next turn / [On Use] Gain 2 Defense Level Up / [On Use] If target has 4+ Tremor Count, Clash Power +2 / [Clash Win] Gain +3 Tremor Count"
+},
+{
+"atkmod": 1,
+"weight": 1,
+"effect": "[On Use] Gain +3 Aggro to this Skill Slot next turn / [On Use] Gain 1 Defense Level Up for every 2 Tremor Count on self (max 3) / [On Use] At 4+ Defense Level Up, Coin Power +1 / [Clash Win] Gain +3 Tremor Count"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "[On Use] Gain 1 Defense Level Up for every 2 Tremor Count on self (max 4) / [On Use] Coin Power +1 for every 3 Defense Level Up on self (max 3)"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 0,
+"base": 2,
+"coin_power": 9,
+"coins": 1
+}
+},
+"Öufi Assoc. South Section 3 Heathcliff": {
+"page": "Öufi Assoc. South Section 3 Heathcliff",
+"hp": 79,
+"hp_growth": 2.73,
+"speed": [
+4,
+6
+],
+"defmod": -2,
+"stagger": [
+0.65,
+0.35,
+0.01
+],
+"skills": [
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Coin Power +1 for every 3 Tremor on target (Max 2)"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Coin Power +1 for every 6 Tremor on target (Max 2)"
+},
+{
+"atkmod": 2,
+"weight": 1,
+"effect": "Coin Power +1 for every 6 Tremor on target (Max 2)"
+}
+],
+"defense": {
+"type": "guard",
+"defmod": 0,
+"base": 10,
+"coin_power": 4,
+"coins": 1
+}
+}
+}
+}

@@ -4,7 +4,9 @@
   python main.py skills "LCB Sinner Don Quixote"
   python main.py clash "LCB Sinner Don Quixote" 3 "LCB Sinner Yi Sang" 3 --sp-a 20
   python main.py demo --seed 3
-  python main.py eval --episodes 200
+  python main.py eval --episodes 1000 --save results/base.json
+  python main.py eval-compare results/base.json results/new.json
+  python main.py validate
   python main.py imitate --episodes 300
 """
 from __future__ import annotations
@@ -47,7 +49,7 @@ def cmd_clash(a):
 
 def _env(a):
     from env.limbus_env import LimbusBattleEnv
-    return LimbusBattleEnv(max_allies=a.allies, max_enemies=a.enemies)
+    return LimbusBattleEnv(max_allies=a.allies, max_enemies=a.enemies, scenario=a.scenario, targeting=a.targeting)
 
 
 def cmd_demo(a):
@@ -69,11 +71,27 @@ def cmd_demo(a):
 
 
 def cmd_eval(a):
-    from agent.policy import GreedyPolicy, RandomPolicy
-    from evaluation.performance import evaluate
-    env = _env(a)
-    for pol in (RandomPolicy(seed=0), GreedyPolicy()):
-        print(evaluate(env, pol, a.episodes, seed=a.seed).line())
+    from agent.policy import make_greedy, make_random
+    from evaluation.performance import SUITES, run_suites, save_results
+    suites = {k: v for k, v in SUITES.items() if not a.suite or any(s in k for s in a.suite)}
+    res = run_suites({"계산기 탐욕": make_greedy, "무작위": make_random}, a.episodes, a.seed, suites,
+                     base_env={"max_allies": a.allies, "max_enemies": a.enemies}, workers=a.workers)
+    if a.save:
+        save_results(res, a.save)
+        print(f"저장: {a.save}")
+
+
+def cmd_eval_compare(a):
+    from evaluation.performance import compare_files
+    print("\n".join(compare_files(a.old, a.new)))
+
+
+def cmd_validate(a):
+    from pathlib import Path
+
+    from validation.validate import run
+    rep = run([Path(x) for x in a.cases] if a.cases else None, include_self_check=not a.no_self_check)
+    print("\n".join(rep.lines()))
 
 
 def cmd_imitate(a):
@@ -123,18 +141,33 @@ def main(argv=None):
     s.add_argument("--uptie", type=int, default=4)
     s.set_defaults(func=cmd_clash)
 
+    s = sub.add_parser("eval-compare", help="저장한 평가 결과 두 개 비교")
+    s.add_argument("old")
+    s.add_argument("new")
+    s.set_defaults(func=cmd_eval_compare)
+
+    s = sub.add_parser("validate", help="계산기 검증 (위키 예시·실제 관측값·자체 일관성)")
+    s.add_argument("--cases", nargs="*", help="관측값 JSON 파일 (기본: validation/cases/*.json)")
+    s.add_argument("--no-self-check", action="store_true")
+    s.set_defaults(func=cmd_validate)
+
     for name, fn, hlp in (("demo", cmd_demo, "가상 전투 한 판 보기"),
-                          ("eval", cmd_eval, "정책 비교"),
+                          ("eval", cmd_eval, "시나리오별 정책 비교 (신뢰구간 포함)"),
                           ("imitate", cmd_imitate, "모방학습 예제"),
                           ("train-rl", cmd_train_rl, "강화학습 (sb3-contrib 필요)")):
         s = sub.add_parser(name, help=hlp)
         s.add_argument("--allies", type=int, default=3)
         s.add_argument("--enemies", type=int, default=3)
         s.add_argument("--seed", type=int, default=0)
-        s.add_argument("--episodes", type=int, default=200)
+        s.add_argument("--episodes", type=int, default=1000 if name == "eval" else 200)
         s.add_argument("--epochs", type=int, default=30)
         s.add_argument("--steps", type=int, default=200_000)
         s.add_argument("--db", default=None)
+        s.add_argument("--scenario", default="mirror", choices=["mirror", "encounter", "mixed"])
+        s.add_argument("--targeting", default="speed", choices=["speed", "random", "lowest_hp"])
+        s.add_argument("--suite", nargs="*", help="eval: 이 글자가 들어간 시나리오 묶음만")
+        s.add_argument("--save", default=None, help="eval: 결과 JSON 저장 경로")
+        s.add_argument("--workers", type=int, default=None)
         s.set_defaults(func=fn)
 
     a = p.parse_args(argv)
