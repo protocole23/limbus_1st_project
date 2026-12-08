@@ -5,7 +5,7 @@ import pytest
 
 from battle import rules
 from battle.clash_calculator import clash, simulate_clash
-from battle.damage_calculator import expected_hit_damage, forecast_clash, level_factor
+from battle.damage_calculator import expected_hit_damage, forecast_clash, level_factor, static_modifier
 from battle.models import Skill, Unit
 from battle.resource_manager import SinResources, passive_active, resonance
 from battle.skill_calculator import coin_hit_powers, heads_probability, skill_power_distribution
@@ -71,15 +71,41 @@ def test_negative_coin_skill():
     assert clash(neg, S(16, 0, 1), sp_a=40).win < clash(neg, S(16, 0, 1), sp_a=-40).win
 
 
-def test_damage_uses_resistance_stagger_and_clash_count():
+def test_damage_formula_matches_wiki():
+    """위키 Damage Formula 문서 규칙: 내성 보정은 더하기, 1 미만은 (x-1)/2, 내림."""
     target = Unit("t", 100, (3, 6), [S(1, 1, 1)], resist={"slash": 2.0, "pierce": 1.0, "blunt": 0.5})
-    base = expected_hit_damage(S(10, 0, 1), 1, 0, None)
-    assert base == pytest.approx(10)
-    assert expected_hit_damage(S(10, 0, 1), 1, 0, target) == pytest.approx(20)
-    assert expected_hit_damage(S(10, 0, 1, "blunt"), 1, 0, target) == pytest.approx(5)
-    assert expected_hit_damage(S(10, 0, 1, "blunt"), 1, 0, target, clash_rounds=2) == pytest.approx(5 * 1.06)
+    assert expected_hit_damage(S(10, 0, 1), 1, 0, None) == 10
+    assert expected_hit_damage(S(10, 0, 1), 1, 0, target) == 20            # 취약 x2 → +100%
+    assert expected_hit_damage(S(10, 0, 1, "blunt"), 1, 0, target) == 7    # 저항 x0.5 → -25%, 7.5 내림
+    assert expected_hit_damage(S(10, 0, 1, "pierce"), 1, 0, target, clash_rounds=4) == 11  # +12% → 11.2
     target.stagger_level = 1
-    assert expected_hit_damage(S(10, 0, 1, "blunt"), 1, 0, target) == pytest.approx(20)
+    assert expected_hit_damage(S(10, 0, 1, "blunt"), 1, 0, target) == 20   # 흐트러짐 → +100%
+    target.stagger_level = 3
+    assert expected_hit_damage(S(10, 0, 1, "slash"), 1, 0, target) == 30   # 흐트러짐++ +200% (취약과 중복 안 됨)
+
+
+def test_wiki_worked_examples():
+    # 참격 x1.5 · 분노 x0.75 → +37.5%
+    u = Unit("t", 100, (3, 6), [S(1, 1, 1)], resist={"slash": 1.5, "pierce": 1, "blunt": 1},
+             sin_resist={"wrath": 0.75})
+    assert static_modifier(S(10, 0, 1, "slash", "wrath"), u) == pytest.approx(0.375)
+    # 흐트러짐++ · 질투 x1.5 → +250%
+    u2 = Unit("t", 100, (3, 6), [S(1, 1, 1)], sin_resist={"envy": 1.5})
+    u2.stagger_level = 3
+    assert static_modifier(S(10, 0, 1, "pierce", "envy"), u2) == pytest.approx(2.5)
+    # 면역은 피해 0이 아니라 -50%
+    assert rules.res_modifier(0) == -0.5
+    # 최소 피해: 코인 위력 40이면 최소 2
+    assert rules.final_damage(40, -2.0) == 2
+    # 레벨 차이 표: 3 → ±0.10, 25 → ±0.50
+    assert rules.level_advantage(13, 10) == pytest.approx(0.107, abs=0.005)
+    assert rules.level_advantage(10, 35) == pytest.approx(-0.5)
+
+
+def test_sp_gain_scales_with_clash_count():
+    assert rules.sp_on_clash_win(1) == 10
+    assert rules.sp_on_clash_win(3) == 14       # 10 × 1.4
+    assert rules.sp_on_clash_lose(1) == -3
 
 
 def test_level_factor():
@@ -91,7 +117,8 @@ def test_level_factor():
 def test_forecast_clash_damage():
     f = forecast_clash(S(10, 0, 2), S(5, 0, 2))
     assert f.damage_to_a == 0
-    assert f.damage_to_b == pytest.approx(2 * 10 * (1 + 2 * rules.CLASH_COUNT_DAMAGE_BONUS))
+    assert f.clash.first_round_win == 1.0
+    assert f.damage_to_b == 2 * 10       # 10 × 1.06 = 10.6 → 내림 10
 
 
 def test_stagger_thresholds():
@@ -100,6 +127,10 @@ def test_stagger_thresholds():
     assert u.apply_damage(20) == 0
     assert u.apply_damage(40) == 2
     assert u.stagger_level == 2
+    u.reset()
+    u.shield = 15
+    u.apply_damage(20)
+    assert u.hp == 95 and u.shield == 0
 
 
 def test_resources_resonance_passive():

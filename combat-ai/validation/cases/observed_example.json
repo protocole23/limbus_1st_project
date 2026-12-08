@@ -1,0 +1,31 @@
+{
+  "about": "실제 게임에서 본 값을 적어 두는 파일 형식 예시. 아래 값은 형식을 보여 주기 위한 예시이며 실제 관측값이 아니다. 'example': true 인 항목은 검증 통계에서 빠진다. 새 파일을 만들 때는 이 파일을 복사해 example을 지우고 쓴다.",
+  "cases": [
+    {
+      "kind": "clash_forecast",
+      "example": true,
+      "note": "전투 준비 화면 위쪽에 뜨는 합 예측 %(첫 코인 던지기 승률)를 적는다",
+      "ally": "LCB Sinner Yi Sang", "ally_skill": 1, "ally_sp": 0, "uptie": 4,
+      "enemy_id": "90023", "enemy_skill": "Not a Chance", "enemy_sp": 0,
+      "level_ally": 55, "level_enemy": 55,
+      "observed_percent": 50
+    },
+    {
+      "kind": "damage",
+      "example": true,
+      "note": "코인 하나가 준 피해 숫자. 코인 위력·흐트러짐 단계·합 횟수를 같이 적는다",
+      "ally": "LCB Sinner Yi Sang", "ally_skill": 1, "uptie": 4,
+      "enemy_id": "90023", "coin_roll": 11, "stagger_level": 0, "clash_count": 1,
+      "level_ally": 55, "level_enemy": 55,
+      "observed_damage": 22
+    },
+    {
+      "kind": "clash_result",
+      "example": true,
+      "note": "합을 실제로 했을 때 누가 이겼는지. 많이 모을수록 예측 보정(캘리브레이션)을 볼 수 있다",
+      "ally": "LCB Sinner Yi Sang", "ally_skill": 1, "ally_sp": 10, "uptie": 4,
+      "enemy_id": "90023", "enemy_skill": "Not a Chance", "enemy_sp": 0,
+      "observed_win": true
+    }
+  ]
+}
