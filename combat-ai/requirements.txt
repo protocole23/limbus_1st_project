@@ -1,0 +1,6 @@
+numpy>=1.24
+gymnasium>=0.29        # 없어도 계산기와 시뮬레이터는 동작
+pytest>=7              # 테스트
+# 강화학습을 쓸 때만:
+# stable-baselines3>=2.3
+# sb3-contrib>=2.3
