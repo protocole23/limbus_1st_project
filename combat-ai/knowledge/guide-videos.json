@@ -1,0 +1,393 @@
+{
+ "note": "검색 결과의 제목만 보고 인격과 연결한 후보 목록. read=false는 내용을 아직 확인하지 않았다는 뜻.",
+ "collected": "2026-12-26",
+ "identity_videos": [
+  {
+   "video": "https://www.youtube.com/watch?v=PbtmQwLNp8o",
+   "title": "거미집 검지 아비 이상 사용 가이드",
+   "identities": [
+    "The House of Spiders: The Index Nursefather Yi Sang"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=VR-79H5bROQ",
+   "title": "충전파열(차원찢개 이상) 덱가이드",
+   "identities": [
+    "LCE E.G.O::Dimension Shredder Yi Sang"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=Ee1URI43LyI",
+   "title": "N사 E.G.O::흉탄 이상 원탑 거던 하드 활용법 공략",
+   "identities": [
+    "N Corp. E.G.O::Fell Bullet Yi Sang"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=_TRUQt8dQxc",
+   "title": "새벽 사무소 그레고르 / 파우스트 사용 가이드",
+   "identities": [
+    "Dawn Office Rep Gregor",
+    "Dawn Office Fixer Faust"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=4vOgoUiIe_A",
+   "title": "검지 수행자:【쪽지】파우스트 사용 가이드",
+   "identities": [
+    "The Index Proselyte:【Paper Slip】Faust"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=H0Jb03zvvEs",
+   "title": "쐐기 사무소 해결사 싱클레어 & 돈키호테 사용 가이드",
+   "identities": [
+    "Wedge Office Fixer Sinclair",
+    "Wedge Office Fixer Don Quixote"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=L1nVT1-Ik4M",
+   "title": "오트쿠튀르::르누아르 브랜드 매니저 돈키호테 사용 가이드",
+   "identities": [
+    "Haute Couture::Le Noir Brand Manager Don Quixote"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=ilG04h0I6N0",
+   "title": "로보토미 E.G.O::사랑과 증오의 이름으로 돈키호테 사용법",
+   "identities": [
+    "Lobotomy E.G.O::In the Name of Love and Hate Don Quixote"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=1uGNyGP-eZ0",
+   "title": "흑수 - 미 돈키호테 사용 가이드 및 침잠덱 시연",
+   "identities": [
+    "Heishou Pack - Wei Branch Don Quixote"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=AIl2zeZtyzA",
+   "title": "동부 섕크 돈키호테를 빠르고 쉽게 알아보자",
+   "identities": [
+    "Cinq Assoc. East Section 3 Don Quixote"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=Y4eMR_awPQU",
+   "title": "라만차랜드 실장 돈키호테 사용기",
+   "identities": [
+    "The Manager of La Manchaland Don Quixote"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=sUkWMU5f9o8",
+   "title": "거미집의 검 료슈 사용 가이드",
+   "identities": [
+    "Blade of the House of Spiders Ryōshū"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=VISmW8EE2-0",
+   "title": "거미집 검 료슈 덱 가이드(최신판)",
+   "identities": [
+    "Blade of the House of Spiders Ryōshū"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=h1FjwfXOeIw",
+   "title": "홍원 방랑무사 료슈 사용 가이드",
+   "identities": [
+    "Drifting Blade of Hongyuan Ryōshū"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=aPgBcb0yjXY",
+   "title": "오트쿠튀르::르누아르 신발관 료슈 사용 가이드",
+   "identities": [
+    "Haute Couture::Le Noir Footwear Hall Ryōshū"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=tExDGCtMNUE",
+   "title": "잔향 · 외로움 료슈 사용 가이드",
+   "identities": [
+    "Lobotomy E.G.O::Faint Aroma & Solitude Ryōshū"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=xjTwZOxT5FE",
+   "title": "흑수 료슈, 오티스 사용법",
+   "identities": [
+    "Heishou Pack - Mao Branch Ryōshū",
+    "Heishou Pack - Mao Branch Outis"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=fKuH_Lz4FsY",
+   "title": "약지 야수파 스튜던트 뫼르소 사용 가이드",
+   "identities": [
+    "The Ring Fauvist Student Meursault"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=W20E9wLy0Ec",
+   "title": "라만차랜드 왕자 뫼르소 사용 가이드",
+   "identities": [
+    "The Prince of La Manchaland Meursault"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=k8GfkYOr4yU",
+   "title": "엄지 카포 뫼르소를 알아보자!",
+   "identities": [
+    "The Thumb East Capo IIII Meursault"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=-b1j0O4IqGw",
+   "title": "홍원 군주 홍루 사용 가이드",
+   "identities": [
+    "The Lord of Hongyuan Hong Lu"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=1viwBU_Tpis",
+   "title": "R사 홍루 사용 가이드",
+   "identities": [
+    "R Corp. 4th Pack Reindeer Hong Lu"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=nG3uG1qlZIs",
+   "title": "흑수 유 - 필두 히스클리프 사용 가이드 및 시연",
+   "identities": [
+    "Heishou Pack - You Branch Adept Heathcliff"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=Xsg09jqul4U",
+   "title": "거미집 엄지 제자 히스클리프 사용 가이드",
+   "identities": [
+    "The House of Spiders: The Thumb Apprentice Heathcliff"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=N0RZysqsgl8",
+   "title": "오트쿠튀르:: 르루주 바느질의 왕 히스클리프 사용 가이드",
+   "identities": [
+    "Haute Couture::Le Rouge King of Needleworks Heathcliff"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=XzvwVzY0gEY",
+   "title": "LCD 현장추리팀 이스마엘 사용 가이드",
+   "identities": [
+    "LCD OSIR Team Ishmael"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=NHn0gmBmJvk",
+   "title": "정사무소 대표 이스마엘 사용 가이드",
+   "identities": [
+    "Jeong's Office Rep Ishmael"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=Fb_piY-vA1o",
+   "title": "약지 야수파 도슨트 로쟈 사용 가이드",
+   "identities": [
+    "The Ring Fauvist Docent Rodion"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=r2ZjeaoGkWY",
+   "title": "로보토미 E.G.O::눈물로 벼려낸 검 로쟈 사용 가이드",
+   "identities": [
+    "Lobotomy E.G.O::The Sword Sharpened with Tears Rodion"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=JBS1-fZs-BA",
+   "title": "오트쿠튀르::수선실 로쟈 사용 가이드",
+   "identities": [
+    "Haute Couture::Alteration Shop Rodion"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=ygIBfbJLGWo",
+   "title": "거미집 엄지 아비 로쟈 사용 가이드",
+   "identities": [
+    "The House of Spiders: The Thumb Nursefather Rodion"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=QzZXb1mKt0I",
+   "title": "The Best Identity of Season 5 - Princess Rodion Guide",
+   "identities": [
+    "The Princess of La Manchaland Rodion"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=OqyAD6KwSW0",
+   "title": "오트쿠튀르::르루주 붉은 신 싱클레어 사용 가이드",
+   "identities": [
+    "Haute Couture::The Crimson God of Le Rouge Sinclair"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=zOrtVOL-tIg",
+   "title": "흑수 - 유 싱클레어 사용 가이드",
+   "identities": [
+    "Heishou Pack - You Branch Sinclair"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=5SkxwwPZxWI",
+   "title": "소지 제자 싱클레어: 검계 흑운회덱 사용 가이드",
+   "identities": [
+    "The House of Spiders: The Pinky Apprentice Sinclair"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=SXe066hz1Io",
+   "title": "쐐기 사무소 대표 오티스 사용 가이드",
+   "identities": [
+    "Wedge Office Rep Outis"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=85DQZavsKyE",
+   "title": "거미집 중지 아비 오티스 사용 가이드",
+   "identities": [
+    "The House of Spiders: The Middle Nursefather Outis"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=Wr4ryTOoceA",
+   "title": "밤의 송곳 카피타노 그레고르 사용 가이드",
+   "identities": [
+    "Night Awls Capitano Gregor"
+   ],
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=8jEWUWp4PHU",
+   "title": "불주먹 사무소 그레고르를 빠르고 쉽게 알아보자",
+   "identities": [
+    "Firefist Office Survivor Gregor"
+   ],
+   "read": false
+  }
+ ],
+ "deck_videos": [
+  {
+   "video": "https://www.youtube.com/watch?v=U5L8mlHaFY8",
+   "title": "화상덱 가이드",
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=n7oMtV544T4",
+   "title": "관통 호흡덱 사용 가이드",
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=IAU9ZxQ5GRg",
+   "title": "충전덱 사용 가이드",
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=h9oE0nkqqYo",
+   "title": "충전 파열덱 사용 가이드 - 개정판",
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=Iw87oNdWtPo",
+   "title": "흑수 파열덱 사용 가이드",
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=nt9airVwy0w",
+   "title": "침잠덱 올인원 가이드",
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=dFPtTABk-4o",
+   "title": "진동덱 가이드",
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=a9TIuDFtNV8",
+   "title": "약지&르루주: 충전 출혈덱 사용 가이드 1차 개정판 (26.10.19)",
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=WyDF1l1Yt60",
+   "title": "출혈(N사) 덱가이드",
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=D_TmN-4cwAo",
+   "title": "혈귀 덱 종합 가이드",
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=fBBKjSAF6g0",
+   "title": "화상진동참격(새벽 사무소) 덱가이드",
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=2h6my0A0gcI",
+   "title": "화상진동(엄지) 덱가이드",
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=vW7YnmFsuig",
+   "title": "거미집 + 검계덱 사용 가이드",
+   "read": false
+  },
+  {
+   "video": "https://www.youtube.com/watch?v=i5S9Bq6Juro",
+   "title": "뉴비를 위한 2성 인격 풀가이드",
+   "read": false
+  }
+ ]
+}
