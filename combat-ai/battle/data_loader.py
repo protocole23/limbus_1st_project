@@ -19,6 +19,7 @@ from .models import Ego, Skill, Unit
 
 PLANNER_DIR = Path(__file__).resolve().parents[2] / "planner"
 GAMEDATA_DIR = Path(__file__).resolve().parents[1] / "gamedata"
+KNOWLEDGE_DIR = Path(__file__).resolve().parents[1] / "knowledge"
 
 SINNERS = ("Yi Sang", "Faust", "Don Quixote", "Ryōshū", "Meursault", "Hong Lu",
            "Heathcliff", "Ishmael", "Rodion", "Sinclair", "Outis", "Gregor")
@@ -236,3 +237,10 @@ def find_enemy(query: str, enemies: Dict[str, Unit] | None = None) -> Unit:
     if not hits:
         raise KeyError(f"적을 찾지 못했어요: {query}")
     return hits[0]
+
+
+@lru_cache(maxsize=1)
+def load_guides() -> Dict[str, dict]:
+    """인격별 사용법 요약 (knowledge/identity-guides.json). 키는 load_identities()와 같은 영어 이름."""
+    path = KNOWLEDGE_DIR / "identity-guides.json"
+    return {g["id"]: g for g in json.loads(path.read_text(encoding="utf-8"))["guides"]}

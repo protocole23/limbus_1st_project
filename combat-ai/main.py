@@ -30,6 +30,19 @@ def cmd_skills(a):
         print(f"  수비     {describe(u.defense, a.sp)}")
 
 
+def cmd_guide(a):
+    from battle.data_loader import find_identity, load_guides, load_identities
+    name = find_identity(a.name, load_identities()).name
+    g = load_guides().get(name)
+    if not g:
+        print(f"{name}: 아직 정리된 사용법이 없어요.")
+        return
+    print(f"{name}" + (f" ({g['name_ko']})" if g["name_ko"] else ""))
+    for k, label in (("how", "운용"), ("resource", "자원·조건"), ("team", "조합"), ("caution", "주의")):
+        print(f"  {label}: {g[k]}")
+    print(f"  근거: {', '.join(g['sources']) or '게임 스킬 설명'}")
+
+
 def cmd_clash(a):
     from battle.damage_calculator import forecast_clash
     from battle.data_loader import find_identity, load_identities
@@ -128,6 +141,10 @@ def main(argv=None):
     s.add_argument("--uptie", type=int, default=4)
     s.add_argument("--sp", type=int, default=0)
     s.set_defaults(func=cmd_skills)
+
+    s = sub.add_parser("guide", help="인격 사용법 보기")
+    s.add_argument("name")
+    s.set_defaults(func=cmd_guide)
 
     s = sub.add_parser("clash", help="두 인격 스킬의 합 계산")
     s.add_argument("a")

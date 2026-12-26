@@ -71,3 +71,12 @@ def test_imitation_learning_pipeline(tmp_path):
     env.reset(seed=0)
     a = bc.act(env)
     assert env.action_masks().reshape(env.max_allies, -1)[np.arange(env.max_allies), a].all()
+
+
+def test_guides_match_identities():
+    from battle.data_loader import load_guides
+    guides = load_guides()
+    assert set(guides) <= set(load_identities())
+    for g in guides.values():
+        assert all(g[k] for k in ("how", "resource", "team", "caution"))
+        assert g["basis"] in ("review", "summary", "skill_text")
