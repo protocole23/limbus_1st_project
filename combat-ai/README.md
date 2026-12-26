@@ -17,6 +17,7 @@ pip install -r requirements.txt      # numpy, gymnasium(선택), pytest
 python main.py skills "LCB Sinner Don Quixote"                       # 스킬 보기
 python main.py clash "LCB Sinner Don Quixote" 3 "LCB Sinner Yi Sang" 3 --sp-a 20   # 합 계산
 python main.py demo --seed 3 --scenario encounter    # 위키 실제 적과 가상 전투 한 판
+python main.py guide "LCB Sinner Yi Sang"            # 인격별 사용법 보기
 python main.py validate                              # 계산기 검증
 python main.py eval --episodes 1000 --save results/new.json        # 시나리오별 정책 평가
 python main.py eval-compare results/baseline.json results/new.json  # 이전 결과와 비교
@@ -37,6 +38,7 @@ python -m pytest -q                   # 테스트
 | `learning/` | 보상 가중치, numpy 모방학습, MaskablePPO |
 | `dataset/` | SQLite 플레이 기록 |
 | `tools/` | 위키 데이터 받기 |
+| `knowledge/` | 인격별 사용법 요약 197개(`identity-guides.json`, `src/`에서 `build.py`로 생성)와 미확인 영상 후보. `basis`는 근거: `review` 영문 공략, `summary` 일본어 단평과 스킬 설명, `skill_text` 스킬 설명만 |
 | `results/` | 저장한 평가 결과 (`baseline.json`이 비교 기준) |
 
 ## 계산 규칙 (위키 기준)

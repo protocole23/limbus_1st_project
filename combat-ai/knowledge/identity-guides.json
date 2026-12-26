@@ -1,55 +1,7 @@
 {
  "updated": "2026-12-26",
- "count": 150,
- "missing": [
-  "G Corp. Manager Corporal Gregor",
-  "Zwei Assoc. South Section 4 Gregor",
-  "Twinhook Pirates First Mate Gregor",
-  "Edgar Family Heir Gregor",
-  "The Priest of La Manchaland Gregor",
-  "Firefist Office Survivor Gregor",
-  "Heishou Pack - Si Branch Gregor",
-  "Night Awls Capitano Gregor",
-  "Lobotomy E.G.O::Lamp Gregor",
-  "LCE E.G.O::AEDD Gregor",
-  "Dawn Office Rep Gregor",
-  "Haute Couture::Le Rouge B2F Skein Nest Gregor",
-  "R Corp. 4th Pack Reindeer Ishmael",
-  "The Pequod Captain Ishmael",
-  "Family Hierarch Candidate Ishmael",
-  "Jeong's Office Rep Ishmael",
-  "LCD OSIR Team Ishmael",
-  "Haute Couture::Boutique du Rouge Ishmael",
-  "Seven Assoc. South Section 6 Director Outis",
-  "Molar Office Fixer Outis",
-  "Lobotomy E.G.O::Magic Bullet Outis",
-  "Wuthering Heights Chief Butler Outis",
-  "W Corp. L3 Cleanup Captain Outis",
-  "The Barber of La Manchaland Outis",
-  "Heishou Pack - Mao Branch Outis",
-  "T Corp. Class 3 VDCU Staff Outis",
-  "LCA Udjat Vanguard Team 3 Leader Outis",
-  "The House of Spiders: The Middle Nursefather Outis",
-  "Wedge Office Rep Outis",
-  "Kurokumo Clan Wakashu Rodion",
-  "Dieci Assoc. South Section 4 Rodion",
-  "Liu Assoc. South Section 4 Director Rodion",
-  "Devyat' Assoc. North Section 3 Rodion",
-  "The Princess of La Manchaland Rodion",
-  "Lobotomy E.G.O::The Sword Sharpened with Tears Rodion",
-  "The Ring Fauvist Docent Rodion",
-  "Blade Lineage Salsu Sinclair",
-  "The One Who Shall Grip Sinclair",
-  "Cinq Assoc. South Section 4 Director Sinclair",
-  "Dawn Office Fixer Sinclair",
-  "Devyat' Assoc. North Section 3 Sinclair",
-  "The Middle Little Brother Sinclair",
-  "The Thumb East Soldato II Sinclair",
-  "Heishou Pack - You Branch Sinclair",
-  "The House of Spiders: The Pinky Apprentice Sinclair",
-  "Haute Couture::The Crimson God of Le Rouge Sinclair",
-  "Wedge Office Fixer Sinclair"
- ],
+ "count": 197,
+ "missing": [],
  "fields": {
   "how": "운용",
   "resource": "자원·조건",
@@ -636,6 +588,24 @@
    ]
   },
   {
+   "id": "G Corp. Manager Corporal Gregor",
+   "pid": 11203,
+   "sinner": "Gregor",
+   "name_ko": "G사 일등대리",
+   "rarity": 3,
+   "keywords": [
+    "Rupture"
+   ],
+   "how": "파열이 있는 적을 스킬 3으로 때려 체력을 회복하며 버틴다",
+   "resource": "대상 파열 5 이상에서 스킬 3이 강해진다. 패시브 회복은 체력 25% 미만에서 합 승리 조건",
+   "team": "파열 팀. 대기 인원으로 두고 서포트 패시브 회복만 써도 좋다",
+   "caution": "흐트러지면 회복하지 못하고 팀 기여는 작다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
    "id": "LCB Sinner Gregor",
    "pid": 11201,
    "sinner": "Gregor",
@@ -709,6 +679,41 @@
    ]
   },
   {
+   "id": "Zwei Assoc. South Section 4 Gregor",
+   "pid": 11206,
+   "sinner": "Gregor",
+   "name_ko": "남부 츠바이 협회 4과",
+   "rarity": 3,
+   "keywords": [],
+   "how": "스킬 3으로 모든 아군의 방어 레벨을 3 올리며 버티는 탱커다",
+   "resource": "방어 레벨 증가 10 이상이면 스킬 3 피해가 50% 오른다",
+   "team": "방어 수단이 부족한 팀",
+   "caution": "공격 성능은 평범하다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "Twinhook Pirates First Mate Gregor",
+   "pid": 11207,
+   "sinner": "Gregor",
+   "name_ko": "쌍갈고리 해적단 부선장",
+   "rarity": 3,
+   "keywords": [
+    "Poise",
+    "Bleed"
+   ],
+   "how": "출혈이 있는 적을 때려 부당 수익을 모으고 스킬 3 치명타로 터뜨린다",
+   "resource": "부당 수익은 최대 4. 탄환 7개로 시작한다. 호흡 7마다 스킬 3 코인 위력이 오른다",
+   "team": "출혈 팀에 호흡 지원을 더한 편성, 피쿼드호 인격",
+   "caution": "출혈과 호흡 유지를 아군에게 맡겨야 하고 치명타가 안 나면 약하다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
    "id": "Kurokumo Clan Captain Gregor",
    "pid": 11208,
    "sinner": "Gregor",
@@ -724,6 +729,174 @@
    "basis": "summary",
    "sources": [
     "https://kamigame.jp/limbuscompany/page/449726181441290214.html"
+   ]
+  },
+  {
+   "id": "Edgar Family Heir Gregor",
+   "pid": 11209,
+   "sinner": "Gregor",
+   "name_ko": "에드가 가문 승계자",
+   "rarity": 3,
+   "keywords": [
+    "Sinking"
+   ],
+   "how": "침잠이 많이 쌓인 적을 노려 스킬 3으로 합을 이기고 피해를 낸다",
+   "resource": "침잠 횟수 3마다 스킬 3 합 위력이 1 오른다(최대 3). 정신력이 크게 변하면 피해와 받는 피해가 함께 늘어난다",
+   "team": "침잠 팀, 지난 날 E.G.O",
+   "caution": "취약이 함께 붙으므로 일방 공격을 맞지 않게 한다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "The Priest of La Manchaland Gregor",
+   "pid": 11210,
+   "sinner": "Gregor",
+   "name_ko": "라만차랜드 신부",
+   "rarity": 3,
+   "keywords": [
+    "Bleed",
+    "Rupture"
+   ],
+   "how": "자신의 출혈을 이용해 버티고 회복하며 아군 정신력을 채우는 탱커다",
+   "resource": "체력을 잃을수록 스킬 3이 강하다. 체력 0이 되는 피해를 전투당 한 번 버틴다",
+   "team": "라만차랜드 팀",
+   "caution": "출혈 피해를 키우는 기프트를 들면 자신이 받는 출혈도 커져 위험하다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "Firefist Office Survivor Gregor",
+   "pid": 11211,
+   "sinner": "Gregor",
+   "name_ko": "불주먹 사무소 생존자",
+   "rarity": 3,
+   "keywords": [
+    "Burn"
+   ],
+   "how": "연료를 태워 스킬을 강화하고 떨어지면 반격으로 채운다. 전투가 길수록 강해진다",
+   "resource": "연료 100으로 시작하고 50 이하가 되면 과열 연료로 바뀌어 더 강해진다. 반격이 연료 100을 채운다",
+   "team": "화상 팀",
+   "caution": "화상이 없는 팀에서는 최대 피해가 나오지 않는다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "Heishou Pack - Si Branch Gregor",
+   "pid": 11212,
+   "sinner": "Gregor",
+   "name_ko": "흑수 - 사",
+   "rarity": 3,
+   "keywords": [
+    "Rupture",
+    "Poise"
+   ],
+   "how": "사완을 얻은 상태에서 스킬 3 한 방으로 큰 치명타를 낸다",
+   "resource": "수비나 스킬 3으로 사완을 얻는다. 호흡과 대상 파열 합이 많을수록 강하다",
+   "team": "호흡 팀, 흑수 팀",
+   "caution": "파열을 쌓는 능력은 약하다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "Night Awls Capitano Gregor",
+   "pid": 11213,
+   "sinner": "Gregor",
+   "name_ko": "밤의 송곳 카피타노",
+   "rarity": 3,
+   "keywords": [
+    "Tremor",
+    "Bleed"
+   ],
+   "how": "깊은 상처를 낸 적에게 강화 스킬 3을 쓰고, 약해진 적을 메르체로 끝낸다",
+   "resource": "적 체력 20% 이하에서 아군이 공격하면 메르체로 따라 때린다. 턴당 1회, 수비를 쓰면 2회",
+   "team": "출혈·진동 팀, 보스 마무리",
+   "caution": "출혈 횟수를 빨리 소모해 부여 역할은 약하다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "Lobotomy E.G.O::Lamp Gregor",
+   "pid": 11214,
+   "sinner": "Gregor",
+   "name_ko": "로보토미 E.G.O:: 램프",
+   "rarity": 3,
+   "keywords": [
+    "Sinking",
+    "Burn"
+   ],
+   "how": "공격 대상을 자신으로 돌리고 아군 정신력을 돕는 지원형이다",
+   "resource": "램프 8에서 적의 공격을 끌어모은다. 수비로 바로 8까지 채울 수 있지만 체력을 쓴다",
+   "team": "침잠 팀, 특히 나비를 쓰는 엄숙한 애도 이상",
+   "caution": "항상 느리게 움직이며 피해가 낮다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "LCE E.G.O::AEDD Gregor",
+   "pid": 11215,
+   "sinner": "Gregor",
+   "name_ko": "LCE E.G.O:: AEDD",
+   "rarity": 3,
+   "keywords": [
+    "Charge"
+   ],
+   "how": "아군에게 충전을 나눠 주는 지원형이다. 충전 3 이상이면 강화 스킬 3으로 광역 공격한다",
+   "resource": "충전 횟수 12를 넘긴 만큼 앞 순서 아군에게 넘어간다. 우울이나 질투 공명 3이면 효과가 더해진다",
+   "team": "충전 팀, AEDD E.G.O",
+   "caution": "편성 순서가 중요하다. 충전을 받을 아군보다 뒤에 배치한다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "Dawn Office Rep Gregor",
+   "pid": 11216,
+   "sinner": "Gregor",
+   "name_ko": "새벽 사무소 대표",
+   "rarity": 3,
+   "keywords": [
+    "Burn",
+    "Tremor"
+   ],
+   "how": "반격과 원호 방어로 새벽불을 모아 강화 스킬 3 '새벽녘'을 되도록 빨리 연다",
+   "resource": "새벽불 20에서 스킬 3이 파괴 불가, 30에서 새벽녘으로 바뀐다",
+   "team": "새벽 사무소 싱클레어·파우스트, 화상·진동 팀",
+   "caution": "직접 피해는 낮고 새벽 사무소 동료가 없으면 가치가 떨어진다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "Haute Couture::Le Rouge B2F Skein Nest Gregor",
+   "pid": -1,
+   "sinner": "Gregor",
+   "name_ko": null,
+   "rarity": 3,
+   "keywords": [
+    "Bleed",
+    "Charge"
+   ],
+   "how": "실을 한 아군에게 이어 공격 레벨과 공격 위력을 올려 준다",
+   "resource": "수비를 아군에게 쓰면 실을 연결하고 색에 따라 충전·강화·회복을 준다. 색욕 공명 3이 필요하다",
+   "team": "르 루주 팀, 특히 붉은 신 싱클레어",
+   "caution": "직접 피해와 합이 약하고 르 루주 팀 밖에서는 더 나은 선택지가 많다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
    ]
   },
   {
@@ -1380,6 +1553,25 @@
    ]
   },
   {
+   "id": "R Corp. 4th Pack Reindeer Ishmael",
+   "pid": 10802,
+   "sinner": "Ishmael",
+   "name_ko": "R사 제 4무리 순록팀",
+   "rarity": 3,
+   "keywords": [
+    "Charge",
+    "Sinking"
+   ],
+   "how": "스킬 1·2로 충전을 모아 다코인 스킬 3으로 피해와 흐트러짐을 함께 노린다. 합도 강하다",
+   "resource": "스킬 3은 전투 시작 때 충전 8을 쓴다. 4동기화 권장",
+   "team": "충전·침잠 팀, 작살 계열 E.G.O와 맹목 E.G.O로 충전 보충",
+   "caution": "충전 8 미만이면 스킬 3이 무작위 대상을 때린다. 자동 전투에 맞지 않는다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
    "id": "Shi Assoc. South Section 5 Ishmael",
    "pid": 10803,
    "sinner": "Ishmael",
@@ -1454,6 +1646,25 @@
    ]
   },
   {
+   "id": "The Pequod Captain Ishmael",
+   "pid": 10808,
+   "sinner": "Ishmael",
+   "name_ko": "피쿼드호 선장",
+   "rarity": 3,
+   "keywords": [
+    "Poise",
+    "Bleed"
+   ],
+   "how": "양옆 아군을 강화하고 원호 공격을 시키는 지원형이다. 합도 준수하다",
+   "resource": "효과 대부분이 공명과 완전 공명 4 이상에 걸려 있다. 적을 처치하면 아군 정신력을 채운다",
+   "team": "공명을 맞춘 팀, 강한 딜러를 양옆에 배치",
+   "caution": "편성 자리에 따라 효과를 받는 아군이 달라지고, 처치할 적이 없는 보스전에서는 회복이 줄어든다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
    "id": "Edgar Family Butler Ishmael",
    "pid": 10809,
    "sinner": "Ishmael",
@@ -1509,6 +1720,44 @@
    ]
   },
   {
+   "id": "Family Hierarch Candidate Ishmael",
+   "pid": 10812,
+   "sinner": "Ishmael",
+   "name_ko": "가주 후보",
+   "rarity": 3,
+   "keywords": [
+    "Poise",
+    "Rupture"
+   ],
+   "how": "스킬 1·2로 호흡을 채우고 스킬 3 한 방으로 적을 처치한다. 회피로 퇴각했다가 다시 나오며 순환한다",
+   "resource": "대상의 해로운 효과 5개 이상, 파열이 많을수록 스킬 3이 강하다",
+   "team": "흑수 팀, 홍원 군주 홍루, 파열·호흡 팀",
+   "caution": "처치가 없으면 호흡 수급이 약하고, 스킬 3은 합 승리에 많이 기댄다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "Jeong's Office Rep Ishmael",
+   "pid": 10813,
+   "sinner": "Ishmael",
+   "name_ko": "정사무소 대표",
+   "rarity": 3,
+   "keywords": [
+    "Tremor",
+    "Sinking"
+   ],
+   "how": "같은 계열 스킬을 이어 짝패를 맞추고 광을 쌓아 추가 일격을 발동한다",
+   "resource": "광 위력 5가 되거나 횟수가 0이 되면 큰 공격이 나간다(2~3턴마다)",
+   "team": "진동·침잠 팀, 로보토미 잔향·외로움 료슈",
+   "caution": "짝패를 맞추려고 불리한 스킬을 써야 할 때가 있다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
    "id": "The House of Spiders: The Middle Apprentice Ishmael",
    "pid": 10814,
    "sinner": "Ishmael",
@@ -1522,6 +1771,43 @@
    "resource": "질투 완전 공명 6 이상일 때 반격이 제대로 작동한다",
    "team": "중지 인격, 질투 스킬이 많은 팀",
    "caution": "적이 공격하지 않으면 손해가 크고 파괴 불가 코인에 쉽게 쓰러진다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "LCD OSIR Team Ishmael",
+   "pid": 10815,
+   "sinner": "Ishmael",
+   "name_ko": "LCD 현장추리팀",
+   "rarity": 3,
+   "keywords": [
+    "Poise",
+    "Bleed"
+   ],
+   "how": "신속과 호흡을 유지하며 치명타로 때리는 참격 딜러다",
+   "resource": "호흡 5 이상, 신속 3 이상을 유지한다. 도깨비불 10 이상에서 스킬 3이 파괴 불가가 된다",
+   "team": "호흡 팀, 검계 우두머리 뫼르소",
+   "caution": "검계 소속은 아니어서 검계 전용 추가 효과는 받지 못한다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "Haute Couture::Boutique du Rouge Ishmael",
+   "pid": -1,
+   "sinner": "Ishmael",
+   "name_ko": null,
+   "rarity": 3,
+   "keywords": [
+    "Bleed"
+   ],
+   "how": "체력을 써서 맥동을 쌓고, 변신을 마친 뒤 몰아친다",
+   "resource": "스킬 2·3이 체력을 크게 소모한다. 변신 준비에 약 2턴이 걸린다",
+   "team": "르 루주 팀, 출혈 팀",
+   "caution": "준비하는 동안 거의 행동하지 못하고 잃은 체력을 되찾을 수단이 적다",
    "basis": "review",
    "sources": [
     "https://www.prydwen.gg/limbus-company/identities"
@@ -1853,6 +2139,42 @@
    ]
   },
   {
+   "id": "Seven Assoc. South Section 6 Director Outis",
+   "pid": 11104,
+   "sinner": "Outis",
+   "name_ko": "남부 세븐 협회 6과 부장",
+   "rarity": 3,
+   "keywords": [
+    "Rupture"
+   ],
+   "how": "합 위력 감소와 약점 공격으로 아군을 돕는 다목적 약화형이다",
+   "resource": "스킬 3은 대상 파열 7 이상에서 강하다",
+   "team": "파열 팀, 흑단 줄기 E.G.O",
+   "caution": "피해가 낮은 편이라 주력 딜러로 쓰기는 어렵다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "Molar Office Fixer Outis",
+   "pid": 11105,
+   "sinner": "Outis",
+   "name_ko": "어금니 사무소 해결사",
+   "rarity": 3,
+   "keywords": [
+    "Tremor"
+   ],
+   "how": "스킬 3으로 진동을 연속으로 터뜨려 나태 피해까지 준다",
+   "resource": "스킬 3은 자신의 진동 횟수 10을 쓴다. 수비로 낮은 스킬을 버려 스킬 3을 빨리 돌린다",
+   "team": "진동 팀",
+   "caution": "수비의 버리기는 맞아야 발동한다. 준비에 2턴쯤 걸리고 스킬 3이 다른 스킬도 모두 버린다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
    "id": "Cinq Assoc. South Section 4 Outis",
    "pid": 11106,
    "sinner": "Outis",
@@ -1871,6 +2193,42 @@
    ]
   },
   {
+   "id": "Lobotomy E.G.O::Magic Bullet Outis",
+   "pid": 11107,
+   "sinner": "Outis",
+   "name_ko": "로보토미 E.G.O:: 마탄",
+   "rarity": 3,
+   "keywords": [
+    "Burn"
+   ],
+   "how": "적 방어 레벨을 낮추며 화상을 쌓고, 마탄이 오르면 스킬 3으로 다수를 쓸어 낸다",
+   "resource": "마탄이 1 오를 때마다 스킬 3 공격 가중치가 늘고 정신력을 더 깎는다. 7발째 뒤 초기화된다",
+   "team": "화상 팀, 마탄 E.G.O, 정신력 회복 인격",
+   "caution": "정신력 10 이하에서는 스킬 3이 50% 확률로 아군도 때린다. 적이 3명 미만이면 효율이 낮다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "Wuthering Heights Chief Butler Outis",
+   "pid": 11108,
+   "sinner": "Outis",
+   "name_ko": "워더링하이츠 치프 버틀러",
+   "rarity": 3,
+   "keywords": [
+    "Sinking"
+   ],
+   "how": "합에서 이겨 침잠 횟수를 늘리고 메아리가 있는 적에게 스킬 3을 터뜨린다",
+   "resource": "저택의 메아리가 있어야 스킬 3 마지막 코인이 침잠만큼 추가 피해를 준다(최대 30)",
+   "team": "침잠 팀, 저택의 메아리를 거는 워더링하이츠·에드가 인격",
+   "caution": "침잠 횟수는 합에서 이겨야 늘어난다. 메아리는 혼자 맞추기 어렵다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
    "id": "The Ring Pointillist Student Outis",
    "pid": 11109,
    "sinner": "Outis",
@@ -1886,6 +2244,154 @@
    "basis": "summary",
    "sources": [
     "https://kamigame.jp/limbuscompany/page/449726181441290214.html"
+   ]
+  },
+  {
+   "id": "W Corp. L3 Cleanup Captain Outis",
+   "pid": 11110,
+   "sinner": "Outis",
+   "name_ko": "W사 3등급 정리 요원 팀장",
+   "rarity": 3,
+   "keywords": [
+    "Charge"
+   ],
+   "how": "충전 아군에게 충전 역장과 부하를 나눠 주는 W사 지원형이다",
+   "resource": "스킬 3은 충전 횟수 15를 쓸 때 가장 강하다. 스킬 2가 충전이 적은 아군 2명에게 역장을 준다",
+   "team": "W사 팀, 충전 팀, 차원찢개 E.G.O",
+   "caution": "다른 충전 인격의 스킬 3과 같은 턴에 맞춰야 한다. W사가 아니면 효과가 줄어든다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "The Barber of La Manchaland Outis",
+   "pid": 11111,
+   "sinner": "Outis",
+   "name_ko": "라만차랜드 이발사",
+   "rarity": 3,
+   "keywords": [
+    "Bleed"
+   ],
+   "how": "혈찬으로 핏빛 가위날을 모아 강화된 스킬 3으로 크게 때리며 체력을 회복한다",
+   "resource": "핏빛 가위날 10과 20에서 스킬 3 공격 가중치가 1, 2 늘어난다",
+   "team": "라만차랜드 팀, 출혈을 많이 거는 팀",
+   "caution": "혈찬이 모이기까지 느리고 출혈 유지는 아군에게 의존한다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "Heishou Pack - Mao Branch Outis",
+   "pid": 11112,
+   "sinner": "Outis",
+   "name_ko": "흑수 - 묘",
+   "rarity": 3,
+   "keywords": [
+    "Rupture"
+   ],
+   "how": "속도를 크게 올려 스킬 3으로 때리며 주살로 파열 횟수를 유지한다",
+   "resource": "속도 10 이상에서 스킬 3 코인을 다시 쓴다. 적보다 빠를수록 피해가 오른다",
+   "team": "흑수 묘 료슈·파우스트, 파열 팀",
+   "caution": "속도가 낮게 나오는 턴에는 효과가 빠진다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "T Corp. Class 3 VDCU Staff Outis",
+   "pid": 11113,
+   "sinner": "Outis",
+   "name_ko": "T사 3등급 강력징수직 직원",
+   "rarity": 3,
+   "keywords": [
+    "Tremor"
+   ],
+   "how": "수비로 시간 대여를 얻고 진동을 모아 스킬 3으로 한 번에 터뜨린다",
+   "resource": "스킬 3은 자신의 진동 횟수를 모두 쓰며 많을수록 강하다. 시간 대여 중에는 최종 위력이 1 오른다",
+   "team": "T사 인격, 진동 팀",
+   "caution": "진동을 충분히 모으기 전에는 피해가 약하다. 어금니 사무소 오티스가 스킬 3을 더 빨리 돌린다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "LCA Udjat Vanguard Team 3 Leader Outis",
+   "pid": 11114,
+   "sinner": "Outis",
+   "name_ko": "LCA 우제트 선봉 3팀 팀장",
+   "rarity": 3,
+   "keywords": [
+    "Sinking",
+    "Tremor"
+   ],
+   "how": "보호를 쌓으며 탄환 스킬 3으로 피해를 주고 침잠 팀을 돕는다",
+   "resource": "우제트의 눈이 있으면 스킬 3 피해가 50% 오른다. 스킬 3은 탄환 4발을 쓴다",
+   "team": "침잠 팀, 저택의 메아리를 거는 인격",
+   "caution": "침잠 횟수를 깎는 편이라 횟수를 채워 줄 아군이 필요하다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "The House of Spiders: The Middle Nursefather Outis",
+   "pid": 11115,
+   "sinner": "Outis",
+   "name_ko": "거미집 중지 아비",
+   "rarity": 3,
+   "keywords": [
+    "Bleed",
+    "Burn"
+   ],
+   "how": "봉인을 빨리 풀어 레바테인 상태로 들어가 강화 스킬 3으로 몰아친다",
+   "resource": "질투 공명으로 원한을 모은다. 완전 공명 6 이상이면 반격도 스킬 3으로 나간다",
+   "team": "중지 팀, 거미집 중지 제자 이스마엘",
+   "caution": "중지 팀 밖에서는 제 성능이 나오지 않는다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "Wedge Office Rep Outis",
+   "pid": -1,
+   "sinner": "Outis",
+   "name_ko": null,
+   "rarity": 3,
+   "keywords": [
+    "Tremor",
+    "Poise"
+   ],
+   "how": "진동을 쌓아 터뜨리며 쐐기 사무소 관통 딜러들을 돕는다",
+   "resource": "승기 25에서 강화 스킬 3이 열린다. 스킬 3은 대상 진동과 자신의 호흡이 많을수록 강하다",
+   "team": "쐐기 싱클레어·돈키호테, 새벽 사무소 그레고르",
+   "caution": "준비가 길고 스스로 얻는 호흡이 적으며 속도 기복이 크다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "Kurokumo Clan Wakashu Rodion",
+   "pid": 10902,
+   "sinner": "Rodion",
+   "name_ko": "흑운회 와카슈",
+   "rarity": 3,
+   "keywords": [
+    "Poise",
+    "Bleed"
+   ],
+   "how": "스킬 2로 호흡을 쌓은 뒤 스킬 3 치명타 한 방을 노린다",
+   "resource": "호흡 10 이상과 대상 출혈 6 이상에서 스킬 3이 가장 강하다. 호흡 5 이상이면 반격이 스킬 3으로 나간다",
+   "team": "호흡을 나눠 주는 팀, 출혈 팀",
+   "caution": "혼자서는 호흡이 부족하고, 조건이 안 맞으면 합이 약하다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
    ]
   },
   {
@@ -1978,6 +2484,42 @@
    ]
   },
   {
+   "id": "Dieci Assoc. South Section 4 Rodion",
+   "pid": 10907,
+   "sinner": "Rodion",
+   "name_ko": "남부 디에치 협회 4과",
+   "rarity": 3,
+   "keywords": [
+    "Sinking"
+   ],
+   "how": "스킬을 버려 보호막을 얻고 도발로 공격을 받아 내며 타격 피해를 키운다",
+   "resource": "높은 등급 스킬을 버릴수록 보호막이 크다. 침잠 5와 7에서 스킬 2·3이 강해진다",
+   "team": "침잠 팀, 디에치 부장 뫼르소",
+   "caution": "침잠 횟수를 빨리 소모한다. 슬롯이 하나면 버릴 스킬이 부족하다. 4동기화 권장",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "Liu Assoc. South Section 4 Director Rodion",
+   "pid": 10908,
+   "sinner": "Rodion",
+   "name_ko": "남부 리우 협회 4과 부장",
+   "rarity": 3,
+   "keywords": [
+    "Burn"
+   ],
+   "how": "화상이 쌓인 적에게 스킬 2·3을 넣는 화상 딜러다",
+   "resource": "대상 화상과 화상 횟수가 모두 6 이상일 때 스킬 3이 강하다. 모든 적에게 화상 6 이상이면 아군 분노 피해가 오른다",
+   "team": "화상 팀, 네 번째 성냥불 E.G.O",
+   "caution": "초반에 화상을 쌓을 시간이 필요하고, 스킬 3이 화상 횟수를 2 깎는다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
    "id": "T Corp. Class 2 Collection Staff Rodion",
    "pid": 10909,
    "sinner": "Rodion",
@@ -1993,6 +2535,42 @@
    "basis": "summary",
    "sources": [
     "https://kamigame.jp/limbuscompany/page/449726181441290214.html"
+   ]
+  },
+  {
+   "id": "Devyat' Assoc. North Section 3 Rodion",
+   "pid": 10910,
+   "sinner": "Rodion",
+   "name_ko": "북부 제뱌찌 협회 3과",
+   "rarity": 3,
+   "keywords": [
+    "Rupture"
+   ],
+   "how": "짧은 전투에서 매우 강한 파열 딜러다. 캐리어를 쌓아 스킬 3으로 몰아친다",
+   "resource": "캐리어 15 이상에서 강해지고 30부터 체력을 스스로 깎는다. 대상 파열 15·횟수 3이면 횟수를 아낀다",
+   "team": "파열 팀, 짧은 전투",
+   "caution": "7~9턴쯤이면 자해로 위험해진다. 그 전에 끝내거나 수비로 전략적 휴식에 들어간다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "The Princess of La Manchaland Rodion",
+   "pid": 10911,
+   "sinner": "Rodion",
+   "name_ko": "라만차랜드 공주",
+   "rarity": 3,
+   "keywords": [
+    "Bleed"
+   ],
+   "how": "출혈 팀 아군에게 축제의 열기와 피어나는 가시를 나눠 주는 지원형 딜러다",
+   "resource": "피어나는 가시 25 이상에서 스킬 3이 오의로 바뀐다. 수비 반격으로 혈찬을 얻는다",
+   "team": "라만차랜드 팀, 출혈 팀",
+   "caution": "출혈을 쓰지 않는 팀에서는 효과가 거의 없다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
    ]
   },
   {
@@ -2015,6 +2593,24 @@
    ]
   },
   {
+   "id": "Lobotomy E.G.O::The Sword Sharpened with Tears Rodion",
+   "pid": 10913,
+   "sinner": "Rodion",
+   "name_ko": "로보토미 E.G.O:: 눈물로 벼려낸 검",
+   "rarity": 3,
+   "keywords": [
+    "Sinking"
+   ],
+   "how": "수비로 정신력을 음수까지 낮춘 뒤 공격적으로 때린다",
+   "resource": "깊은 눈물 10 이상에서 스킬 3이 최대 20까지 써서 강해진다. 정신력이 음수여도 불리하지 않다",
+   "team": "침잠 팀. 질투·충전 팀에서는 보조",
+   "caution": "정신력이 양수일 때는 상대적으로 약하고 파괴 불가 코인에 약하다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
    "id": "R Corp. 4th Pack Reindeer Rodion",
    "pid": 10914,
    "sinner": "Rodion",
@@ -2028,6 +2624,25 @@
    "resource": "합에서 져도 충전을 얻는다. 체력 35% 미만이면 최종 위력이 오른다",
    "team": "순록팀 인격, 질투·중지 팀, 침잠 팀",
    "caution": "스킬 3이 아군을 때릴 수 있고, 자신에게 침잠이 걸려 정신력이 떨어질 수 있다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "The Ring Fauvist Docent Rodion",
+   "pid": 10915,
+   "sinner": "Rodion",
+   "name_ko": "약지 야수파 도슨트",
+   "rarity": 3,
+   "keywords": [
+    "Bleed",
+    "Sinking"
+   ],
+   "how": "적에게 해로운 효과를 빨리 여러 종류 걸고 강화 스킬 3으로 터뜨린다",
+   "resource": "해로운 효과 6종 이상에서 스킬 3이 바뀐다. 3종 이상이면 수비가 강화 반격이 된다",
+   "team": "약지 야수파 스튜던트 뫼르소가 짝, 출혈·침잠 팀",
+   "caution": "체력 구간이나 웨이브가 바뀌면 효과가 초기화된다. 혼자서는 유지가 어렵다",
    "basis": "review",
    "sources": [
     "https://www.prydwen.gg/limbus-company/identities"
@@ -2364,6 +2979,24 @@
    ]
   },
   {
+   "id": "Blade Lineage Salsu Sinclair",
+   "pid": 11002,
+   "sinner": "Sinclair",
+   "name_ko": "검계 살수",
+   "rarity": 3,
+   "keywords": [
+    "Poise"
+   ],
+   "how": "호흡 횟수를 모아 스킬 3 한 방 치명타를 노린다",
+   "resource": "호흡 횟수 10 이상에서 스킬 3 치명타 피해가 크게 오른다",
+   "team": "검계 팀, 호흡을 나눠 주는 인격",
+   "caution": "합이 약하고 팀의 호흡에 기대므로 호흡이 모이기 전에는 스킬 3을 아낀다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
    "id": "LCB Sinner Sinclair",
    "pid": 11001,
    "sinner": "Sinclair",
@@ -2419,6 +3052,25 @@
    ]
   },
   {
+   "id": "The One Who Shall Grip Sinclair",
+   "pid": 11005,
+   "sinner": "Sinclair",
+   "name_ko": "쥐어들 자",
+   "rarity": 3,
+   "keywords": [
+    "Burn",
+    "Bleed"
+   ],
+   "how": "앞면이 나올수록 위력이 깎이는 마이너스 코인을 쓰므로 정신력을 낮게 유지하며 큰 기본 위력으로 합을 이긴다",
+   "resource": "스킬마다 정신력을 7~15 깎고 수비로 회복한다. 광신이 있으면 피해가 오른다",
+   "team": "N사 팀, 화상·출혈 팀, 어느 팀에나 단독 기용 가능",
+   "caution": "정신력이 너무 낮으면 패닉과 침식 위험이 있으므로 수비로 조절한다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
    "id": "Lobotomy E.G.O::Red Sheet Sinclair",
    "pid": 11006,
    "sinner": "Sinclair",
@@ -2455,6 +3107,42 @@
    ]
   },
   {
+   "id": "Cinq Assoc. South Section 4 Director Sinclair",
+   "pid": 11008,
+   "sinner": "Sinclair",
+   "name_ko": "남부 섕크 협회 4과 부장",
+   "rarity": 3,
+   "keywords": [
+    "Poise"
+   ],
+   "how": "빠른 속도로 먼저 합을 이겨 적에게 취약을 건다",
+   "resource": "적보다 속도가 빠를수록 스킬 2·3이 강하다. 호흡 횟수 5마다 다음 턴 최대 속도가 오른다",
+   "team": "호흡 팀, 거울던전에서 호흡·신속 기프트와 함께",
+   "caution": "적보다 느리면 약하다. 호흡을 채우기 어려운 짧은 전투에서는 패시브를 살리기 힘들다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "Dawn Office Fixer Sinclair",
+   "pid": 11009,
+   "sinner": "Sinclair",
+   "name_ko": "새벽 사무소 해결사",
+   "rarity": 3,
+   "keywords": [
+    "Burn"
+   ],
+   "how": "정신력을 40까지 올려 불안정 E.G.O 상태로 들어간 뒤 광역 스킬 2와 강화 스킬 3으로 화상을 터뜨린다",
+   "resource": "턴 시작 때 정신력 40 이상이면 20을 쓰고 변신한다. 정신력 45일 때 가장 강하다",
+   "team": "새벽 사무소 팀(그레고르·파우스트), 화상 팀, 정신력을 채워 주는 남부 리우 3과 이상",
+   "caution": "변신 뒤 스킬이 정신력을 계속 쓰므로 회복 수단이 필요하다. 합에서 지면 정신력이 10 깎인다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
    "id": "Zwei Assoc. West Section 3 Sinclair",
    "pid": 11010,
    "sinner": "Sinclair",
@@ -2470,6 +3158,136 @@
    "basis": "summary",
    "sources": [
     "https://kamigame.jp/limbuscompany/page/449726181441290214.html"
+   ]
+  },
+  {
+   "id": "Devyat' Assoc. North Section 3 Sinclair",
+   "pid": 11011,
+   "sinner": "Sinclair",
+   "name_ko": "북부 제뱌찌 협회 3과",
+   "rarity": 3,
+   "keywords": [
+    "Rupture"
+   ],
+   "how": "캐리어를 쌓으며 때리다가 파열이 높은 적에게 스킬 3을 넣는다",
+   "resource": "대상 파열 15 이상에서 스킬 3 마지막 코인이 강해진다. 캐리어 30 이상이면 체력과 정신력이 깎인다",
+   "team": "파열 팀, 짧은 전투",
+   "caution": "7~9턴을 넘기면 불리하다. 그 전에 퇴각한다. 같은 역할로는 제뱌찌 로쟈가 더 강하다는 평가다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "The Middle Little Brother Sinclair",
+   "pid": 11012,
+   "sinner": "Sinclair",
+   "name_ko": "중지 작은 아우",
+   "rarity": 3,
+   "keywords": [
+    "Bleed"
+   ],
+   "how": "맞은 만큼 앙갚음 장부를 쌓고 질투 공명으로 반격을 강화한다",
+   "resource": "질투 완전 공명 4 이상이면 반격이 스킬 2, 6 이상이면 스킬 3으로 나간다",
+   "team": "중지 인격, 질투 팀",
+   "caution": "완전 공명 6을 유지하기 어렵고 장부가 쌓이는 데 몇 턴이 걸린다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "The Thumb East Soldato II Sinclair",
+   "pid": 11013,
+   "sinner": "Sinclair",
+   "name_ko": "동부 엄지 솔다토II",
+   "rarity": 3,
+   "keywords": [
+    "Tremor",
+    "Burn"
+   ],
+   "how": "추진탄을 써서 화상과 진동을 함께 쌓고 스킬 3으로 크게 때린다",
+   "resource": "작열 추진탄 3개 이상일 때 스킬 3을 쓴다. 탄환을 쓰는 아군에게 탄환을 나눠 준다",
+   "team": "동부 엄지 뫼르소가 짝, 화상·진동 팀",
+   "caution": "탄환이 바닥나면 피해가 크게 떨어진다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "Heishou Pack - You Branch Sinclair",
+   "pid": 11014,
+   "sinner": "Sinclair",
+   "name_ko": "흑수 - 유",
+   "rarity": 3,
+   "keywords": [
+    "Burn",
+    "Rupture"
+   ],
+   "how": "자신에게 화상을 쌓고 체력을 낮춰 광역 스킬 3으로 몰아친다. 준비된 뒤 교체로 투입하면 좋다",
+   "resource": "혈염이 있거나 체력 50% 미만이면 스킬 3이 파괴 불가가 된다. 체력을 잃을수록 강하다",
+   "team": "홍원 군주 홍루와 흑수 팀, 화상 팀",
+   "caution": "스스로 체력을 깎아 다루기 어렵고, 초반에는 파열 횟수에 부담을 준다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "The House of Spiders: The Pinky Apprentice Sinclair",
+   "pid": 11015,
+   "sinner": "Sinclair",
+   "name_ko": "거미집 소지 제자",
+   "rarity": 3,
+   "keywords": [
+    "Poise",
+    "Bleed"
+   ],
+   "how": "초반에 수비로 호흡을 빨리 쌓고, 넘친 호흡을 월하청도로 바꿔 스킬 3으로 큰 피해를 준다",
+   "resource": "호흡 25를 넘는 만큼 월하청도가 된다. 월하청도 20에서 스킬 3이 파괴 불가. 오만 공명 2가 필요하다",
+   "team": "호흡 팀, 검계·흑운회 팀",
+   "caution": "초반 성장이 느리고, 여러 적보다 적은 수의 적에게 강하다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "Haute Couture::The Crimson God of Le Rouge Sinclair",
+   "pid": -1,
+   "sinner": "Sinclair",
+   "name_ko": null,
+   "rarity": 3,
+   "keywords": [
+    "Bleed"
+   ],
+   "how": "처음 3~5턴은 자원을 모으고, 변신한 뒤 강화 스킬 3으로 몰아친다",
+   "resource": "스킬 3이 다른 아군 2명의 체력을 15%(르 루주는 25%) 쓰고 공격 레벨을 올려 준다",
+   "team": "르 루주 팀(바느질의 왕 히스클리프 등), 거미집 약지 인격",
+   "caution": "아군 체력을 계속 쓰므로 르 루주가 아닌 아군은 버티기 어렵고 순환이 느리다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
+   ]
+  },
+  {
+   "id": "Wedge Office Fixer Sinclair",
+   "pid": -1,
+   "sinner": "Sinclair",
+   "name_ko": null,
+   "rarity": 3,
+   "keywords": [
+    "Poise",
+    "Tremor"
+   ],
+   "how": "단일 보스 딜러다. 쐐기 돈키호테의 스킬과 짝을 맞춰 쓴다",
+   "resource": "대상에 돈키호테의 쐐기가 4 이상이면 수비가 강화 공격으로 바뀐다. 호흡과 현장 분석을 관리한다",
+   "team": "쐐기 돈키호테·오티스, 새벽 사무소 인격, 관통 딜러",
+   "caution": "적이 여럿이면 강화 공격을 쓸 수 없고 스킬 배치 운을 탄다",
+   "basis": "review",
+   "sources": [
+    "https://www.prydwen.gg/limbus-company/identities"
    ]
   },
   {
